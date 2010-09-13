@@ -1,0 +1,13 @@
+h1. Here are some useful conventions when using Fig.
+
+h2. Variable Names
+
+Here are some useful variable names to use in "append" and corresponding "retrieve" statements.
+<pre>
+  CLASSPATH -> Java Class Path, obviously 
+  SOURCEPATH -> Useful for source jars
+  DOCPATH -> So you can easily collate all the necessary docs
+  LIBPATH -> For native libraries (e.g. LBM’s .so files)
+  DLLPATH -> For .NET dll's
+  BINPATH -> For any exectuables (shell scripts, etc.)
+</pre>
