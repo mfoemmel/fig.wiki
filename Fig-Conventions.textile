@@ -7,7 +7,7 @@ Here are some useful variable names to use in "append" and corresponding "retrie
   CLASSPATH -> Java Class Path, obviously 
   SOURCEPATH -> Useful for source jars
   DOCPATH -> So you can easily collate all the necessary docs
-  LIBPATH -> For native libraries (e.g. LBM’s .so files)
+  LIBPATH -> For native libraries (e.g. .so files)
   DLLPATH -> For .NET dll's
   BINPATH -> For any exectuables (shell scripts, etc.)
 </pre>
