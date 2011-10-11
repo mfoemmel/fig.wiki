@@ -6,8 +6,7 @@ When folks first learn about Fig, they often mention Maven.  Fig and Maven both 
 
 * Fig plus a good build tool is predictable.  Don't make network connections unless the user asks you to.  A developer should not have to download dependencies just to clean their build directory.
 
-* Fig is not just for Java.  For example, it is being used for native libraries (.so) and .NET assemblies (.dll).  It also takes care of other environmental issues with your build (e.g. to use this library you
-also need certain JVM args and ENV variables set).
+* Fig is not just for Java.  For example, it is being used for native libraries (.so) and .NET assemblies (.dll).  It also takes care of other environmental issues with your build (e.g. to use this library you also need certain JVM args and ENV variables set).
 
 * Maven has lots of features through plugins and conventions. Fig is more of a blank slate. Not sure whether that's a Pro or a Con, yet.
 
