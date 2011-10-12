@@ -1,11 +1,11 @@
-Sometimes dependencies don't get along.  Suppose two dependencies, A and B, depend on different versions of the same package.
+Sometimes dependencies don't get along.  Suppose two dependencies, A and B, depend on different versions of the same package, C.
 
     config default
        include A/1.0.0
        include B/1.0.0
     end
 
-Dependency A relies on C/2.0.1, but dependency B wants C/2.0.0:
+If dependency A relies on C/2.0.1, but dependency B wants C/2.0.0, a "fig -u" will produce a complaint something like this:
 
     Version mismatch: C
     B/1.0.0:default
