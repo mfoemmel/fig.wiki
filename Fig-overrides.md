@@ -1,4 +1,4 @@
-The following comments apply to Fig 0.1.39 and above.
+(The following comments apply to Fig 0.1.39 and above.)
 
 Sometimes dependencies don't get along.  Suppose two dependencies, A and B, depend on different versions of the same package, C.
 
