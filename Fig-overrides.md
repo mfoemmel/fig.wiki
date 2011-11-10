@@ -75,22 +75,18 @@ overrides these dependencies.  Additionally, it overrides foo/1.2.4 in the
 
 Fig overrides all transitive dependencies as well, beginning from the point the override is specified.  For example, suppose you want to include these two packages...
 
-foo/1.2.3
-        includes sub/2.0.0
-                includes junit/1.2.1
+foo/1.2.3, which includes sub/2.0.0, which includes junit/1.2.1
 
-bar/4.5.6
-        includes sub/2.0.0
-                includes junit/1.2.1
+bar/4.5.6, which includes sub/2.0.0, which includes junit/1.2.1
 
-...And you need to override the version of junit in foo.  By making the overrides transitive (and not having them apply to the entire config) we can make sure they don't affect other includes:
+...and you need to override the version of junit in foo.  By making the overrides transitive (and not having them apply to the entire config) we can make sure they don't affect other includes:
 
     config default
         include foo/1.2.3 override junit/7.8.9
         include bar/4.5.6 # ERROR
     end
 
-This config would produce a version mismatch error; "bar" would still be including the old version of junit, because the override applies to foo and its inclusions, but not to bar.  To fix the error, you would need to override junit separately in bar's include tree.
+This config would produce a version mismatch error; "bar" would still be including the old version of junit, because the override applies transitively to foo's inclusions, but not to bar's inclusions.  To fix the error, you would need to override junit separately in bar's include tree.
 
 Without transitive overrides you'd have to do something like this (note that the "with" syntax isn't part of Fig, at least as of 0.1.39):
 
