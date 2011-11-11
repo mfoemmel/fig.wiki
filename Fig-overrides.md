@@ -73,22 +73,27 @@ overrides these dependencies.  Additionally, it overrides foo/1.2.4 in the
 
 ## Transitive Overrides
 
-Fig overrides all transitive dependencies as well, beginning from the point the override is specified.  For example, suppose you want to include these two packages...
+An override applies to all transitive dependencies as well, beginning from the include at which the override is specified.  (The override does not apply to other includes in the config).  For example, suppose you include these two packages...
 
 foo/1.2.3, which includes sub/2.0.0, which includes junit/1.2.1
 
 bar/4.5.6, which includes sub/2.0.0, which includes junit/1.2.1
 
-...and you need to override the version of junit in foo.  By making the overrides transitive (and not having them apply to the entire config) we can make sure they don't affect other includes:
+...and you need to override the version of junit in foo:
 
     config default
         include foo/1.2.3 override junit/7.8.9
         include bar/4.5.6 # ERROR
     end
 
-This config would produce a version mismatch error; "bar" would still be including the old version of junit, because the override applies transitively to foo's inclusions, but not to bar's inclusions.  To fix the error, you would need to override junit separately in bar's include tree.
+This config would produce a version mismatch error; "bar" would still be including the old version of junit, because the override applies transitively to foo's inclusions, but not to bar's inclusions.  To fix the error, you would need to override junit separately for bar's include tree.
 
-Without transitive overrides you'd have to do something like this (note that the "with" syntax isn't part of Fig, at least as of 0.1.39):
+    config default
+        include foo/1.2.3 override junit/7.8.9
+        include bar/4.5.6 override junit/7.8.9
+    end
+
+If overrides were not transitive, you'd have to do something like this (note that the "with" syntax isn't part of Fig functionality, at least as of 0.1.39):
 
     config default
         include sub/2.0.0 override junit/1.2.1 with 7.8.9
@@ -96,4 +101,4 @@ Without transitive overrides you'd have to do something like this (note that the
         include bar/4.5.6
     end
 
-For this to work, the override would have to affect all of the includes within the same config, otherwise there would be no way to include "foo" without getting a conflict. This would override the version of junit in "bar" as well, which may not be what we want.
+The override would have to affect all of the includes within the same config, otherwise there would be no way to include "foo" without getting a conflict. This would override the version of junit in "bar" as well, which may not be what we want.
