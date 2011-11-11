@@ -92,13 +92,3 @@ This config would produce a version mismatch error; "bar" would still be includi
         include foo/1.2.3 override junit/7.8.9
         include bar/4.5.6 override junit/7.8.9
     end
-
-If overrides were not transitive, you'd have to do something like this (note that the "with" syntax isn't part of Fig functionality, at least as of 0.1.39):
-
-    config default
-        include sub/2.0.0 override junit/1.2.1 with 7.8.9
-        include foo/1.2.3 
-        include bar/4.5.6
-    end
-
-The override would have to affect all of the includes within the same config, otherwise there would be no way to include "foo" without getting a conflict. This would override the version of junit in "bar" as well, which may not be what we want.
