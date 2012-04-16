@@ -1,8 +1,14 @@
 # `config`
 
-A grouping of statements that specifies what is to be done.  There must either
-be a configuration named "default" or you will always have to specify a
-configuration on the command-line.
+A grouping of statements that specifies dependencies, runtime environment, and
+default commands.  For all packages, there must either be a configuration named
+"default" or you will always have to specify a configuration on the
+command-line or in an [[include|Statement-include]] statement.
+
+Contained statement types: `[[add|Statement-add]]`,
+`[[append|Statement-append]]`, `[[command|Statement-command]]`,
+`[[include|Statement-include]]`, `[[path|Statement-path]]`, and
+`[[set|Statement-set]]`.
 
 ## Syntax
 
