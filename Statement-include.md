@@ -3,6 +3,12 @@
 Can be used in two ways: to affect configurations and to declare package
 dependencies.
 
+## Syntax
+
+    config something
+        include package-descriptor [override package/version [...]]
+    end
+
 ## Pull one configuration into another
 
 You can get the effects of one configuration in another by using the name of
@@ -63,9 +69,3 @@ Or specify the same version to both:
     end
 
 Multiple `override` clauses can be specified in a single `include` statement.
-
-## Syntax
-
-    config something
-        include package-descriptor [override package/version [...]]
-    end
