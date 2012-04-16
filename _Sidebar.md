@@ -19,9 +19,9 @@
     * `[[resource|Statement-resource]]`
     * `[[retrieve|Statement-retrieve]]`
     * `[[set|Statement-set]]`
+* [[Overrides]]
 * [[Examples]]
 * [[Conventions]]
-* [[Overrides]]
 * [[Fig versus Maven]]
 * [[Installation and Development]]
 * [[Community]]
