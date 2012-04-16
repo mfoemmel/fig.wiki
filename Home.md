@@ -2,6 +2,10 @@
 
 * [[Command line]]
 * [[Usage]]
+    * [[Package definition|Usage-package-definition]]
+    * [[Publishing|Usage-publishing]]
+    * [[Installing/Updating|Usage-installing-updating]]
+    * [[Runtime use|Usage-runtime]]
 * [[Querying Net Effects]]
 * [[Configuration]]
 * [[Statements]]
