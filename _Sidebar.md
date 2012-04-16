@@ -1,4 +1,4 @@
-# Fig
+# [[Fig|Home]]
 
 * [[Command line]]
 * [[Usage]]
