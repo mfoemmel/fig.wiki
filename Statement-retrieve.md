@@ -1,13 +1,16 @@
 # `retrieve`
 
 Specifies where, relative to the current directory, to copy files from packages
-when an environment variable is modified.
+when an environment variable is expanded.
 
 ## Syntax
 
     retrieve VARIABLE->some/path
 
 Note that there is no whitespace allowed around the "`->`".
+
+The value of the retrieve (the right-hand side of "`->`") is subject to
+[[substitution of the package name|Expansion-retrieve]].
 
 ## Reason for existence
 
@@ -30,6 +33,7 @@ be manipulated in a way that requires variable expansion.
 If nothing uses the environment variable indicated by the statement, the
 statement will have no effect.  So, given a package.fig like
 
+    # No retrieving done.
     retrieve CLASSPATH->some/path/to/copy/jar/files/to
     config default
         set FOO=BAR
@@ -49,7 +53,7 @@ package with no prerequisites, e.g.
         set CLASSPATH=whatever
     end
 
-The simplest form of a retrieve that will actually execute something looks like
+The simplest form of a retrieve that will actually do something looks like
 the following.  You need to have a prerequisite package that manipulates the
 variable in a way that requires expansion:
 
@@ -81,7 +85,3 @@ and a package.fig in the current directory like
     end
 
 then no copying will take place despite the CLASSPATH variable being set.
-
-## Other
-
-Substitution of the string "[package]" is done.
