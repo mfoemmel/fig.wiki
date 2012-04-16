@@ -1,7 +1,7 @@
 # Fig
 
-[[Fig Conventions]]
+[[Conventions]]
+
+[[Overrides]]
 
 [[Fig versus Maven]]
-
-[[Fig Overrides]]
