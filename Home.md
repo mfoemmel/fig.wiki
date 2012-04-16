@@ -1,4 +1,4 @@
-Welcome to the Fig wiki.  Here are some docs for and about Fig.
+# Fig
 
 [[Fig Conventions]]
 
