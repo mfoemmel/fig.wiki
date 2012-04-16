@@ -1,15 +1,15 @@
 # `command`
 
-Specifies a default command to be run for a given [[Statement-config|`config`]]
+Specifies a default command to be run for a given `[[config|Statement-config]]`
 when no command is given on the command-line.
 
     config default
         command "echo Hello there."
     end
 
-Cannot be specified outside of a [[Statement-config|`config`]] statement.
+Cannot be specified outside of a `[[config|Statement-config]]` statement.
 There may not be multiple commands within a given
-[[Statement-config|`config`]].
+`[[config|Statement-config]]`.
 
 You can use the `--command-extra-args` option to add parameters to the command.
 For example, given the above package declaration, if you were to run `fig

@@ -2,7 +2,7 @@
 
 Specifies either a URL or a local path (that will have file globbing performed
 on it) that is supposed to be incorporated into the package.  This is different
-from an [[Statement-archive|`archive`]] in that the contents will not be
+from an `[[archive|Statement-archive]]` in that the contents will not be
 extracted as part of installation.  If the value is a local path, then file
 globbing will be performed on it, allowing you to do things like include all
 jar files below a directory, e.g. "`resource jars/**/*.jar`".

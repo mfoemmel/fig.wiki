@@ -14,4 +14,4 @@ configuration on the command-line.
     end
 
 May not be nested.  If you wish to incorporate the effects of one configuration
-into another, use an [[Statement-include|`include`]] statement.
+into another, use an `[[include|Statement-include]]` statement.

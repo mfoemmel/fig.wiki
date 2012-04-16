@@ -1,8 +1,8 @@
 # `set`
 
 Specifies the value of an environment variable.  Unlike
-[[Statement-add|`add`]]/[[Statement-append|`append`]]/[[Statement-path|`path`]],
-this is the complete value.
+`[[add|Statement-add]]`/`[[append|Statement-append]]`/`[[path|Statement-path]]`,
+this is the whole value.
 
 ## Syntax
 
