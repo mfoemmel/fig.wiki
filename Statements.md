@@ -9,13 +9,13 @@ specifying that same package's dependencies, since for example its "build-time"
 dependencies may differ from its "include-time" dependencies.  Multiple config
 sections may be helpful in organizing these concerns.
 
-* [[`add`|add]]
-* [[`append`|append]]
-* [[`archive`|archive]]
-* [[`command`|command]]
-* [[`config`|config]]
-* [[`include`|include]]
-* [[`path`|path]]
-* [[`resource`|resource]]
-* [[`retrieve`|retrieve]]
-* [[`set`|set]]
+* [[Statement-add]]
+* [[Statement-append]]
+* [[Statement-archive]]
+* [[Statement-command]]
+* [[Statement-config]]
+* [[Statement-include]]
+* [[Statement-path]]
+* [[Statement-resource]]
+* [[Statement-retrieve]]
+* [[Statement-set]]
