@@ -2,7 +2,8 @@
 
 ## Variable Names
 
-Environment variables in common use for "append" and corresponding "retrieve" statements.
+Environment variables in common use for `[[append|Statement-append]]` and
+corresponding `[[retrieve|Statement-retrieve]]` statements.
 
 <table>
 <tr><th>CLASSPATH</th>  <td>Java Class Path</td></tr>

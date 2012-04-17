@@ -2,11 +2,13 @@
 
 The definition of a package for Fig is done using a file (by default
 "package.fig") with a simple language.  Comments consist of an octothorpe ("#")
-though end of line.  At the top level of a file, you can put `[[archive|Statement-archive]]`,
-`[[resource|Statement-resource]]`, or `[[retrieve|Statement-retrieve]]` statement and `[[config|Statement-config]]` blocks.  At this level, order
-of statements is not significant.  A `[[config|Statement-config]]` block can contain "set", path,
-"include" and "command" statements; order of statements within `[[config|Statement-config]]` blocks
-is significant.
+though end of line.  At the top level of a file, you can put
+`[[archive|Statement-archive]]`, `[[resource|Statement-resource]]`, or
+`[[retrieve|Statement-retrieve]]` statement and `[[config|Statement-config]]`
+blocks.  At this level, order of statements is not significant.  A
+`[[config|Statement-config]]` block can contain "set", path, "include" and
+"command" statements; order of statements within `[[config|Statement-config]]`
+blocks is significant.
 
 A simple (nonsensical) example "package.fig" file that contains one of each
 kind of statement:

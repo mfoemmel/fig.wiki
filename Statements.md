@@ -9,13 +9,21 @@ specifying that same package's dependencies, since for example its "build-time"
 dependencies may differ from its "include-time" dependencies.  Multiple config
 sections may be helpful in organizing these concerns.
 
+## Statements solely related to package creation.
+
+* `[[archive|Statement-archive]]`
+* `[[resource|Statement-resource]]`
+
+## Statements solely related to runtime effects.
+
 * `[[add|Statement-add]]`
 * `[[append|Statement-append]]`
-* `[[archive|Statement-archive]]`
 * `[[command|Statement-command]]`
-* `[[config|Statement-config]]`
-* `[[include|Statement-include]]`
 * `[[path|Statement-path]]`
-* `[[resource|Statement-resource]]`
 * `[[retrieve|Statement-retrieve]]`
 * `[[set|Statement-set]]`
+
+## Statements for both publish and run time.
+
+* `[[config|Statement-config]]`
+* `[[include|Statement-include]]`
