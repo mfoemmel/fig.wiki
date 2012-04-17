@@ -3,6 +3,10 @@
 One way of creating a Fig package for [curl](http://curl.haxx.se/) as an
 example of publishing a C program.
 
+Needs further discussion of what's going on with the
+`[[resource|Statement-resource]]` statement vs the values of the
+`[[append|Statement-append]]` statements.
+
 ## Download the package contents
 
     set -e
@@ -28,6 +32,8 @@ example of publishing a C program.
 
     resource package/**/*
 
+    # These are only useful if you're going to run curl out of the current
+    # directory.
     retrieve LIBPATH->lib
     retrieve INCLUDEPATH->include
     retrieve PATH->bin
