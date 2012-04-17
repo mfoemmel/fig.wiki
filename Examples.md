@@ -179,3 +179,8 @@ the version).
      ...retrieving...
      $ cat lib/hello-lib/hello.foo
      print 'hello'
+
+## Examples of packaging open source projects
+
+* A C program/library, [[curl|Example-curl]].
+* A Java library, [[Clojure|Example-Clojure]].
