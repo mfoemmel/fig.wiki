@@ -9,7 +9,7 @@
     * [[Runtime use|Usage-runtime]]
 * [[Querying Net Effects]]
 * [[Configuration]]
-* [[Statements]]
+* [[Statements/Grammar|Statements]]
     * `[[add|Statement-add]]`
     * `[[append|Statement-append]]`
     * `[[archive|Statement-archive]]`

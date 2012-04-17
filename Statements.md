@@ -1,4 +1,4 @@
-# Package Statement Descriptions
+# Package Statement Descriptions / Grammar
 
 One point of frequent confusion revolves around which statements are concerned
 with publishing packages, and which are for downloading packages and otherwise
@@ -8,6 +8,23 @@ may not want to use the same dependency file for both publishing a package and
 specifying that same package's dependencies, since for example its "build-time"
 dependencies may differ from its "include-time" dependencies.  Multiple config
 sections may be helpful in organizing these concerns.
+
+## Simplified grammar
+
+A quick summary of the Fig grammar:
+
+    # Shell/Awk/Perl/Ruby/etc.-like comments
+    resource [path | URL]
+    archive  [path | URL]
+
+    retrieve VARIABLE->path
+
+    config name
+        set VARIABLE=value
+        add VARIABLE=value
+        include package/version:config
+        command "echo some command to run"
+    end
 
 ## Statements solely related to package creation.
 

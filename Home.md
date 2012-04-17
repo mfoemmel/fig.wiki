@@ -53,7 +53,7 @@ may be changed by setting the `$FIG_HOME` environment variable.
     * [[Runtime use|Usage-runtime]]
 * [[Querying Net Effects]]
 * [[Configuration]]
-* [[Statements]]
+* [[Statements/Grammar|Statements]]
     * `[[add|Statement-add]]`
     * `[[append|Statement-append]]`
     * `[[archive|Statement-archive]]`
