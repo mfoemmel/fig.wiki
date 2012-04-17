@@ -3,7 +3,7 @@
 A grouping of statements that specifies dependencies, runtime environment, and
 default commands.  For all packages, there must either be a configuration named
 "default" or you will always have to specify a configuration on the
-command-line or in an [[include|Statement-include]] statement.
+command-line or in an `[[include|Statement-include]]` statement.
 
 Statement order within a `config` block is significant, e.g. the order that a
 series of `[[add|Statement-add]]` statements is in will determine the order
