@@ -9,6 +9,9 @@ dependencies.
         include package-descriptor [override package/version [...]]
     end
 
+Where `package-descriptor` is a [[package-descriptor]] and overrides are also
+[[package descriptor]]s, but the config portion is not allowed.
+
 ## Pull one configuration into another
 
 You can get the effects of one configuration in another by using the name of

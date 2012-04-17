@@ -20,6 +20,8 @@
 
     fig {--version | --help}
 
+A `DESCRIPTOR` is a [[package descriptor]].
+
 # Options by type
 
 ## Fig information
