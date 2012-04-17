@@ -22,9 +22,12 @@ A quick summary of the Fig grammar:
     config name
         set VARIABLE=value
         add VARIABLE=value
-        include package/version:config
+        include package/version:config [override package/version [...]]
         command "echo some command to run"
     end
+
+The `package/version:config` in the `[[|includeStatement-include]]` and
+`override` above are [[package descriptors|package descriptor]].
 
 ## Statements solely related to package creation.
 

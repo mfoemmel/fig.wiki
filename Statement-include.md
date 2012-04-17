@@ -9,8 +9,9 @@ dependencies.
         include package-descriptor [override package/version [...]]
     end
 
-Where `package-descriptor` is a [[package-descriptor]] and overrides are also
-[[package descriptor]]s, but the config portion is not allowed.
+Where `package-descriptor` is a [[package-descriptor]] and overrides'
+`package/version` are also [[package descriptors|package descriptor]], but the
+config portion is not allowed.
 
 ## Pull one configuration into another
 
