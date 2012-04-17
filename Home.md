@@ -1,33 +1,5 @@
 # Fig
 
-* [[Command line]]
-* [[Environment variables]]
-* [[Usage]]
-    * [[Package definition|Usage-package-definition]]
-    * [[Publishing|Usage-publishing]]
-    * [[Installing/Updating|Usage-installing-updating]]
-    * [[Runtime use|Usage-runtime]]
-* [[Querying Net Effects]]
-* [[Configuration]]
-* [[Statements]]
-    * `[[add|Statement-add]]`
-    * `[[append|Statement-append]]`
-    * `[[archive|Statement-archive]]`
-    * `[[command|Statement-command]]`
-    * `[[config|Statement-config]]`
-    * `[[include|Statement-include]]`
-    * `[[path|Statement-path]]`
-    * `[[resource|Statement-resource]]`
-    * `[[retrieve|Statement-retrieve]]`
-    * `[[set|Statement-set]]`
-* [[Expansions]]
-* [[Overrides]]
-* [[Examples]]
-* [[Conventions]]
-* [[Fig versus Maven]]
-* [[Installation and Development]]
-* [[Community]]
-
 ## Short version
 
 Fig is a package management tool with both install time and run time behavior;
@@ -68,3 +40,33 @@ server. Fig will automatically download packages from the remote repository and
 install them in the fig-home as needed.  Fig does not contact the remote
 repository unless it needs to.  The default fig-home is `$HOME/.fighome`, but
 may be changed by setting the `$FIG_HOME` environment variable.
+
+## Documentation Sections
+
+* [[Command line]]
+* [[Environment variables]]
+* [[Usage]]
+    * [[Package definition|Usage-package-definition]]
+    * [[Publishing|Usage-publishing]]
+    * [[Installing/Updating|Usage-installing-updating]]
+    * [[Runtime use|Usage-runtime]]
+* [[Querying Net Effects]]
+* [[Configuration]]
+* [[Statements]]
+    * `[[add|Statement-add]]`
+    * `[[append|Statement-append]]`
+    * `[[archive|Statement-archive]]`
+    * `[[command|Statement-command]]`
+    * `[[config|Statement-config]]`
+    * `[[include|Statement-include]]`
+    * `[[path|Statement-path]]`
+    * `[[resource|Statement-resource]]`
+    * `[[retrieve|Statement-retrieve]]`
+    * `[[set|Statement-set]]`
+* [[Expansions]]
+* [[Overrides]]
+* [[Examples]]
+* [[Conventions]]
+* [[Fig versus Maven]]
+* [[Installation and Development]]
+* [[Community]]
