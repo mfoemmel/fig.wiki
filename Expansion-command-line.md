@@ -12,7 +12,7 @@ For either the command-line
 or simply running `fig` with a `package.fig` containing
 
     config default
-        echo foo@somepackage/bar
+        command "echo foo@somepackage/bar"
     end
 
 the output will look like the expansion of `$FIG_HOME/.../somepackage/bar`.
