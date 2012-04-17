@@ -1,58 +1,105 @@
 # Command-line Usage
 
-Fig recognizes the following options:
+    fig [...] [DESCRIPTOR] [--update | --update-if-missing] [-- COMMAND]
+    fig [...] [DESCRIPTOR] [--update | --update-if-missing] [--command-extra-args VALUES]
 
-## Flags
+    fig {--publish | --publish-local} DESCRIPTOR
+        [--resource PATH]
+        [--archive  PATH]
+        [--include  DESCRIPTOR]
+        [--force]
+        [...]
 
-    -g, --get VARIABLE               print value of environment variable VARIABLE
+    fig --clean DESCRIPTOR [...]
+
+    fig --get VARIABLE                                         [DESCRIPTOR] [...]
+    fig --list-configs                                         [DESCRIPTOR] [...]
+    fig --list-dependencies [--list-tree] [--list-all-configs] [DESCRIPTOR] [...]
+    fig --list-variables [--list-tree] [--list-all-configs]    [DESCRIPTOR] [...]
+    fig {--list-local | --list-remote}                                      [...]
+
+    fig {--version | --help}
+
+# Options by type
+
+## Fig information
+
+    -?, -h, --help                   display this help text
+    -v, --version                    print Fig version
+
+## Repository information
+
         --list-local, --list         list packages in $FIG_HOME
+        --list-remote                list packages in remote repo
+
+## Package information
+
         --list-configs               list configurations
         --list-dependencies          list package dependencies, recursively
         --list-variables             list all variables defined/used by package and its dependencies
-        --list-remote                list packages in remote repo
         --list-tree                  for listings, output a tree instead of a list
         --list-all-configs           for listings, follow all configurations of the base package
-        --clean                      remove package from $FIG_HOME
-        --publish                    install package in $FIG_HOME and in remote repo
-        --publish-local              install package only in $FIG_HOME
+    -g, --get VARIABLE               print value of environment variable VARIABLE
+
+## Package/configuration specification
+
     -c, --config CONFIG              apply configuration CONFIG, default is "default"
         --file FILE                  read Fig file FILE. Use '-' for stdin. See also --no-file
         --no-file                    ignore package.fig file in current directory
+
+The following are equivalent to the statements by the same name in a
+package.fig file: `[[append|Statement-append]]`,
+`[[include|Statement-include]]`, `[[set|Statement-set]]`,
+`[[archive|Statement-archive]]`, and `[[resource|Statement-append]]`
+
     -p, --append VARIABLE=VALUE      append (actually, prepend) VALUE to PATH-like environment variable VARIABLE
     -i, --include DESCRIPTOR         include package/version:config specified in DESCRIPTOR in environment
     -s, --set VARIABLE=VALUE         set environment variable VARIABLE to VALUE
         --archive PATH               include PATH archive in package (when using --publish)
         --resource PATH              include PATH resource in package (when using --publish)
+
+## Publishing
+
+        --publish                    install package in $FIG_HOME and in remote repo
+        --publish-local              install package only in $FIG_HOME
+        --force                      force-overwrite existing version of a package to the remote repo
+
+## Running commands
+
+        --                           end of Fig options; anything after this is used as a command to run
+        --command-extra-args         end of Fig options; anything after this is appended to the end of a
+                                     "command" statement in a "config" block.
+
+## Repository maintenance
+
     -u, --update                     check remote repo for updates and download to $FIG_HOME as necessary
     -m, --update-if-missing          check remote repo for updates only if package missing from $FIG_HOME
     -l, --login                      login to remote repo as a non-anonymous user
-        --force                      force-overwrite existing version of a package to the remote repo
-        --figrc PATH                 add PATH to configuration used for Fig
-        --no-figrc                   ignore ~/.figrc
+        --clean                      remove package from $FIG_HOME
+
+## Output
+
         --log-config PATH            use PATH file as configuration for Log4r
         --log-level LEVEL            set logging level to LEVEL
                                        (off, fatal, error, warn, info, debug, all)
         --suppress-warning-include-statement-missing-version
                                      don't complain about "include package" without a version
-    -?, -h, --help                   display this help text
-    -v, --version                    print Fig version
-        --                           end of Fig options; anything after this is used as a command to run
-        --command-extra-args         end of Fig options; anything after this is appended to the end of a
-                                     "command" statement in a "config" block.
 
-Some of these options may also be expressed as statements in a package.fig
-file.  For instance, `--append`, `--archive`, `--resource`, `include`.
+## Fig Configuration
 
-## Commands affected by [[environment variables|Environment variables]]
+        --figrc PATH                 add PATH to configuration used for Fig
+        --no-figrc                   ignore ~/.figrc
 
-### `--list-remote`
+# Options affected by [[environment variables|Environment variables]]
+
+## `--list-remote`
 
 When using the `--list-remote` command against an FTP server, Fig uses a pool
 of FTP sessions to improve performance. By default it opens 16 connections, but
 that number can be overridden by setting the `FIG_FTP_THREADS` environment
 variable.
 
-### `--login`
+## `--login`
 
 If the `--login` option is supplied, Fig will look for credentials.  If
 environment variables `FIG_REMOTE_USER` and/or `FIG_REMOTE_PASSWORD` are
