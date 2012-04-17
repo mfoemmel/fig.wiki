@@ -1,6 +1,7 @@
 # [[Fig|Home]]
 
 * [[Command line]]
+* [[Environment variables]]
 * [[Usage]]
     * [[Package definition|Usage-package-definition]]
     * [[Publishing|Usage-publishing]]

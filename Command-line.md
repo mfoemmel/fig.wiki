@@ -43,16 +43,7 @@ Fig recognizes the following options:
 Some of these options may also be expressed as statements in a package.fig
 file.  For instance, `--append`, `--archive`, `--resource`, `include`.
 
-## Environment Variables Influencing Fig's Behavior
-
-    FIG_REMOTE_URL      Required for operations involving the remote repository.
-    FIG_HOME            Optional - Location of local repo cache. Defaults to $HOME/.fighome.
-
-    FIG_REMOTE_LOGIN    Required for --login, unless $HOME/.netrc is configured.
-    FIG_REMOTE_USER     Required for --login, unless $HOME/.netrc is configured.
-    FIG_FTP_THREADS     Optional - Size of FTP session pool. Defaults to 16.
-
-## Commands affected by environment variables
+## Commands affected by [[environment variables|Environment variables]]
 
 ### `--list-remote`
 
