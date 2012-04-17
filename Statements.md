@@ -26,7 +26,7 @@ A quick summary of the Fig grammar:
         command "echo some command to run"
     end
 
-The `package/version:config` in the `[[|includeStatement-include]]` and
+The `package/version:config` in the `[[include|Statement-include]]` and
 `override` above are [[package descriptors|package descriptor]].
 
 ## Statements solely related to package creation.
