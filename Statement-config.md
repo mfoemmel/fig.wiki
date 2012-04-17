@@ -9,10 +9,9 @@ Statement order within a `config` block is significant, e.g. the order that a
 series of `[[add|Statement-add]]` statements is in will determine the order
 that the directories end up in in a PATH-like variable.
 
-Contained statement types: `[[add|Statement-add]]`,
-`[[append|Statement-append]]`, `[[command|Statement-command]]`,
-`[[include|Statement-include]]`, `[[path|Statement-path]]`, and
-`[[set|Statement-set]]`.
+Contained statement types: [[environment
+variable|Statements-environment-variable]], `[[command|Statement-command]]`,
+and `[[include|Statement-include]]`,
 
 ## Syntax
 

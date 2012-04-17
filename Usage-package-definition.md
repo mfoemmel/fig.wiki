@@ -3,12 +3,12 @@
 The definition of a package for Fig is done using a file (by default
 "package.fig") with a simple language.  Comments consist of an octothorpe ("#")
 though end of line.  At the top level of a file, you can put
-`[[archive|Statement-archive]]`, `[[resource|Statement-resource]]`, or
-`[[retrieve|Statement-retrieve]]` statement and `[[config|Statement-config]]`
-blocks.  At this level, order of statements is not significant.  A
-`[[config|Statement-config]]` block can contain "set", path, "include" and
-"command" statements; order of statements within `[[config|Statement-config]]`
-blocks is significant.
+[[asset|Statements-asset]] or `[[retrieve|Statement-retrieve]]` statements and
+`[[config|Statement-config]]` blocks.  At this level, order of statements is
+not significant.  A `[[config|Statement-config]]` block can contain
+[[environment variable|Statements-environment-variable]],
+`[[include|Statement-include]]` and `[[command|Statement-command]]` statements;
+order of statements within `[[config|Statement-config]]` blocks is significant.
 
 A simple (nonsensical) example "package.fig" file that contains one of each
 kind of statement:
@@ -25,11 +25,12 @@ kind of statement:
 
 ## Package contents
 
-You tell Fig what to include in your package using
-`[[resource|Statement-resource]]` and `[[archive|Statement-archive]]`
-statements.  The primary difference between the two is that the contents of the
-files referenced by `[[archive|Statement-archive]]` statements are extracted
-upon installation.  Thus, given a package.fig file containing the statements
+You tell Fig what to include in your package using [[asset
+statements|Statements-asset]] (`[[resource|Statement-resource]]` and
+`[[archive|Statement-archive]]`).  The primary difference between the two is
+that the contents of the files referenced by `[[archive|Statement-archive]]`
+statements are extracted upon installation.  Thus, given a package.fig file
+containing the statements
 
     archive path/somefile.tar.gz
     resource foo/*.jar
@@ -70,10 +71,9 @@ You declare dependencies using `[[include|Statement-include]]` statements.
 
 ## Specifying runtime environment
 
-Environment variables are specified via `[[set|Statement-set]]` and path
-statements.  A path statement is specified as `[[add|Statement-add]]`,
-`[[append|Statement-append]]`, or `[[path|Statement-path]]`; all are
-synonymous.
+You declare the environment via [[environment
+variable|Statements-environment-variable]] and
+`[[retrieve|Statement-retrieve]]` statements.
 
 ## Default commands
 
