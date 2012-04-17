@@ -25,8 +25,9 @@ nice day." as output.
 The command-line must be specified in double quotes and cannot contain double
 quotes.
 
-Package names preceded by at signs ("@") will be expanded to the base
-directory of that package.  For example, given
+Package names preceded by at signs ("@") [[will be
+expanded|Expansion-command-line]] to the base directory of that package.  For
+example, given
 
     config something
         command "echo blah@foo/whatever"
