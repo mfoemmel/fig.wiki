@@ -7,11 +7,11 @@ You *must* set `FIG_REMOTE_URL` for Fig to work.  All others are optional.
 
 ### `FIG_REMOTE_URL`
 
-Required for operations involving the remote repository.
+URL for the remote repository.
 
 ### `FIG_HOME`
 
-Location of local repo cache. Defaults to `$HOME/.fighome`.
+Path of local repository cache. Defaults to `$HOME/.fighome`.
 
 
 ## File transfer
