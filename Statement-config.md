@@ -11,7 +11,8 @@ that the directories end up in in a PATH-like variable.
 
 Contained statement types: [[environment
 variable|Statements-environment-variable]], `[[command|Statement-command]]`,
-and `[[include|Statement-include]]`,
+and `[[include|Statement-include]]`.  Only one `[[command|Statement-command]]`
+is allowed.
 
 ## Syntax
 
