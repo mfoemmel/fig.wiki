@@ -7,11 +7,12 @@ by the use of environment variables defined within a Fig package file, at run
 time your code does not need to know precisely where resources are installed.
 
 Fig is similar to a lot of other package/dependency-management tools. In
-particular, it steals a lot of ideas from Apache Ivy and Debian APT. However,
-unlike Ivy, Fig is meant to be lightweight (no XML, no JVM startup time),
-language agnostic (Java doesn't get preferential treatment), and work with
-executables as well as libraries. And unlike APT, Fig is cross platform and
-project-oriented.
+particular, it steals a lot of ideas from [Apache
+Ivy](https://ant.apache.org/ivy/) and [Debian APT](http://wiki.debian.org/Apt).
+However, unlike Ivy, Fig is meant to be lightweight (no XML, no JVM startup
+time), language agnostic (Java doesn't get preferential treatment), and work
+with executables as well as libraries. And unlike APT, Fig is cross platform
+and project-oriented.  (See also [[Fig versus Maven]].)
 
 ## Long version
 

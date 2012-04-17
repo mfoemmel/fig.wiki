@@ -1,6 +1,7 @@
-When folks first learn about Fig, they often mention Maven.  Fig and Maven both
-have a lot of overlap... but a lot of differences.  A lot of it comes down to
-personal preference and values, but here's one take. 
+When folks first learn about Fig, they often mention
+[Maven](https://maven.apache.org/).  Fig and Maven both have a lot of
+overlap... but a lot of differences.  A lot of it comes down to personal
+preference and values, but here's one take. 
 
 * Fig just manages dependencies.  It's not coupled to any build tool.  There
   are people using Fig with Ant, Rake, Makefiles and shell scripts.  
