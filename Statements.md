@@ -35,7 +35,7 @@ A quick summary of the Fig grammar:
 
 * `[[command|Statement-command]]`
 * `[[retrieve|Statement-retrieve]]`
-* [[environment variable|Statement-environment-variable]]
+* [[environment variable|Statements-environment-variable]]
 
 ## Statements for both publish and run time.
 
