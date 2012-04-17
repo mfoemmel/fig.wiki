@@ -1,3 +1,3 @@
 # `path`
 
-Synonym for `[[add|Statement-add]]`.
+A [[path statement|Statements-path]].

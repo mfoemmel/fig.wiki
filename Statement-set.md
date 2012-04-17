@@ -1,8 +1,9 @@
 # `set`
 
-Specifies the value of an environment variable.  Unlike
-`[[add|Statement-add]]`/`[[append|Statement-append]]`/`[[path|Statement-path]]`,
-this is the whole value.
+Specifies the value of an environment variable.  Unlike [[path
+statements|Statements-path]], this is the whole value.
+
+Values are subject to [[expansion|Expansion-variable]].
 
 ## Syntax
 
@@ -11,5 +12,4 @@ this is the whole value.
     end
 
 No whitespace is allowed around the equals sign.  The value can be empty.  No
-whitespace is allowed in the value.  At sign ("@") and retrieve variable
-substitution is done on the value.
+whitespace is allowed in the value.

@@ -54,16 +54,13 @@ may be changed by setting the `$FIG_HOME` environment variable.
 * [[Querying Net Effects]]
 * [[Configuration]]
 * [[Statements/Grammar|Statements]]
-    * `[[add|Statement-add]]`
-    * `[[append|Statement-append]]`
     * `[[archive|Statement-archive]]`
     * `[[command|Statement-command]]`
     * `[[config|Statement-config]]`
     * `[[include|Statement-include]]`
-    * `[[path|Statement-path]]`
     * `[[resource|Statement-resource]]`
     * `[[retrieve|Statement-retrieve]]`
-    * `[[set|Statement-set]]`
+    * [[environment variable|Statement-environment-variable]]
 * [[Expansions]]
 * [[Overrides]]
 * [[Examples]]
