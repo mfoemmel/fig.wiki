@@ -31,7 +31,8 @@ specify a configuration in the other package.
         include somepackage/1.2.3:some_non_default_configuration
     end
 
-Dependency version conflicts can be resolved by using `override` clauses.
+Dependency version conflicts can be resolved by [[using `override`
+clauses|Overrides]].
 
 Say you've got a "base-dependency" package.  Then, in the `package.fig` for
 "middle-dependency-a" you have
