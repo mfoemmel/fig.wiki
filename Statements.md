@@ -16,11 +16,14 @@ sections may be helpful in organizing these concerns.
 
 ## Statements solely related to runtime effects.
 
+* `[[command|Statement-command]]`
+* `[[retrieve|Statement-retrieve]]`
+
+### Statements that affect environment variables.
+
 * `[[add|Statement-add]]`
 * `[[append|Statement-append]]`
-* `[[command|Statement-command]]`
 * `[[path|Statement-path]]`
-* `[[retrieve|Statement-retrieve]]`
 * `[[set|Statement-set]]`
 
 ## Statements for both publish and run time.
