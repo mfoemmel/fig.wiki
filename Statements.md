@@ -1,4 +1,4 @@
-# Package Statement Descriptions / Grammar
+# Package Grammar / Statement Descriptions
 
 One point of frequent confusion revolves around which statements are concerned
 with publishing packages, and which are for downloading packages and otherwise
