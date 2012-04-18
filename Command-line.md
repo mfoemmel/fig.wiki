@@ -39,7 +39,7 @@ invoked.
         --list-local, --list         list packages in $FIG_HOME
         --list-remote                list packages in remote repo
 
-## Package information
+## [[Package information|Querying Net Effects]]
 
         --list-configs               list configurations
         --list-dependencies          list package dependencies, recursively
@@ -48,7 +48,7 @@ invoked.
         --list-all-configs           for listings, follow all configurations of the base package
     -g, --get VARIABLE               print value of environment variable VARIABLE
 
-## Package/configuration specification
+## [[Package/configuration specification|Usage-package-definition]]
 
     -c, --config CONFIG              apply configuration CONFIG, default is "default"
         --file FILE                  read Fig file FILE. Use '-' for stdin. See also --no-file
@@ -65,19 +65,19 @@ package.fig file: `[[append|Statement-append]]`,
         --archive PATH               include PATH archive in package (when using --publish)
         --resource PATH              include PATH resource in package (when using --publish)
 
-## Publishing
+## [[Publishing|Usage-publishing]]
 
         --publish                    install package in $FIG_HOME and in remote repo
         --publish-local              install package only in $FIG_HOME
         --force                      force-overwrite existing version of a package to the remote repo
 
-## Running commands
+## [[Running commands|Usage-runtime]]
 
         --                           end of Fig options; anything after this is used as a command to run
         --command-extra-args         end of Fig options; anything after this is appended to the end of a
                                      "command" statement in a "config" block.
 
-## Repository maintenance
+## [[Repository maintenance|Usage-installing-updating]]
 
     -u, --update                     check remote repo for updates and download to $FIG_HOME as necessary
     -m, --update-if-missing          check remote repo for updates only if package missing from $FIG_HOME
@@ -92,7 +92,7 @@ package.fig file: `[[append|Statement-append]]`,
         --suppress-warning-include-statement-missing-version
                                      don't complain about "include package" without a version
 
-## Fig Configuration
+## [[Fig Configuration|Configuration]]
 
         --figrc PATH                 add PATH to configuration used for Fig
         --no-figrc                   ignore ~/.figrc
