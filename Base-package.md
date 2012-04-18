@@ -25,8 +25,7 @@ comes from:
 
     fig --file different.fig -- echo foo
 
-Finally, you can specify a package from the repository using a [[package
-descriptor]]:
+Finally, you can specify a package from the repository using a [[package descriptor]]:
 
     fig some-package/a-version -- echo foo
 
