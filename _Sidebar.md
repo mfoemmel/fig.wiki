@@ -21,7 +21,7 @@
     * `[[set|Statement-set]]`
     * [[Overrides]]
 * Terminology
-    * [[Base Package]]
+    * [[Base Package|Package-Base]]
     * [[Package Descriptor]]
 * [[Examples]]
 * [[Configuration]]

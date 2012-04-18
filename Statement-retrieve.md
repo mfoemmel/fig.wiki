@@ -32,7 +32,7 @@ variable|Statements-environment-variable]] that it refers to must be
 manipulated in a way that requires [[variable expansion|Expansion-variable]].
 
 If nothing uses the environment variable indicated by the statement, the
-statement will have no effect.  So, given a [[base package]] like
+statement will have no effect.  So, given a [[base package|Package-Base]] like
 
     # No retrieving done.
     retrieve CLASSPATH->some/path/to/copy/jar/files/to
@@ -69,15 +69,15 @@ And then you need to depend upon that:
         include prerequisite/1
     end
 
-Also, only retrieve statements in the [[base package]] will have any effect.
-So, if you have a package "prerequisite" with the following
+Also, only retrieve statements in the [[base package|Package-Base]] will have
+any effect.  So, if you have a package "prerequisite" with the following
 
     retrieve CLASSPATH->from-prerequisite
     config default
         set CLASSPATH=@/whatever
     end
 
-and a [[base package]] like
+and a [[base package|Package-Base]] like
 
     config default
         include prerequisite/1

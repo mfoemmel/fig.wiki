@@ -75,11 +75,11 @@ The following apply to both `--list-dependencies` and `--list-variables`.
 
 Unlike the default behavior which will only look at a single base
 configuration, this option will cause Fig to follow all of the dependencies
-using all the configurations in the [[base package]].  This will not follow all
-configurations in all depended upon packages, only the ones reachable by one of
-the configurations in the starting package.
+using all the configurations in the [[base package|Package-Base]].  This will
+not follow all configurations in all depended upon packages, only the ones
+reachable by one of the configurations in the starting package.
 
-For a simple [[base package]] like
+For a simple [[base package|Package-Base]] like
 
     config default
         set FOO=bing
@@ -118,8 +118,8 @@ i.e. all of the variables that can be set via any dependency path starting with
 a configuration in the base package.  You only get variable names and not
 values because walking a single path through all dependencies cannot be done.
 
-Similarly, using `fig --list-dependencies --list-all-configs` with a
-[[base package]] containing
+Similarly, using `fig --list-dependencies --list-all-configs` with a [[base
+package|Package-Base]] containing
 
     config default
         include foo/1.2.3
