@@ -75,11 +75,11 @@ The following apply to both `--list-dependencies` and `--list-variables`.
 
 Unlike the default behavior which will only look at a single base
 configuration, this option will cause Fig to follow all of the dependencies
-using all the configurations in the package descriptor or the package.fig file.
-This will not follow all configurations in all depended upon packages, only the
-ones reachable by one of the configurations in the starting package.
+using all the configurations in the [[base package]].  This will not follow all
+configurations in all depended upon packages, only the ones reachable by one of
+the configurations in the starting package.
 
-For a simple package.fig file like
+For a simple [[base package]] like
 
     config default
         set FOO=bing
@@ -119,7 +119,7 @@ a configuration in the base package.  You only get variable names and not
 values because walking a single path through all dependencies cannot be done.
 
 Similarly, using `fig --list-dependencies --list-all-configs` with a
-package.fig containing
+[[base package]] containing
 
     config default
         include foo/1.2.3
@@ -147,7 +147,7 @@ specify `--list-tree`, you'll get a nested dependency tree:
         C/3.4.5
             D/4.5.6
 
-If you don't specify a package descriptor, but you've got a package.fig
+If you don't specify a package descriptor, but you've got a `package.fig`
 file in the current directory with the same dependencies as package A
 above, you'll get
 
@@ -197,7 +197,7 @@ and you run `fig --list-variables --list-tree A/1.2.3`, you'll get
 
 You can tell the difference between a `set` statement and a
 `add`/`append`/`path` statement by the output indicating the behavior of the
-latter kind of statement.  E.g. for a package.fig
+latter kind of statement.  E.g. for a `package.fig` containing
 
     config default
         set    FOO=bing

@@ -27,11 +27,12 @@ within your project directory and you will want to periodically do:
 
 ## Conditions in which statement will be processed
 
-For a retrieve to do anything, the environment variable that it refers to must
-be manipulated in a way that requires variable expansion.
+For a retrieve to do anything, the [[environment
+variable|Statements-environment-variable]] that it refers to must be
+manipulated in a way that requires [[variable expansion|Expansion-variable]].
 
 If nothing uses the environment variable indicated by the statement, the
-statement will have no effect.  So, given a package.fig like
+statement will have no effect.  So, given a [[base package]] like
 
     # No retrieving done.
     retrieve CLASSPATH->some/path/to/copy/jar/files/to
@@ -68,17 +69,15 @@ And then you need to depend upon that:
         include prerequisite/1
     end
 
-Also, only retrieve statements in the base package (whether the package.fig in
-the current directory or from a package descriptor specified on the command
-line) will have any effect.  So, if you have a package "prerequisite" with the
-following
+Also, only retrieve statements in the [[base package]] will have any effect.
+So, if you have a package "prerequisite" with the following
 
     retrieve CLASSPATH->from-prerequisite
     config default
         set CLASSPATH=@/whatever
     end
 
-and a package.fig in the current directory like
+and a [[base package]] like
 
     config default
         include prerequisite/1

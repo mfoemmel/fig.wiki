@@ -19,3 +19,5 @@ Examples of valid package descriptors:
     package/version:config
     :config
     foo.bar-/v1-2_:WHOOPIE.
+    -3-/.2.:_1_
+    3/2:1
