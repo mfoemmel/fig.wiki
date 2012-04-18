@@ -51,8 +51,7 @@ may be changed by setting the `$FIG_HOME` environment variable.
     * [[Publishing|Usage-publishing]]
     * [[Installing/Updating|Usage-installing-updating]]
     * [[Runtime use|Usage-runtime]]
-* [[Querying Net Effects]]
-* [[Configuration]]
+    * [[Querying Net Effects]]
 * [[Statements/Grammar|Statements]]
     * [[environment variable|Statements-environment-variable]]
     * [[asset|Statements-asset]]
@@ -60,9 +59,13 @@ may be changed by setting the `$FIG_HOME` environment variable.
     * `[[config|Statement-config]]`
     * `[[include|Statement-include]]`
     * `[[retrieve|Statement-retrieve]]`
+    * [[Overrides]]
+* Terminology
+    * [[Base Package]]
+    * [[Package Descriptor]]
 * [[Expansions]]
-* [[Overrides]]
 * [[Examples]]
+* [[Configuration]]
 * [[Conventions]]
 * [[Fig versus Maven]]
 * [[Installation and Development]]

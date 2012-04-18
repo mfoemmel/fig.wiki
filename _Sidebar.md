@@ -7,8 +7,7 @@
     * [[Publishing|Usage-publishing]]
     * [[Installing/Updating|Usage-installing-updating]]
     * [[Runtime use|Usage-runtime]]
-* [[Querying Net Effects]]
-* [[Configuration]]
+    * [[Querying Net Effects]]
 * [[Statements/Grammar|Statements]]
     * `[[add|Statement-add]]`
     * `[[append|Statement-append]]`
@@ -20,8 +19,12 @@
     * `[[resource|Statement-resource]]`
     * `[[retrieve|Statement-retrieve]]`
     * `[[set|Statement-set]]`
-* [[Overrides]]
+    * [[Overrides]]
+* Terminology
+    * [[Base Package]]
+    * [[Package Descriptor]]
 * [[Examples]]
+* [[Configuration]]
 * [[Conventions]]
 * [[Fig versus Maven]]
 * [[Installation and Development]]
