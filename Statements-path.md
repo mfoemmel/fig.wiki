@@ -6,11 +6,12 @@ the component value.  There are three synonymous names for this statement:
 `[[add|Statement-add]]`, `[[append|Statement-append]]`, and
 `[[path|Statement-path]]`
 
-Values are subject to [[expansion|Expansion-variable]].  If expansion occurs,
-`[[retrieve|Statement-retrieve]]` statements may be activated.
+Component values are subject to [[expansion|Expansion-variable]].  If expansion
+occurs, `[[retrieve|Statement-retrieve]]` statements may be activated.
 
-Contrast with the `[[set|Statement-set]]` statement.  At the present time,
-there is no way to append a value to a path variable.
+Contrast with the `[[set|Statement-set]]` statement.
+
+At the present time, there is no way to append a value to a path variable.
 
 ## Syntax
 
