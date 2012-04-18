@@ -20,7 +20,12 @@
 
     fig {--version | --help}
 
-A `DESCRIPTOR` is a [[package descriptor]].
+A `DESCRIPTOR` is a [[package descriptor|Package-Descriptor]].
+
+Almost all operations involve a [[base package|Package-Base]].  Where the
+[[base package|Package-Base]] comes from is determined by whether a
+[[descriptor|Package-Descriptor]] is specified and whether a publish action is
+invoked.
 
 # Options by type
 

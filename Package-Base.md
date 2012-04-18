@@ -2,8 +2,29 @@
 
 All operations involving packages have a base package, the root of the
 dependency tree that is being worked on.  (Operations not involving packages
-are things like `--list-local` and `--list-remote`.)  The base package comes
-from a local file or from a repository.
+are things like `--list-local` and `--list-remote`.)
+
+## Source
+
+The base package comes from a local file or from a repository; this determines
+whether the package is [[named or not|Package-Named-vs-Unnamed]].
+
+With the exception of publishing commands, if a [[package
+descriptor|Package-Descriptor]] is specified on the command-line, the base
+package comes from the repository and thus the package is "named".  E.g. if you
+run
+
+    fig foo/v1.2.3 -- echo foo
+
+then the "foo" package from the repository is used as the base package,
+**regardless of whether there is a `package.fig` file in the current directory
+or not**.
+
+If publishing (`--publish` or `--publish-local` is specified on the
+[[command-line]]), then the [[package descriptor|Package-Descriptor]] is the
+name to publish to; the base package comes from the filesystem and is unnamed.
+
+## From a file
 
 For a command like
 
@@ -25,10 +46,18 @@ comes from:
 
     fig --file different.fig -- echo foo
 
-Finally, you can specify a package from the repository using a
-[[package descriptor]]:
+For any of these, the base package is unnamed.
+
+## From a descriptor
+
+You can specify a package from the repository using a [[package
+descriptor|Package-Descriptor]]:
 
     fig some-package/a-version -- echo foo
+
+In this case, the base package has a name.
+
+## Specifying the config
 
 In all the examples above, the "default" `[[config|Statement-config]]` will be
 applied.  If you wish to use a different `config` (or are forced to because

@@ -27,9 +27,12 @@ within your project directory and you will want to periodically do:
 
 ## Conditions in which statement will be processed
 
-For a retrieve to do anything, the [[environment
-variable|Statements-environment-variable]] that it refers to must be
-manipulated in a way that requires [[variable expansion|Expansion-variable]].
+For a retrieve to do anything, Fig must be doing an update, i.e. `--update` or
+`--update-if-missing` was specified on the [[command-line]].
+
+Furthermore, the [[environment variable|Statements-environment-variable]] that
+it refers to must be manipulated in a way that requires [[variable
+expansion|Expansion-variable]].
 
 If nothing uses the environment variable indicated by the statement, the
 statement will have no effect.  So, given a [[base package|Package-Base]] like
