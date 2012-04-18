@@ -22,7 +22,8 @@ or not**.
 
 If publishing (`--publish` or `--publish-local` is specified on the
 [[command-line]]), then the [[package descriptor|Package-Descriptor]] is the
-name to publish to; the base package comes from the filesystem and is unnamed.
+name to publish to; the base package comes from the filesystem and is
+[[unnamed|Package-Named-vs-Unnamed]].
 
 ## From a file
 
@@ -46,16 +47,17 @@ comes from:
 
     fig --file different.fig -- echo foo
 
-For any of these, the base package is unnamed.
+For any of these, the base package is [[unnamed|Package-Named-vs-Unnamed]].
 
 ## From a descriptor
 
 You can specify a package from the repository using a [[package
-descriptor|Package-Descriptor]]:
+descriptor|Package-Descriptor]] (as long as you aren't using `--publish` or
+`--publish-local`):
 
     fig some-package/a-version -- echo foo
 
-In this case, the base package has a name.
+In this case, the base package has a [[name|Package-Named-vs-Unnamed]].
 
 ## Specifying the config
 
