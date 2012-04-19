@@ -21,10 +21,10 @@ a straight-forward [[base package|Package-Base]] defined as
     end
 
 would have the `classes.jar` from one package overwrite the one from the other.
-(The conflict in the value of `CLASSPATH` can be taken care of by [[variable
-expansion|Expansion-variable]].)  This is solved by package name substitution
-in the retrieve destination.  If our [[base package|Package-Base]] is defined
-as
+This is solved by package name substitution in the retrieve destination.  (The
+conflict in the value of `CLASSPATH` can be taken care of by [[variable
+expansion|Expansion-variable]].)  If our [[base package|Package-Base]] is
+defined as
 
     retrieve CLASSPATH->jars/[package]
     config default
