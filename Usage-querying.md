@@ -2,19 +2,20 @@
 
 ## Repository information
 
-## `--list-local`
+### Local
 
-Emits a list of all versions of all packages that are in the local repository
-(`[[$FIG_HOME|Environment-variables]]`).
+The `--list-local` option emits a list of all versions of all packages that are
+in the local repository (`[[$FIG_HOME|Environment-variables]]`).
 
-## `--list-remote`
+### Remote
 
-Produces a list of all versions of all packages that are in the remote
-repository (`[[$FIG_REMOTE_URL|Environment-variables]]`).
+The `--list-remote` option produces a list of all versions of all packages that
+are in the remote repository (`[[$FIG_REMOTE_URL|Environment-variables]]`).
 
-## `--list-configs`
+## Configurations for a package
 
-Lists all of the [[configs|Statement-config]] in a package
+List all of the [[configs|Statement-config]] in a package with
+`--list-configs`.
 
 The configs specified in `package.fig` in the current directory:
 
@@ -26,8 +27,8 @@ The configs for a package in the repository:
 
 ## Figuring out package dependencies
 
-`[[--list-dependencies|Querying-Dependencies]]`
+Use `[[--list-dependencies|Querying-Dependencies]]`.
 
 ## Net effects on the environment
 
-`[[--list-variables|Querying-Variables]]`
+Use `[[--list-variables|Querying-Variables]]`.

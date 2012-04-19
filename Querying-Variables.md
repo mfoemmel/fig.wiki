@@ -48,5 +48,5 @@ including variables inherited by Fig itself, do something like this:
 ## Tracing where values come from
 
 If you want to figure out where values are coming from or all possible values,
-you can [[add `--list-tree` and `--list-all-configs`|Querying-Deeper]] to
+you can add `[[--list-tree/--list-all-configs|Querying-Deeper]]` to
 `--list-variables`.
