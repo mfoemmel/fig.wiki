@@ -1,16 +1,21 @@
 # `retrieve`
 
-Specifies where, relative to the current directory, to copy files from packages
-when an environment variable is expanded.
+Specifies a directory, relative to the current directory, to copy files to from
+packages when an environment variable is expanded.
 
 ## Syntax
 
-    retrieve VARIABLE->some/path
+    retrieve VARIABLE->some/directory/path
 
 Note that there is no whitespace allowed around the "`->`".
 
-The value of the retrieve (the right-hand side of "`->`") is subject to
-[[substitution of the package name|Expansion-retrieve]].
+The value of the retrieve (the right-hand side of "`->`"):
+
+1. Should be a directory path (it's going to end up being a directory whether
+   you want it to be or not).  If the path is relative, it is relative to the
+   current directory.
+
+1. Is subject to [[substitution of the package name|Expansion-retrieve]].
 
 ## Reason for existence
 
@@ -38,7 +43,7 @@ If nothing uses the environment variable indicated by the statement, the
 statement will have no effect.  So, given a [[base package|Package-Base]] like
 
     # No retrieving done.
-    retrieve CLASSPATH->some/path/to/copy/jar/files/to
+    retrieve CLASSPATH->some/directory/to/copy/jar/files/to
     config default
         set FOO=BAR
         add WHATEVER=some/path
@@ -48,32 +53,27 @@ no copying will happen because no manipulation of the CLASSPATH environment
 variable is done.
 
 Even if the variable is referenced, the statement will have no effect if the
-variable doesn't require any expansion, which is always the case within a
-package with no prerequisites, e.g.
+variable doesn't require any expansion, which is always the case within an
+[[unnamed package|Package-Named-vs-Unnamed]] with no prerequisites, e.g. a
+`package.fig` file containing:
 
-    # Not going to do any copying here, either.
-    retrieve CLASSPATH->some/path/to/copy/jar/files/to
+    retrieve CLASSPATH->some/directory/to/copy/jar/files/to
     config default
         set CLASSPATH=whatever
     end
 
-The simplest form of a retrieve that will actually do something looks like
-the following.  You need to have a prerequisite package that manipulates the
-variable in a way that requires expansion:
+If, however, the [[base package|Package-base]] has a
+[[name|Package-Named-vs-Unnamed]] (which means that it will have been
+published), then retrieval will happen.  So, one could have the above
+`package.fig` and do
 
-    config default
-        add CLASSPATH=@/some.jar
-    end
+    fig --publish foo/alpha
+    fig --update-if-missing foo/alpha
 
-And then you need to depend upon that:
+and the files will be retrieved.
 
-    retrieve CLASSPATH->from-dependent
-    config default
-        include prerequisite/1
-    end
-
-Also, only retrieve statements in the [[base package|Package-Base]] will have
-any effect.  So, if you have a package "prerequisite" with the following
+Only retrieve statements in the [[base package|Package-Base]] will have any
+effect.  So, if you have a package "prerequisite" with the following
 
     retrieve CLASSPATH->from-prerequisite
     config default
