@@ -51,7 +51,7 @@ may be changed by setting the `$FIG_HOME` environment variable.
     * [[Publishing|Usage-publishing]]
     * [[Installing/Updating|Usage-installing-updating]]
     * [[Runtime use|Usage-runtime]]
-    * [[Querying Net Effects]]
+    * [[Querying|Usage-querying]]
 * [[Statements/Grammar|Statements]]
     * [[environment variable|Statements-environment-variable]]
     * [[asset|Statements-asset]]

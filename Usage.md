@@ -16,3 +16,4 @@ substituted with locations from a given depended upon package.
 * [[Publishing|Usage-publishing]]
 * [[Installing/Updating|Usage-installing-updating]]
 * [[Runtime use|Usage-runtime]]
+* [[Querying|Usage-querying]]

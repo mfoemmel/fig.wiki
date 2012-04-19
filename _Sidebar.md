@@ -7,7 +7,7 @@
     * [[Publishing|Usage-publishing]]
     * [[Installing/Updating|Usage-installing-updating]]
     * [[Runtime use|Usage-runtime]]
-    * [[Querying Net Effects]]
+    * [[Querying|Usage-querying]]
 * [[Statements/Grammar|Statements]]
     * `[[add|Statement-add]]`
     * `[[append|Statement-append]]`
