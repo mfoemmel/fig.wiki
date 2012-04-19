@@ -1,8 +1,14 @@
 # Querying Fig Net Effects
 
 If you've got a long chain of dependencies of packages, it can be challenging
-to figure out the full effects of it.  There are a number of commands for just
-figuring out what's going on.
+to figure out the full effects of it or where a particular setting came from.
+There are a number of commands for just figuring out what's going on.
+
+## `--get VARIABLE`
+
+Emits the net value of a single variable, e.g.
+
+    fig --get LD_LIBRARY_PATH
 
 ## `--list-dependencies`
 
@@ -62,8 +68,8 @@ will give you
     FOO=from_a
 
 Note that the output of `--list-variables` _only_ includes variables that Fig
-actually changes.  If you want to see the net environment produced by Fig, do
-something like this:
+actually changes.  If you want to see the net environment produced by Fig,
+including variables inherited by Fig itself, do something like this:
 
     fig ... -- printenv | sort
 
@@ -77,7 +83,7 @@ Unlike the default behavior which will only look at a single base
 configuration, this option will cause Fig to follow all of the dependencies
 using all the configurations in the [[base package|Package-Base]].  This will
 not follow all configurations in all depended upon packages, only the ones
-reachable by one of the configurations in the starting package.
+reachable by one of the configurations in the [[base package|Package-Base]].
 
 For a simple [[base package|Package-Base]] like
 
