@@ -12,7 +12,9 @@ Emits a list of all versions of all packages that are in the local repository
 Produces a list of all versions of all packages that are in the remote
 repository (`[[$FIG_REMOTE_URL|Environment-variables]]`).
 
-## Lists all of the [[configs|Statement-config]] in a package
+## `--list-configs`
+
+Lists all of the [[configs|Statement-config]] in a package
 
 The configs specified in `package.fig` in the current directory:
 
@@ -22,10 +24,10 @@ The configs for a package in the repository:
 
     fig --list-configs antlr/3.2
 
-## Package dependencies
+## Figuring out package dependencies
 
-[[Querying Net Effects]]
+`[[--list-dependencies|Querying-Dependencies]]`
 
-## Net effects of a package on the environment.
+## Net effects on the environment
 
-[[Querying Net Effects]]
+`[[--list-variables|Querying-Variables]]`

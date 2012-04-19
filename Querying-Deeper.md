@@ -1,83 +1,11 @@
-# Querying Fig Net Effects
+# Delving deeper
 
 If you've got a long chain of dependencies of packages, it can be challenging
-to figure out the full effects of it or where a particular setting came from.
-There are a number of commands for just figuring out what's going on.
+to figure out where a particular setting came from.  You can get more detail
+from both `[[--list-dependencies|Querying-Dependencies]]` and
+`[[--list-variables|Querying-Variables]]` by adding these options.
 
-## `--get VARIABLE`
-
-Emits the net value of a single variable, e.g.
-
-    fig --get LD_LIBRARY_PATH
-
-## `--list-dependencies`
-
-This will give you the total set of packages you're pulling in.
-
-For example, if you have package A which depends upon packages B and C
-which both depend upon package D, running
-
-    fig --list-dependencies A/1.2.3
-
-will give you
-
-    B/2.3.4
-    C/3.4.5
-    D/4.5.6
-
-If there are no dependencies and stdout is connected to a terminal you'll get:
-
-    fig --list-dependencies package-with-no-dependencies/1.2.3
-
-    <no dependencies>
-
-However, if stdout is not connected to a terminal:
-
-    fig --list-dependencies package-with-no-dependencies/1.2.3 | cat
-
-    [no output]
-
-## `--list-variables`
-
-This gives you the environment variables and their values that Fig
-adds/overrides from the environment variables inherited by the invoking program
-(e.g. shell, `cron`, etc.).
-
-Say you've got package A that looks like
-
-    config default
-        set FOO=from_a
-        set BAR=from_a
-
-        include B/1.2.3
-    end
-
-and package B that looks like
-
-    config default
-        set BAR=from_b
-    end
-
-then running
-
-    fig --list-variables A/1.2.3
-
-will give you
-
-    BAR=from_b
-    FOO=from_a
-
-Note that the output of `--list-variables` _only_ includes variables that Fig
-actually changes.  If you want to see the net environment produced by Fig,
-including variables inherited by Fig itself, do something like this:
-
-    fig ... -- printenv | sort
-
-## Delving deeper
-
-The following apply to both `--list-dependencies` and `--list-variables`.
-
-### `--list-all-configs`, a.k.a. "What's everything I can possibly get?"
+## `--list-all-configs`, a.k.a. "What's everything I can possibly get?"
 
 Unlike the default behavior which will only look at a single base
 configuration, this option will cause Fig to follow all of the dependencies
@@ -140,7 +68,7 @@ will emit
     foo/1.2.3
     foo/4.5.6
 
-### `--list-tree`, a.k.a. "Hey, where'd that come from?"
+## `--list-tree`, a.k.a. "Hey, where'd that come from?"
 
 Following the example from `--list-dependencies` above, if you additionally
 specify `--list-tree`, you'll get a nested dependency tree:
