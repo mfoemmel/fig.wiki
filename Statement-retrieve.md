@@ -12,8 +12,8 @@ Note that there is no whitespace allowed around the "`->`".
 The value of the retrieve (the right-hand side of "`->`"):
 
 1. Should be a directory path (it's going to end up being a directory whether
-   you want it to be or not).  If the path is relative, it is relative to the
-   current directory.
+   you want it to be or not).  All paths are relative to the current directory
+   even if they appear to be absolute under normal operating system rules.
 
 1. Is subject to [[substitution of the package name|Expansion-retrieve]].
 
