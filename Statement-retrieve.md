@@ -1,7 +1,9 @@
 # `retrieve`
 
-Specifies a directory, relative to the current directory, to copy files to from
-packages when an environment variable is expanded.
+Specifies a subdirectory, relative to the current directory, to copy files to
+from packages when an [[environment variable|Statements-environment-variable]]
+is expanded.  The path referred to by the variable will be copied to the
+indicated directory.
 
 ## Syntax
 
@@ -12,8 +14,8 @@ Note that there is no whitespace allowed around the "`->`".
 The value of the retrieve (the right-hand side of "`->`"):
 
 1. Should be a directory path (it's going to end up being a directory whether
-   you want it to be or not).  All paths are relative to the current directory
-   even if they appear to be absolute under normal operating system rules.
+   you want it to be or not).  The path is relative to the current directory
+   even if it appears to be absolute under normal operating system rules.
 
 1. Is subject to [[substitution of the package name|Expansion-retrieve]].
 
