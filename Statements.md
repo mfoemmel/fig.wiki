@@ -17,7 +17,7 @@ A quick summary of the Fig grammar:
     resource [path | URL]
     archive  [path | URL]
 
-    retrieve VARIABLE->path
+    retrieve VARIABLE->relative/path/to/directory
 
     config name
         set VARIABLE=value

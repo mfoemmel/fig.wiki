@@ -15,7 +15,7 @@ kind of statement:
 
     archive path/somefile.tar.gz
     resource foo/*.jar
-    retrieve LOCATION_VARIABLE->some-relative-path/[package]
+    retrieve LOCATION_VARIABLE->some-relative-directory-path/[package]
     config default
         set VARIABLE=value
         add CLASSPATH=foo.jar
