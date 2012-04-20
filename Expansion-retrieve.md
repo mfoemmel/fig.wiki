@@ -36,3 +36,5 @@ then the directory structure will look like this after copying:
 
     jars/A/classes.jar
     jars/B/classes.jar
+
+See [[variable expansion|Expansion-variable]] for more.

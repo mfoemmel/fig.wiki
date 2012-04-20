@@ -89,3 +89,8 @@ and a [[base package|Package-Base]] like
     end
 
 then no copying will take place despite the CLASSPATH variable being set.
+
+## Effects
+
+Look at [[variable expansion|Expansion-variable]] to learn what exactly happens
+when these statements are processed.
