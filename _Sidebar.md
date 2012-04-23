@@ -8,6 +8,7 @@
     * [[Installing/Updating|Usage-installing-updating]]
     * [[Runtime use|Usage-runtime]]
     * [[Querying|Usage-querying]]
+    * [[Creating a tarball|Usage-creating-a-tarball]]
 * [[Statements/Grammar|Statements]]
     * `[[add|Statement-add]]`
     * `[[append|Statement-append]]`
