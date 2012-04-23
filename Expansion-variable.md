@@ -2,8 +2,11 @@
 
 The values of `[[set|Statement-set]]` statements and the components of [[path
 statements|Statements-path]] are subject to expansion of at signs (`@`) and
-based upon `[[retrieve|Statement-retrieve]]` statements.  These substitutions
-work under the assumption that the variables represent filesystem paths.
+based upon `[[retrieve|Statement-retrieve]]` statements.
+
+Fig works under the assumption that any variable could represent a filesystem
+path, so these expansions are applied to any variable manipulated within Fig.
+Environment variables inherited by Fig are not subject to this.
 
 ## When expansion will occur
 
@@ -15,9 +18,14 @@ updating or not.  (Theoretically, this should not affect the behavior of
 programs that correctly use the effects of [[environment
 variables|Statements-environment-variable]].)
 
-## Summary
+## Preventing expansion
 
-### At signs
+As the author of a package, you can prevent at sign expansion by escaping the
+at sign (see below).  There is no way to prevent the
+`[[retrieve|Statement-retrieve]]` statements in a package using your package
+from taking effect.
+
+## At signs
 
 First, all at signs (`@`) are replaced with the base directory of the package,
 unless escaped.  E.g., for a [[named package|Package-Named-vs-Unnamed]]
@@ -28,8 +36,9 @@ containing
     end
 
 the value of `VARIABLE` will have `@` replaced with a subdirectory of
-`[[$FIG_HOME|Environment-variables]]`.  Unsurprisingly, the value of `VARIABLE`
-given
+`[[$FIG_HOME|Environment-variables]]`.  You can prevent the expansion from
+happening (if, say, you need an at sign as part of the value) by escaping with
+a backslash.  For example, the value of `VARIABLE` given
 
     config default
         set VARIABLE=FOO\@BAR
@@ -37,7 +46,7 @@ given
 
 will be "FOO@BAR".
 
-### Retrieves
+## Retrieves
 
 After at sign substitution, [[retrieves|Statement-retrieve]] are taken account.
 Since a `retrieve` will change the path for a given file or directory, the
@@ -61,11 +70,34 @@ that you need preserved.  If these statements are in effect:
 Then, `somefile` will be copied into `somedirectory/baz` and `SOMEPATH` will be
 set to "somedirectory/baz/somefile".
 
-## Details
+### Directories vs. files
 
-### At signs
+The value of a retrieve is always treated as a subdirectory of the current
+directory (even if it has a leading slash).
 
-### Retrieves
+If the value of a variable points to a file, then the file will end up in the
+retrieve directory.
 
-* Directories vs regular files.
-* "//" preservation.
+If the value of a variable points to a directory, then the directory's contents
+will end up in the retrieve directory; the variable directory itself does not
+have a representation in the retrieve directory.
+
+Given statements
+
+    retrieve SOMEPATH->somedirectory
+    set SOMEPATH=@/wherever/example.txt
+
+the file will end up in "`somedirectory/example.txt`".
+
+Given a "wherever" directory containing
+
+    alpha.ext
+    subdirectory/beta.otherext
+
+and statements
+
+    retrieve SOMEPATH->somedirectory
+    set SOMEPATH=@/wherever
+
+the retrieve will create paths "`somedirectory/alpha.ext`" and
+"`somedirectory/subdirectory/beta.otherext`".

@@ -90,6 +90,22 @@ and a [[base package|Package-Base]] like
 
 then no copying will take place despite the CLASSPATH variable being set.
 
+Retrieve processing happens each time a variable is manipulated.  Given a
+published package like
+
+    retrieve->[package]/bin
+    config default
+        add PATH=@/a
+        add PATH=@/b
+        add PATH=@/c
+    end
+
+running
+
+    fig package/version -- whatever
+
+will result in three copy operations.
+
 ## Effects
 
 Look at [[variable expansion|Expansion-variable]] to learn what exactly happens
