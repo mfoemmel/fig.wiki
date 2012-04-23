@@ -14,6 +14,9 @@ time), language agnostic (Java doesn't get preferential treatment), and work
 with executables as well as libraries. And unlike APT, Fig is cross platform
 and project-oriented.  (See also [[Fig versus Maven]].)
 
+Unlike other package-management tools, there is no existence of a package
+outside of a repository, i.e. there's no equivalent of a `.deb` or `.jar` file.
+
 ## Long version
 
 Fig is a utility for configuring environments and managing dependencies across
