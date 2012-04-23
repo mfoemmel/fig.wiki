@@ -23,6 +23,7 @@
     * [[Overrides]]
 * Terminology
     * [[Base Package|Package-Base]]
+    * [[Named/Unnamed Package|Package-Named-vs-Unnamed]]
     * [[Package Descriptor]]
 * [[Examples]]
 * [[Configuration]]
