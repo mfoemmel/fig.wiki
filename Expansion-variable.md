@@ -12,9 +12,9 @@ Environment variables inherited by Fig are not subject to this.
 
 Variable expansion only happens in [[named packages|Package-Named-vs-Unnamed]].
 Furthermore, since `[[retrieve|Statement-retrieve]]` statements are only
-effective if `--update` or `--update-if-missing` are specified on the [[command
-line]], you can get different values for variables based upon whether you're
-updating or not.  (Theoretically, this should not affect the behavior of
+effective if `--update` or `--update-if-missing` are specified on the
+[[command-line]], you can get different values for variables based upon whether
+you're updating or not.  (Theoretically, this should not affect the behavior of
 programs that correctly use the effects of [[environment
 variables|Statements-environment-variable]].)
 
