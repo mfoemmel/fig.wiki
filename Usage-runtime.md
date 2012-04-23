@@ -31,7 +31,7 @@ active configuration in your [[base package|Package-Base]] will be run.  E.g.
 given a `package.fig` in the current directory containing
 
     config default
-        command echo Hello, I am here!
+        command "echo Hello, I am here!"
     end
 
 running
@@ -41,7 +41,7 @@ running
 will result in the obvious output.  Similarly, with a "fig-example" package containing
 
     config build
-        command make
+        command "make"
     end
 
 running
@@ -54,7 +54,7 @@ You can give extra parameters to the command using the `--command-extra-args`
 option.  Given a [[base package|Package-Base]] like
 
     config default
-        command echo Hello,
+        command "echo Hello,"
     end
 
 running
