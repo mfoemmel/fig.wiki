@@ -24,11 +24,14 @@ handle on the things that you want, e.g.
 
     resource documentation/vitally-important-instructions.txt
     config default
-        DOCUMENTATION=@/documentation
+        DIRECTIONS=@/documentation/vitally-important-instructions.txt
     end
 
 This has to be the case all the way up the dependency chain; your dependencies'
 dependencies' dependencies need to give you these hooks.
+
+You can use `[[--list-dependencies|Querying-Dependencies]]` to find everything
+you depend upon.
 
 ## Requirements for your base package
 
@@ -44,16 +47,96 @@ There's nothing unusual about the former; you just use
         include dependency-three/whatever-version
     end
 
-Specifying where to put files requires a bit of planning.  In a simple world
-where you know there are no conflicting file names, you can just give a flat
-layout in your `[[retrieve|Statement-retrieve]]` statements.  Common cases
-would be for programs that should be in the `PATH` and jar files that should be
-in `CLASSPATH`
+Specifying where to put files requires a bit of planning.  You also need to
+understand how [[retrieve|Expansion-retrieve]] and
+[[variable|Expansion-variable]] expansions work.
+
+### When life is peaches and cream
+
+In a simple world where you know there are no conflicting file names, you can
+just give a flat layout in your `[[retrieve|Statement-retrieve]]` statements.
+Common cases would be for programs that should be in the `PATH` and jar files
+that should be in `CLASSPATH`
 
     retrieve PATH->bin
     retrieve CLASSPATH->lib/jars
     config default
         include ...
+        include ...
+        ...
+    end
+
+There's nothing preventing you from putting multiple things into the same
+directory.  Say one of your dependencies has separate `SCRIPTS` and `BINARIES`
+variables:
+
+    retrieve SCRIPTS->bin
+    retrieve BINARIES->bin
+    config default
+        include ...
+        include ...
+        ...
+    end
+
+### Things get complicated
+
+When you've got dependencies that can have files containing the same names, you
+need to figure out how you're going to break out your directory structure.
+
+#### Isolated packages
+
+One scheme is to put the entire contents of packages into their own
+directories, then, if necessary, put symlinks into your directories that point
+to the correct file within a package.
+
+    bin/
+    jars/
+    lib/
+    packages/
+        dependency-a/
+            bin/
+            jars/
+            lib/
+        dependency-b/
+            bin/
+            jars/
+            lib/
+        ...
+
+To get this to happen, define your [[base package|Package-Base]] something like
+this:
+
+    retrieve PATH->packages/[package]/bin
+    retrieve CLASSPATH->packages/[package]/jars
+    retrieve LD_LIBRARY_PATH->packages/[package]/lib
+    config default
+        include ...
+        include ...
+        ...
+    end
+
+#### Minimal segregation
+
+An alternative is to keep a single base directory structure and break things
+out under those.  Say you want a file layout like
+
+    bin/
+    jars/
+        dependency-a/
+        dependency-b/
+        ...
+    lib
+        dependency-a/
+        dependency-b/
+        ...
+
+You can get this sort of thing with a [[base package|Package-Base]] that looks
+like:
+
+    retrieve PATH->bin
+    retrieve CLASSPATH->jars/[package]
+    retrieve LD_LIBRARY_PATH->lib/[package]
+    config default
         include ...
         include ...
         ...
@@ -61,9 +144,46 @@ in `CLASSPATH`
 
 ## Building the tarball
 
-    (cd mystuff-v1.2.3 && fig --update --file ../package.fig)
-    tar zktf mystuff-v1.2.3.tar.gz mystuff-v1.2.3
+Assuming you're creating tarballs with versioned contents (the tarball contains
+a single base directory with everything else within that), you've got to deal
+with the issue that Fig only works based upon the current directory.
+
+    mkdir my-system-v1.2.3
+
+    # Do whatever you need to to put your stuff in the directory.
+
+    (cd my-system-v1.2.3 && fig --update --file path/to/package.fig)
+    tar zktf my-system-v1.2.3.tar.gz my-system-v1.2.3
 
 ## Requirements for your run time
 
-Set up variables required by your dependencies.  Problems with "`--`" variables.
+Since you're stepping outside the bounds of Fig's runtime, you need to take
+care of the environment yourself.  Since you had to specify variables for your
+`[[retrieve|Statement-retrieve]]` statements, you've got a good start on
+identifying what you need to set up.  One thing to watch out for is variables
+using sub-path preservation, i.e. they've put "`//`" into their values.  For
+example, if one of your dependencies does something like
+
+    # This will do a recursive search for jar files.
+    resource jars/**/*.jar
+    config default
+        add CLASSPATH=@/jars/one.jar
+        add CLASSPATH=@/jars/two.jar
+        add CLASSPATH=@/jars//subsystem-a/bing.jar
+        add CLASSPATH=@/jars//subsystem-a/bang.jar
+        add CLASSPATH=@/jars//subsystem-a/bong.jar
+        add CLASSPATH=@/jars//subsystem-b/alpha.jar
+        add CLASSPATH=@/jars//subsystem-b/beta.jar
+    end
+
+then you're not going to have a single directory containing all the jar files
+from that package.
+
+Unfortunately, your `[[retrieve|Statement-retrieve]]` statements may not cover
+all the variables you need; a package may define any number of environment
+variables not related to files.  You need to ensure that those are set up at
+run time.  To make sure that you've covered everything, you probably want to
+use `[[--list-variables|Querying-Variables]]` (potentially with the
+`[[--list-tree|Querying-Deeper]]` option as well).
+
+    fig --list-variables --list-tree
