@@ -160,8 +160,8 @@ with the issue that Fig only works based upon the current directory.
 ## Requirements for your run time
 
 Since you're stepping outside the bounds of Fig's runtime, you need to take
-care of the environment yourself.  Since you had to specify variables for your
-`[[retrieve|Statement-retrieve]]` statements, you've got a good start on
+care of the environment yourself.  You had to specify variables for your
+`[[retrieve|Statement-retrieve]]` statements, so you've got a good start on
 identifying what you need to set up.  One thing to watch out for is variables
 using sub-path preservation, i.e. they've put "`//`" into their values.  For
 example, if one of your dependencies does something like
