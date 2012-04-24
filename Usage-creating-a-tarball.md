@@ -36,11 +36,7 @@ you depend upon.
 ## Requirements for your base package
 
 In your [[base package|Package-Base]], you need to one, declare your
-dependencies, and two, tell Fig where to put files.  Since you're going to be
-doing everything else outside of Fig, you don't need to use any features other
-than `[[include|Statement-include]]` and `[[retrieve|Statement-retrieve]]`
-statements.  (Well, you'll need a "default" `[[config|Statement-config]]` block
-to put the includes in.)
+dependencies, and two, tell Fig where to put files.
 
 There's nothing unusual about the former; you just use
 `[[include|Statement-include]]` statements.
@@ -55,12 +51,17 @@ Specifying where to put files requires a bit of planning.  You also need to
 understand how [[retrieve|Expansion-retrieve]] and
 [[variable|Expansion-variable]] expansions work.
 
+Since you're going to be doing everything else outside of Fig, you don't need
+to use any features other than `[[include|Statement-include]]` and
+`[[retrieve|Statement-retrieve]]` statements.  (Well, you'll need a "default"
+`[[config|Statement-config]]` block to put the includes in.)
+
 ### When life is peaches and cream
 
 In a simple world where you know there are no conflicting file names, you can
 just give a flat layout in your `[[retrieve|Statement-retrieve]]` statements.
-Common cases would be for programs that should be in the `PATH` and jar files
-that should be in `CLASSPATH`
+One common case is for systems that consist of scripts for Java programs that
+should be in the `PATH` with jar files that should be in `CLASSPATH`.
 
     retrieve PATH->bin
     retrieve CLASSPATH->lib/jars
