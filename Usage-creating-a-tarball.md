@@ -82,6 +82,8 @@ variables:
 
 When you've got dependencies that can have files containing the same names, you
 need to figure out how you're going to break out your directory structure.
+(Note that you need to understand [[retrieve expansion|Expansion-retrieve]] in
+order to understand the "`[package]`" usage in the examples below.)
 
 #### Isolated packages
 
