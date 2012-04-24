@@ -36,7 +36,11 @@ you depend upon.
 ## Requirements for your base package
 
 In your [[base package|Package-Base]], you need to one, declare your
-dependencies, and two, tell Fig where to put files.
+dependencies, and two, tell Fig where to put files.  Since you're going to be
+doing everything else outside of Fig, you don't need to use any features other
+than `[[include|Statement-include]]` and `[[retrieve|Statement-retrieve]]`
+statements.  (Well, you'll need a "default" `[[config|Statement-config]]` block
+to put the includes in.)
 
 There's nothing unusual about the former; you just use
 `[[include|Statement-include]]` statements.
