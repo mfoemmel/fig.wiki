@@ -24,7 +24,7 @@ handle on the things that you want, e.g.
 
     resource documentation/vitally-important-instructions.txt
     config default
-        DIRECTIONS=@/documentation/vitally-important-instructions.txt
+        set DIRECTIONS=@/documentation/vitally-important-instructions.txt
     end
 
 This has to be the case all the way up the dependency chain; your dependencies'
