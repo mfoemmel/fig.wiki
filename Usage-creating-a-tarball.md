@@ -87,8 +87,8 @@ variables:
 
 When you've got dependencies that can have files containing the same names, you
 need to figure out how you're going to break out your directory structure.
-(Note that you need to understand [[retrieve expansion|Expansion-retrieve]] in
-order to understand the "`[package]`" usage in the examples below.)
+(You need to understand [[retrieve expansion|Expansion-retrieve]] in order to
+understand the "`[package]`" usage in the examples below.)
 
 #### Isolated packages
 
@@ -160,7 +160,7 @@ with the issue that Fig only works based upon the current directory.
     # Do whatever you need to to put your stuff in the directory.
 
     (cd my-system-v1.2.3 && fig --update --file path/to/package.fig)
-    tar zktf my-system-v1.2.3.tar.gz my-system-v1.2.3
+    tar zcf my-system-v1.2.3.tar.gz my-system-v1.2.3
 
 ## Requirements for your run time
 
