@@ -157,7 +157,7 @@ with the issue that Fig only works based upon the current directory.
 
     mkdir my-system-v1.2.3
 
-    # ... whatever you need do to put your stuff in the directory ...
+    # ... whatever you need to do to put your stuff in the directory ...
 
     # Use parentheses to create a subshell with its own current directory:
     (cd my-system-v1.2.3 && fig --update --file path/to/package.fig)
