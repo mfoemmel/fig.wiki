@@ -56,8 +56,8 @@ variable is done.
 
 Even if the variable is referenced, the statement will have no effect if the
 variable doesn't require any expansion, which is always the case within an
-[[unnamed package|Package-Named-vs-Unnamed]] with no prerequisites, e.g. a
-`package.fig` file containing:
+[[unnamed package|Package-Named-vs-Unnamed]], e.g. a `package.fig` file
+containing:
 
     retrieve CLASSPATH->some/directory/to/copy/jar/files/to
     config default
