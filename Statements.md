@@ -14,12 +14,15 @@ sections may be helpful in organizing these concerns.
 A quick summary of the Fig grammar:
 
     # Shell/Awk/Perl/Ruby/etc.-like comments
+    #
+    # Order of statements at the file level is NOT significant.
     resource [path | URL]
     archive  [path | URL]
 
     retrieve VARIABLE->relative/path/to/directory
 
     config name
+        # Order of statements within a config IS significant.
         set VARIABLE=value
         add VARIABLE=value
         include package/version:config [override package/version [...]]
