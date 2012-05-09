@@ -4,7 +4,8 @@ Specifies a value to be prepended to a `PATH`-like environment variable, e.g.
 `CLASSPATH` for Java.  Does not include the delimiter within the variable, just
 the component value.  There are three synonymous names for this statement:
 `[[add|Statement-add]]`, `[[append|Statement-append]]`, and
-`[[path|Statement-path]]`
+`[[path|Statement-path]]`.  Can also be specified by the `--append` option on
+the command-line.
 
 Component values are subject to [[expansion|Expansion-variable]].  If expansion
 occurs, `[[retrieve|Statement-retrieve]]` statements may be activated.

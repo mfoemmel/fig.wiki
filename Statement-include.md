@@ -13,6 +13,8 @@ Where `package-descriptor` is a [[package-descriptor]] and overrides'
 `package/version` are also [[package descriptors|package descriptor]], but the
 config portion is not allowed.
 
+Can also be specified on the [[command-line]] via the `--include` option.
+
 ## Pull one configuration into another
 
 You can get the effects of one configuration in another by using the name of

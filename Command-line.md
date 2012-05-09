@@ -77,6 +77,9 @@ package.fig file: `[[append|Statement-append]]`,
         --command-extra-args         end of Fig options; anything after this is appended to the end of a
                                      "command" statement in a "config" block.
 
+If you aren't publishing, then these will be applied prior to loading the
+[[base package|Package-Base]].
+
 ## [[Repository maintenance|Usage-installing-updating]]
 
     -u, --update                     check remote repo for updates and download to $FIG_HOME as necessary

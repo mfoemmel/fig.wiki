@@ -6,8 +6,9 @@ are things like `--list-local` and `--list-remote`.)
 
 ## Source
 
-The base package comes from a local file or from a repository; this determines
-whether the package is [[named or not|Package-Named-vs-Unnamed]].
+The base package comes from a local file, the command-line or from a
+repository; this determines whether the package is [[named or
+not|Package-Named-vs-Unnamed]].
 
 With the exception of publishing commands, if a [[package
 descriptor|Package-Descriptor]] is specified on the command-line, the base
@@ -22,8 +23,8 @@ or not**.
 
 If publishing (`--publish` or `--publish-local` is specified on the
 [[command-line]]), then the [[package descriptor|Package-Descriptor]] is the
-name to publish to; the base package comes from the filesystem and is
-[[unnamed|Package-Named-vs-Unnamed]].
+name to publish to; the base package comes from the filesystem or other
+command-line options and is [[unnamed|Package-Named-vs-Unnamed]].
 
 ## From a file
 
@@ -48,6 +49,16 @@ comes from:
     fig --file different.fig -- echo foo
 
 For any of these, the base package is [[unnamed|Package-Named-vs-Unnamed]].
+
+## From the command-line
+
+If you are publishing (`--publish` or `--publish-local`), you can use `--set`,
+`--append`, `--include`, `--archive`, and `--resource` to define the base
+package.
+
+If you are not publishing, the base package will come from a file or a
+descriptor, but the `--set`, `--append`, and `--include` options will be
+applied before the base package is loaded.
 
 ## From a descriptor
 
