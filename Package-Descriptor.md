@@ -4,9 +4,9 @@ Both in a `package.fig` file and on the command-line, there is a need to refer
 to packages and their configurations.  This is done via package descriptors.
 
 A descriptor is of the form "package/version:config".  Which components are
-required or disallowed depends upon the operation.  If the version is not
-necessary, then the slash is left off.  If the config is not necessary, the
-colon is left off.
+required or disallowed depends upon the operation; in all cases, a version
+cannot be specified without a package.  If the version is not necessary, then
+the slash is left off.  If the config is not necessary, the colon is left off.
 
 The characters for all three components are restricted to alphanumerics,
 underscore, hyphen, and period.
