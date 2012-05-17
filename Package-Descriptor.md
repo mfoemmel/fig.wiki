@@ -11,6 +11,10 @@ the slash is left off.  If the config is not necessary, the colon is left off.
 The characters for all three components are restricted to alphanumerics,
 underscore, hyphen, and period.
 
+Since versions are free-form, Fig has no concept of version ordering.  It is
+not possible to ask whether one version of a package is greater than another.
+Version equality is the only possible comparison.
+
 Examples of valid package descriptors:
 
     package
