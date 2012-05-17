@@ -5,6 +5,9 @@ from packages when an [[environment variable|Statements-environment-variable]]
 is expanded.  The path referred to by the variable will be copied to the
 indicated directory.
 
+To be clear, this statement does not perform any action on its own.  It creates
+a side-effect on the manipulation of an environment variable.
+
 ## Syntax
 
     retrieve VARIABLE->some/directory/path
