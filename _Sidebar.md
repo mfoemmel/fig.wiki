@@ -9,7 +9,6 @@
     * [[Runtime use|Usage-runtime]]
     * [[Querying|Usage-querying]]
     * [[Creating a tarball|Usage-creating-a-tarball]]
-    * [[Gotchas]]
 * [[Statements/Grammar|Statements]]
     * `[[add|Statement-add]]`
     * `[[append|Statement-append]]`
