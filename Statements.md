@@ -22,7 +22,8 @@ A quick summary of the Fig grammar:
     retrieve VARIABLE->relative/path/to/directory
 
     config name
-        # Order of statements within a config IS significant.
+        # Order of statements within a config IS significant (except for
+        # overrides).
         set VARIABLE=value
         add VARIABLE=value
         override package/version
@@ -31,8 +32,8 @@ A quick summary of the Fig grammar:
     end
 
 The `package/version:config` in the `[[include|Statement-include]]` and
-`[[override|Statement-override]]` above are [[package descriptors|package
-descriptor]].
+`package/version` in the `[[override|Statement-override]]` above are [[package
+descriptors|package descriptor]].
 
 ## Statements solely related to package creation.
 
