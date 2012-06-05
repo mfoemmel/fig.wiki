@@ -58,7 +58,7 @@ package.
 
 If you are not publishing, the base package will come from a file or a
 descriptor, but the `--set`, `--append`, and `--include` options will be
-applied before the base package is loaded.
+applied after the base package is loaded.
 
 ## From a descriptor
 

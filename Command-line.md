@@ -6,6 +6,7 @@
     fig {--publish | --publish-local} DESCRIPTOR
         [--resource PATH]
         [--archive  PATH]
+        [--override  DESCRIPTOR]
         [--include  DESCRIPTOR]
         [--force]
         [...]
@@ -56,11 +57,13 @@ invoked.
 
 The following are equivalent to the statements by the same name in a
 package.fig file: `[[append|Statement-append]]`,
-`[[include|Statement-include]]`, `[[set|Statement-set]]`,
-`[[archive|Statement-archive]]`, and `[[resource|Statement-append]]`
+`[[override|Statement-override]]`, `[[include|Statement-include]]`,
+`[[set|Statement-set]]`, `[[archive|Statement-archive]]`, and
+`[[resource|Statement-append]]`
 
     -p, --append VARIABLE=VALUE      append (actually, prepend) VALUE to PATH-like environment variable VARIABLE
     -i, --include DESCRIPTOR         include package/version:config specified in DESCRIPTOR in environment
+        --override DESCRIPTOR        dictate version of package as specified in DESCRIPTOR
     -s, --set VARIABLE=VALUE         set environment variable VARIABLE to VALUE
         --archive PATH               include PATH archive in package (when using --publish)
         --resource PATH              include PATH resource in package (when using --publish)

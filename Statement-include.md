@@ -6,12 +6,10 @@ dependencies.
 ## Syntax
 
     config something
-        include package-descriptor [override package/version [...]]
+        include package-descriptor
     end
 
-Where `package-descriptor` is a [[package-descriptor]] and overrides'
-`package/version` are also [[package descriptors|package descriptor]], but the
-config portion is not allowed.
+Where `package-descriptor` is a [[package-descriptor]].
 
 Can also be specified on the [[command-line]] via the `--include` option.
 
@@ -37,42 +35,9 @@ specify a configuration in the other package.
         include somepackage/1.2.3:some_non_default_configuration
     end
 
-Dependency version conflicts can be resolved by [[using `override`
-clauses|Overrides]].
+Note that the configuration from the other package will be incorporated into
+the including configuration as above; if no configuration is specified in the
+[[package-descriptor]], a configuration named "default" will be looked for.
 
-Say you've got a "base-dependency" package.  Then, in the `package.fig` for
-"middle-dependency-a" you have
-
-    config default
-        include base-dependency/1.2.3
-    end
-
-And in the `package.fig` for "middle-dependency-b" you have
-
-    config default
-        include base-dependency/3.2.1
-    end
-
-Finally, in the `package.fig` for the package you're working on you've got
-
-    config default
-        include middle-dependency-a
-        include middle-dependency-b
-    end
-
-This will produce a conflicting requirement on "base-dependency".  Resolve this
-by either matching the version of one dependency to another:
-
-    config default
-        include middle-dependency-a override base-dependency/3.2.1
-        include middle-dependency-b
-    end
-
-Or specify the same version to both:
-
-    config default
-        include middle-dependency-a override base-dependency/2.2.2
-        include middle-dependency-b override base-dependency/2.2.2
-    end
-
-Multiple `override` clauses can be specified in a single `include` statement.
+Version conflicts of included packages by included packages can be resolved by
+`[[override|Statement-override]]` statements.

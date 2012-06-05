@@ -1,0 +1,44 @@
+# `override`
+
+Resolves package version conflicts in [[included|Statement-include]] packages.
+
+Say you've got a "base-dependency" package.  Then, in the `package.fig` for
+"middle-dependency-a" you have
+
+    config default
+        include base-dependency/1.2.3
+    end
+
+And in the `package.fig` for "middle-dependency-b" you have
+
+    config default
+        include base-dependency/3.2.1
+    end
+
+Finally, in the `package.fig` for the package you're working on you've got
+
+    config default
+        include middle-dependency-a
+        include middle-dependency-b
+    end
+
+This will produce a conflicting requirement on "base-dependency".  Resolve this
+by specifying one version to override any inclusion anywhere below the current
+config
+
+    config default
+        override base-dependency/3.2.1
+        include middle-dependency-a
+        include middle-dependency-b
+    end
+
+## Syntax
+
+    config something
+        override package/version
+    end
+
+The `package/version` is specified as a [[package descriptors|package
+descriptor]] where config portion is not allowed.
+
+Can also be specified on the [[command-line]] via the `--override` option.

@@ -61,9 +61,9 @@ may be changed by setting the `$FIG_HOME` environment variable.
     * [[asset|Statements-asset]]
     * `[[command|Statement-command]]`
     * `[[config|Statement-config]]`
+    * `[[override|Statement-override]]`
     * `[[include|Statement-include]]`
     * `[[retrieve|Statement-retrieve]]`
-    * [[Overrides]]
 * Terminology
     * [[Base Package|Package-Base]]
     * [[Named/Unnamed Package|Package-Named-vs-Unnamed]]

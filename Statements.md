@@ -25,12 +25,14 @@ A quick summary of the Fig grammar:
         # Order of statements within a config IS significant.
         set VARIABLE=value
         add VARIABLE=value
-        include package/version:config [override package/version [...]]
+        override package/version
+        include package/version:config
         command "echo some command to run"
     end
 
 The `package/version:config` in the `[[include|Statement-include]]` and
-`override` above are [[package descriptors|package descriptor]].
+`[[override|Statement-override]]` above are [[package descriptors|package
+descriptor]].
 
 ## Statements solely related to package creation.
 
@@ -46,4 +48,5 @@ The `package/version:config` in the `[[include|Statement-include]]` and
 ## Statements for both publish and run time.
 
 * `[[config|Statement-config]]`
+* `[[override|Statement-override]]`
 * `[[include|Statement-include]]`

@@ -16,11 +16,11 @@
     * `[[command|Statement-command]]`
     * `[[config|Statement-config]]`
     * `[[include|Statement-include]]`
+    * `[[override|Statement-override]]`
     * `[[path|Statement-path]]`
     * `[[resource|Statement-resource]]`
     * `[[retrieve|Statement-retrieve]]`
     * `[[set|Statement-set]]`
-    * [[Overrides]]
 * Terminology
     * [[Base Package|Package-Base]]
     * [[Named/Unnamed Package|Package-Named-vs-Unnamed]]
