@@ -8,6 +8,9 @@ indicated directory.
 To be clear, this statement does not perform any action on its own.  It creates
 a side-effect on the manipulation of an environment variable.
 
+Note that this statement goes around the major design philosophy of Fig: you
+shouldn't care where anything is located.
+
 ## Syntax
 
     retrieve VARIABLE->some/directory/path
