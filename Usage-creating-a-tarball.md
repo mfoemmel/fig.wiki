@@ -48,7 +48,7 @@ There's nothing unusual about the former; you just use
     end
 
 Specifying where to put files requires a bit of planning.  You also need to
-understand how [[retrieve|Expansion-retrieve]] and
+understand how [[retrieve|retrieve expansion]] and
 [[variable|variable expansion]] expansions work.
 
 Since you're going to be doing everything else outside of Fig, you don't need
@@ -87,7 +87,7 @@ variables:
 
 When you've got dependencies that can have files containing the same names, you
 need to figure out how you're going to break out your directory structure.
-(You need to understand [[retrieve expansion|Expansion-retrieve]] in order to
+(You need to understand [[retrieve expansion|retrieve expansion]] in order to
 understand the "`[package]`" usage in the examples below.)
 
 #### Isolated packages

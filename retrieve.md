@@ -23,7 +23,7 @@ The value of the retrieve (the right-hand side of "`->`"):
    you want it to be or not).  The path is relative to the current directory
    even if it appears to be absolute under normal operating system rules.
 
-1. Is subject to [[substitution of the package name|Expansion-retrieve]].
+1. Is subject to [[substitution of the package name|retrieve expansion]].
 
 ## Reason for existence
 
