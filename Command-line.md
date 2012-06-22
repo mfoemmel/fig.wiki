@@ -1,25 +1,48 @@
 # Command-line Usage
 
-    fig [...] [DESCRIPTOR] [--update | --update-if-missing] [-- COMMAND]
-    fig [...] [DESCRIPTOR] [--update | --update-if-missing] [--command-extra-args VALUES]
+    fig [...] [DESCRIPTOR] [-- COMMAND]
+    fig [...] [DESCRIPTOR] --command-extra-args VALUES
+
+    fig {-g | --get} VARIABLE                                  [DESCRIPTOR] [...]
+    fig --list-dependencies [--list-tree] [--list-all-configs] [DESCRIPTOR] [...]
+    fig --list-variables    [--list-tree] [--list-all-configs] [DESCRIPTOR] [...]
+    fig --list-configs                                         [DESCRIPTOR] [...]
+    fig --dump-package-definition-text                         [DESCRIPTOR] [...]
+    fig --dump-package-definition-parsed                       [DESCRIPTOR] [...]
+    fig {--list-local | --list-remote}                                      [...]
 
     fig {--publish | --publish-local} DESCRIPTOR
-        [--resource PATH]
-        [--archive  PATH]
-        [--override  DESCRIPTOR]
-        [--include  DESCRIPTOR]
+        [--resource       PATH]
+        [--archive        PATH]
+        [{-i | --include} DESCRIPTOR]
+        [--override       DESCRIPTOR]
         [--force]
         [...]
 
     fig --clean DESCRIPTOR [...]
 
-    fig --get VARIABLE                                         [DESCRIPTOR] [...]
-    fig --list-configs                                         [DESCRIPTOR] [...]
-    fig --list-dependencies [--list-tree] [--list-all-configs] [DESCRIPTOR] [...]
-    fig --list-variables [--list-tree] [--list-all-configs]    [DESCRIPTOR] [...]
-    fig {--list-local | --list-remote}                                      [...]
+    fig --help
+    fig --help-long
+    fig --options
+    fig {-v | --version}
 
-    fig {--version | --help}
+Standard options (represented as "[...]" above):
+
+        [-u | --update | -m | --update-if-missing]
+        --update-lock-response TYPE
+
+        [{-s | --set}    VARIABLE=VALUE]
+        [{-p | --append} VARIABLE=VALUE]
+
+        [--file PATH] [--no-file]
+        [{-c | --config} CONFIG]
+
+        [-l | --login]
+
+        [--log-level LEVEL] [--log-config PATH]
+        [--figrc PATH]      [--no-figrc]
+
+        [--suppress-warning-include-statement-missing-version]
 
 A `DESCRIPTOR` is a [[package descriptor]].
 
@@ -31,7 +54,9 @@ specified and whether a publish action is invoked.
 
 ## Fig information
 
-    -?, -h, --help                   display this help text
+    -?, -h, --help                   display short usage summary
+        --help-long                  display full usage
+        --options                    just list Fig options
     -v, --version                    print Fig version
 
 ## [[Repository information|querying]]
@@ -41,12 +66,16 @@ specified and whether a publish action is invoked.
 
 ## [[Package information|querying]]
 
+    -g, --get VARIABLE               print value of environment variable VARIABLE
         --list-configs               list configurations
         --list-dependencies          list package dependencies, recursively
         --list-variables             list all variables defined/used by package and its dependencies
         --list-tree                  for listings, output a tree instead of a list
         --list-all-configs           for listings, follow all configurations of the base package
-    -g, --get VARIABLE               print value of environment variable VARIABLE
+        --dump-package-definition-text
+                                     emit the unparsed definition of the base package, if there is one
+        --dump-package-definition-parsed
+                                     emit the parsed definition of the base package
 
 ## [[Package/configuration specification|package definition]]
 
@@ -55,13 +84,13 @@ specified and whether a publish action is invoked.
         --no-file                    ignore package.fig file in current directory
 
 The following are equivalent to the statements by the same name in a [[package
-definition file]]: `[[append]]`, `[[override]]`, `[[include]]`, `[[set]]`,
+definition file]]: `[[append]]`, `[[set]]`, `[[include]]`, `[[override]]`,
 `[[archive]]`, and `[[resource]]`
 
     -p, --append VARIABLE=VALUE      append (actually, prepend) VALUE to PATH-like environment variable VARIABLE
+    -s, --set VARIABLE=VALUE         set environment variable VARIABLE to VALUE
     -i, --include DESCRIPTOR         include package/version:config specified in DESCRIPTOR in environment
         --override DESCRIPTOR        dictate version of package as specified in DESCRIPTOR
-    -s, --set VARIABLE=VALUE         set environment variable VARIABLE to VALUE
         --archive PATH               include PATH archive in package (when using --publish)
         --resource PATH              include PATH resource in package (when using --publish)
 
@@ -86,6 +115,8 @@ If you aren't publishing, then these will be applied prior to loading the
     -m, --update-if-missing          check remote repo for updates only if package missing from $FIG_HOME
     -l, --login                      login to remote repo as a non-anonymous user
         --clean                      remove package from $FIG_HOME
+        --update-lock-response TYPE  what to do when update lock already exists
+                                       (wait, fail, ignore, default is wait)
 
 ## Output
 
