@@ -9,7 +9,7 @@ dependencies.
         include package-descriptor
     end
 
-Where `package-descriptor` is a [[package-descriptor]].
+Where `package-descriptor` is a [[package descriptor]].
 
 Can also be specified on the [[command-line]] via the `--include` option.
 
@@ -37,7 +37,7 @@ specify a configuration in the other package.
 
 Note that the configuration from the other package will be incorporated into
 the including configuration as above; if no configuration is specified in the
-[[package-descriptor]], a configuration named "default" will be looked for.
+[[package descriptor]], a configuration named "default" will be looked for.
 
 Version conflicts of included packages by included packages can be resolved by
 `[[override]]` statements.

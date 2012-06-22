@@ -11,7 +11,7 @@ repository; this determines whether the package is [[named or
 not|named vs unnamed packages]].
 
 With the exception of publishing commands, if a [[package
-descriptor|Package-Descriptor]] is specified on the command-line, the base
+descriptor|package descriptor]] is specified on the command-line, the base
 package comes from the repository and thus the package is "named".  E.g. if you
 run
 
@@ -22,7 +22,7 @@ then the "foo" package from the repository is used as the base package,
 or not**.
 
 If publishing (`--publish` or `--publish-local` is specified on the
-[[command-line]]), then the [[package descriptor|Package-Descriptor]] is the
+[[command-line]]), then the [[package descriptor|package descriptor]] is the
 name to publish to; the base package comes from the filesystem or other
 command-line options and is [[unnamed|named vs unnamed packages]].
 
@@ -63,7 +63,7 @@ applied after the base package is loaded.
 ## From a descriptor
 
 You can specify a package from the repository using a [[package
-descriptor|Package-Descriptor]] (as long as you aren't using `--publish` or
+descriptor|package descriptor]] (as long as you aren't using `--publish` or
 `--publish-local`):
 
     fig some-package/a-version -- echo foo
