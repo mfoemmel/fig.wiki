@@ -62,7 +62,7 @@ variable is done.
 
 Even if the variable is referenced, the statement will have no effect if the
 variable doesn't require any expansion, which is always the case within an
-[[unnamed package|Package-Named-vs-Unnamed]], e.g. a `package.fig` file
+[[unnamed package|named vs unnamed packages]], e.g. a `package.fig` file
 containing:
 
     retrieve CLASSPATH->some/directory/to/copy/jar/files/to
@@ -71,7 +71,7 @@ containing:
     end
 
 If, however, the [[base package|base package]] has a
-[[name|Package-Named-vs-Unnamed]] (which means that it will have been
+[[name|named vs unnamed packages]] (which means that it will have been
 published), then retrieval will happen.  So, one could have the above
 `package.fig` and do
 

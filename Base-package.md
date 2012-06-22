@@ -8,7 +8,7 @@ are things like `--list-local` and `--list-remote`.)
 
 The base package comes from a local file, the command-line or from a
 repository; this determines whether the package is [[named or
-not|Package-Named-vs-Unnamed]].
+not|named vs unnamed packages]].
 
 With the exception of publishing commands, if a [[package
 descriptor|Package-Descriptor]] is specified on the command-line, the base
@@ -24,7 +24,7 @@ or not**.
 If publishing (`--publish` or `--publish-local` is specified on the
 [[command-line]]), then the [[package descriptor|Package-Descriptor]] is the
 name to publish to; the base package comes from the filesystem or other
-command-line options and is [[unnamed|Package-Named-vs-Unnamed]].
+command-line options and is [[unnamed|named vs unnamed packages]].
 
 ## From a file
 
@@ -48,7 +48,7 @@ comes from:
 
     fig --file different.fig -- echo foo
 
-For any of these, the base package is [[unnamed|Package-Named-vs-Unnamed]].
+For any of these, the base package is [[unnamed|named vs unnamed packages]].
 
 ## From the command-line
 
@@ -68,7 +68,7 @@ descriptor|Package-Descriptor]] (as long as you aren't using `--publish` or
 
     fig some-package/a-version -- echo foo
 
-In this case, the base package has a [[name|Package-Named-vs-Unnamed]].
+In this case, the base package has a [[name|named vs unnamed packages]].
 
 ## Specifying the config
 

@@ -10,7 +10,7 @@ Environment variables inherited by Fig are not subject to this.
 
 ## When expansion will occur
 
-Variable expansion only happens in [[named packages|Package-Named-vs-Unnamed]].
+Variable expansion only happens in [[named packages|named vs unnamed packages]].
 Furthermore, since `[[retrieve]]` statements are only
 effective if `--update` or `--update-if-missing` are specified on the
 [[command-line]], you can get different values for variables based upon whether
@@ -28,7 +28,7 @@ from taking effect.
 ## At signs
 
 First, all at signs (`@`) are replaced with the base directory of the package,
-unless escaped.  E.g., for a [[named package|Package-Named-vs-Unnamed]]
+unless escaped.  E.g., for a [[named package|named vs unnamed packages]]
 containing
 
     config default
