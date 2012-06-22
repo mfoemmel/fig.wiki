@@ -66,7 +66,7 @@ may be changed by setting the `$FIG_HOME` environment variable.
     * `[[retrieve]]`
 * Terminology
     * [[Base Package|base package]]
-    * [[Named vs Unnamed Packages]
+    * [[Named vs Unnamed Packages]]
     * [[Package Descriptor]]
 * [[Expansions]]
 * [[Examples]]

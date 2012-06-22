@@ -23,7 +23,7 @@
     * `[[set]]`
 * Terminology
     * [[Base Package|base package]]
-    * [[Named vs Unnamed Packages]
+    * [[Named vs Unnamed Packages]]
     * [[Package Descriptor]]
 * [[Examples]]
 * [[Configuration]]
