@@ -21,9 +21,9 @@ then the "foo" package from the repository is used as the base package,
 or not**.
 
 If publishing (`--publish` or `--publish-local` is specified on the
-[[command-line]]), then the [[package descriptor]] is the
-name to publish to; the base package comes from the filesystem or other
-command-line options and is [[unnamed|named vs unnamed packages]].
+[[command-line]]), then the [[package descriptor]] is the name to publish to;
+the base package comes from the filesystem or other command-line options and is
+[[unnamed|named vs unnamed packages]].
 
 ## From a file
 
@@ -52,8 +52,8 @@ For any of these, the base package is [[unnamed|named vs unnamed packages]].
 ## From the command-line
 
 If you are publishing (`--publish` or `--publish-local`), you can use `--set`,
-`--append`, `--include`, `--archive`, and `--resource` to define the base
-package.
+`--append`, `--override`, `--include`, `--archive`, and `--resource` to define
+the base package.
 
 If you are not publishing, the base package will come from a file or a
 descriptor, but the `--set`, `--append`, `--include`, and `--override` options
@@ -70,10 +70,10 @@ In this case, the base package has a [[name|named vs unnamed packages]].
 
 ## Specifying the config
 
-In all the examples above, the "default" `[[config]]` will be
-applied.  If you wish to use a different `config` (or are forced to because
-there is no "default" `config` in the base package), you can specify that via
-`--config` for base packages from files:
+In all the examples above, the "default" `[[config]]` will be applied.  If you
+wish to use a different `config` (or are forced to because there is no
+"default" `config` in the base package), you can specify that via `--config`
+for base packages from files:
 
     fig --file different.fig --config non-default -- echo foo
 

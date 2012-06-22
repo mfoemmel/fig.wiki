@@ -4,8 +4,8 @@ Runtime use is always in effect when you run `fig` if you are not
 [[publishing]] or [[querying]].
 
 You can specify what to run on the [[command-line]] by putting it after a pair
-of hyphens ("`--`"), or, if the [[config block|config]] you're using
-has a `[[command]]` statement in it, you can just let it run.
+of hyphens ("`--`"), or, if the [[config block|config]] you're using has a
+`[[command]]` statement in it, you can just let it run.
 
 ## Explicitly specifying the command
 
@@ -20,7 +20,8 @@ beforehand.  So, for example, running
     fig -- java -classpath $CLASSPATH ...
 
 will result in any `CLASSPATH` manipulations by Fig being ignored because the
-expansion happens before Fig even starts running.  You want to do something like
+expansion happens before Fig even starts running.  You want to do something
+like
 
     fig -- java -classpath '$CLASSPATH' ...
 
@@ -38,7 +39,8 @@ running
 
     fig
 
-will result in the obvious output.  Similarly, with a "fig-example" package containing
+will result in the obvious output.  Similarly, with a "fig-example" package
+containing
 
     config build
         command "make"
@@ -62,5 +64,3 @@ running
     fig --command-extra-args planet
 
 will result in "Hello, planet" being emitted.
-
-

@@ -23,10 +23,9 @@
 
 A `DESCRIPTOR` is a [[package descriptor]].
 
-Almost all operations involve a [[base package]].  Where the
-[[base package]] comes from is determined by whether a
-[[descriptor|package descriptor]] is specified and whether a publish action is
-invoked.
+Almost all operations involve a [[base package]].  Where the [[base package]]
+comes from is determined by whether a [[descriptor|package descriptor]] is
+specified and whether a publish action is invoked.
 
 # Options by type
 

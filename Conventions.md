@@ -2,8 +2,8 @@
 
 ## Variable Names
 
-Environment variables in common use for [[path statements]] and
-corresponding `[[retrieve]]` statements.
+Environment variables in common use for [[path statements]] and corresponding
+`[[retrieve]]` statements.
 
 <table>
 <tr><th>CLASSPATH</th>  <td>Java Class Path</td></tr>

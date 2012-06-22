@@ -69,18 +69,17 @@ definition file]]` file containing:
         set CLASSPATH=whatever
     end
 
-If, however, the [[base package]] has a
-[[name|named vs unnamed packages]] (which means that it will have been
-published), then retrieval will happen.  So, one could have the above
-`package.fig` and do
+If, however, the [[base package]] has a [[name|named vs unnamed packages]]
+(which means that it will have been published), then retrieval will happen.
+So, one could have the above `package.fig` and do
 
     fig --publish foo/alpha
     fig --update-if-missing foo/alpha
 
 and the files will be retrieved.
 
-Only retrieve statements in the [[base package]] will have any
-effect.  So, if you have a package "prerequisite" with the following
+Only retrieve statements in the [[base package]] will have any effect.  So, if
+you have a package "prerequisite" with the following
 
     retrieve CLASSPATH->from-prerequisite
     config default
@@ -113,5 +112,5 @@ will result in three copy operations.
 
 ## Effects
 
-Look at [[variable expansion]] to learn what exactly happens
-when these statements are processed.
+Look at [[variable expansion]] to learn what exactly happens when these
+statements are processed.

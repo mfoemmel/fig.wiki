@@ -6,14 +6,13 @@ default commands.  For all packages, there must either be a configuration named
 command-line or in an `[[include]]` statement.
 
 Statement order within a `config` block is significant (with the exception of
-[[overrides|override]]), e.g. the order that a series of
-`[[add]]` statements is in will determine the order that the
-directories end up in in a PATH-like variable.
+[[overrides|override]]), e.g. the order that a series of `[[add]]` statements
+is in will determine the order that the directories end up in in a PATH-like
+variable.
 
-Contained statement types: [[environment
-variable|environment variable statements]], `[[command]]`,
-`[[include]]`, and `[[override]]`.  Only
-one `[[command]]` is allowed.
+Contained statement types: [[environment variable|environment variable
+statements]], `[[command]]`, `[[include]]`, and `[[override]]`.  Only one
+`[[command]]` is allowed.
 
 ## Syntax
 

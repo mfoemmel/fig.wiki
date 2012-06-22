@@ -107,8 +107,8 @@ play around with Fig, you can have it point to a local directory:
     $ export FIG_REMOTE_URL=file://$(pwd)/remote
 
 Before we publish our package, we'll need to tell Fig which files we want to
-include. We do this by using the `[[resource]]` statement in
-our "package.fig" file:
+include. We do this by using the `[[resource]]` statement in our "package.fig"
+file:
 
     resource bin/hello
 

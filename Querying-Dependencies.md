@@ -4,8 +4,8 @@
 
 This will give you the total set of packages you're pulling in.
 
-For example, if you have package A which depends upon packages B and C
-which both depend upon package D, running
+For example, if you have package A which depends upon packages B and C which
+both depend upon package D, running
 
     fig --list-dependencies A/1.2.3
 

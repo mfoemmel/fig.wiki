@@ -1,6 +1,6 @@
 # `include`
 
-Can be used in two ways: to affect configurations and to declare package
+Can be used in two ways: to combine configurations and to declare package
 dependencies.
 
 ## Syntax

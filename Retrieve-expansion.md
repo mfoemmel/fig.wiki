@@ -1,9 +1,9 @@
 # Expansion of "[package]" in retrieves
 
 In order that files with the same name from different packages don't overwrite
-each other, Fig does package name substitution in
-[[retrieves|retrieve]].  This is done by substituting the string
-"[package]" with the name of the package that is setting the variable.
+each other, Fig does package name substitution in [[retrieves|retrieve]].  This
+is done by substituting the string "[package]" with the name of the package
+that is setting the variable.
 
 For example, given packages A and B that are both defined as:
 

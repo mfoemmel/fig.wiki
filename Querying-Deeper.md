@@ -9,9 +9,9 @@ from both `[[--list-dependencies|Querying-Dependencies]]` and
 
 Unlike the default behavior which will only look at a single base
 configuration, this option will cause Fig to follow all of the dependencies
-using all the configurations in the [[base package]].  This will
-not follow all configurations in all depended upon packages, only the ones
-reachable by one of the configurations in the [[base package]].
+using all the configurations in the [[base package]].  This will not follow all
+configurations in all depended upon packages, only the ones reachable by one of
+the configurations in the [[base package]].
 
 For a simple [[base package]] like
 
@@ -81,9 +81,9 @@ specify `--list-tree`, you'll get a nested dependency tree:
         C/3.4.5
             D/4.5.6
 
-If you don't specify a package descriptor, but you've got a `package.fig`
-file in the current directory with the same dependencies as package A
-above, you'll get
+If you don't specify a package descriptor, but you've got a `package.fig` file
+in the current directory with the same dependencies as package A above, you'll
+get
 
     fig --list-dependencies --list-tree
 

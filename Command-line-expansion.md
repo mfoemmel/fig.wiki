@@ -1,9 +1,9 @@
 # Expansion of "@package" in commands
 
 All arguments of a command to be run, either from Fig's [[command-line]] or a
-`[[command]]` statement are subject to "@package" expansion.
-Anywhere in an argument that an at sign followed by a valid package name is
-found, the directory for that package will be substituted.
+`[[command]]` statement are subject to "@package" expansion.  Anywhere in an
+argument that an at sign followed by a valid package name is found, the
+directory for that package will be substituted.
 
 For either the command-line
 

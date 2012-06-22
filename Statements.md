@@ -32,9 +32,10 @@ A quick summary of the Fig grammar:
         command "echo some command to run"
     end
 
-The `package/version:config` in the `[[include]]` and
-`package/version` in the `[[override]]` above are [[package
-descriptors|package descriptor]].
+The `package/version:config` in the `[[include]]` and `package/version` in the
+`[[override]]` above are [[package descriptors|package descriptor]].
+
+See [[package definition file]] for more.
 
 ## Statements solely related to package creation.
 
