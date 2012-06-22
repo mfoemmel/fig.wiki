@@ -48,7 +48,7 @@ it refers to must be manipulated in a way that requires [[variable
 expansion|variable expansion]].
 
 If nothing uses the environment variable indicated by the statement, the
-statement will have no effect.  So, given a [[base package|Package-Base]] like
+statement will have no effect.  So, given a [[base package|base package]] like
 
     # No retrieving done.
     retrieve CLASSPATH->some/directory/to/copy/jar/files/to
@@ -80,7 +80,7 @@ published), then retrieval will happen.  So, one could have the above
 
 and the files will be retrieved.
 
-Only retrieve statements in the [[base package|Package-Base]] will have any
+Only retrieve statements in the [[base package|base package]] will have any
 effect.  So, if you have a package "prerequisite" with the following
 
     retrieve CLASSPATH->from-prerequisite
@@ -88,7 +88,7 @@ effect.  So, if you have a package "prerequisite" with the following
         set CLASSPATH=@/whatever
     end
 
-and a [[base package|Package-Base]] like
+and a [[base package|base package]] like
 
     config default
         include prerequisite/1

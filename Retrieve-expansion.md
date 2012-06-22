@@ -12,7 +12,7 @@ For example, given packages A and B that are both defined as:
         add CLASSPATH=classes.jar
     end
 
-a straight-forward [[base package|Package-Base]] defined as
+a straight-forward [[base package|base package]] defined as
 
     retrieve CLASSPATH->jars
     config default
@@ -23,7 +23,7 @@ a straight-forward [[base package|Package-Base]] defined as
 would have the `classes.jar` from one package overwrite the one from the other.
 This is solved by package name substitution in the retrieve destination.  (The
 conflict in the value of `CLASSPATH` can be taken care of by [[variable
-expansion|variable expansion]].)  If our [[base package|Package-Base]] is
+expansion|variable expansion]].)  If our [[base package|base package]] is
 defined as
 
     retrieve CLASSPATH->jars/[package]

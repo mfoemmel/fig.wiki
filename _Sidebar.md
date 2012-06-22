@@ -22,7 +22,7 @@
     * `[[retrieve]]`
     * `[[set]]`
 * Terminology
-    * [[Base Package|Package-Base]]
+    * [[Base Package|base package]]
     * [[Named vs Unnamed Packages]
     * [[Package Descriptor]]
 * [[Examples]]

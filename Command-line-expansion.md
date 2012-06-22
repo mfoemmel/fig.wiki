@@ -9,7 +9,7 @@ For either the command-line
 
     fig -- echo 'foo@somepackage/bar'
 
-or simply running `fig` with a [[base package|Package-Base]] containing
+or simply running `fig` with a [[base package|base package]] containing
 
     config default
         command "echo foo@somepackage/bar"

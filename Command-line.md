@@ -23,8 +23,8 @@
 
 A `DESCRIPTOR` is a [[package descriptor|Package-Descriptor]].
 
-Almost all operations involve a [[base package|Package-Base]].  Where the
-[[base package|Package-Base]] comes from is determined by whether a
+Almost all operations involve a [[base package|base package]].  Where the
+[[base package|base package]] comes from is determined by whether a
 [[descriptor|Package-Descriptor]] is specified and whether a publish action is
 invoked.
 
@@ -81,7 +81,7 @@ package.fig file: `[[append]]`,
                                      "command" statement in a "config" block.
 
 If you aren't publishing, then these will be applied prior to loading the
-[[base package|Package-Base]].
+[[base package|base package]].
 
 ## [[Repository maintenance|Usage-installing-updating]]
 

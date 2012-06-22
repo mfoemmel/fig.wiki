@@ -35,7 +35,7 @@ you depend upon.
 
 ## Requirements for your base package
 
-In your [[base package|Package-Base]], you need to one, declare your
+In your [[base package|base package]], you need to one, declare your
 dependencies, and two, tell Fig where to put files.
 
 There's nothing unusual about the former; you just use
@@ -110,7 +110,7 @@ to the correct file within a package.
             lib/
         ...
 
-To get this to happen, define your [[base package|Package-Base]] something like
+To get this to happen, define your [[base package|base package]] something like
 this:
 
     retrieve PATH->packages/[package]/bin
@@ -137,7 +137,7 @@ out under those.  Say you want a file layout like
         dependency-b/
         ...
 
-You can get this sort of thing with a [[base package|Package-Base]] that looks
+You can get this sort of thing with a [[base package|base package]] that looks
 like:
 
     retrieve PATH->bin

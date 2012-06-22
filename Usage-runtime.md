@@ -27,7 +27,7 @@ expansion happens before Fig even starts running.  You want to do something like
 ## Using commands from packages
 
 If you don't specify a command on the command-line, then any command from the
-active configuration in your [[base package|Package-Base]] will be run.  E.g.
+active configuration in your [[base package|base package]] will be run.  E.g.
 given a `package.fig` in the current directory containing
 
     config default
@@ -51,7 +51,7 @@ running
 will run the `make` command.
 
 You can give extra parameters to the command using the `--command-extra-args`
-option.  Given a [[base package|Package-Base]] like
+option.  Given a [[base package|base package]] like
 
     config default
         command "echo Hello,"
