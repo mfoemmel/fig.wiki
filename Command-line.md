@@ -26,7 +26,7 @@
     fig --options
     fig {-v | --version}
 
-Standard options (represented as "[...]" above):
+Standard options (represented as "`[...]`" above):
 
         [-u | --update | -m | --update-if-missing]
         --update-lock-response TYPE
@@ -48,7 +48,7 @@ A `DESCRIPTOR` is a [[package descriptor]].
 
 Almost all operations involve a [[base package]].  Where the [[base package]]
 comes from is determined by whether a [[descriptor|package descriptor]] is
-specified and whether a publish action is invoked.
+specified and whether a [[publish action|publishing]] is invoked.
 
 # Options by type
 
