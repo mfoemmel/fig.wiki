@@ -32,3 +32,26 @@ Use `[[--list-dependencies|Querying-Dependencies]]`.
 ## Net effects on the environment
 
 Use `[[--list-variables|Querying-Variables]]`.
+
+## Looking at [[package definitions|package definition]]
+
+You can look at the raw text for a package using
+`--dump-package-definition-text`.
+
+If the [[package definition]] comes from a `package.fig` or other file
+specified by the `--file` option, then this will be identical to that.  In a directory with a `package.fig` file,
+
+    fig --dump-package-definition-text
+
+is almost equivalent to `cat package.fig`.  (If there's whitespace at the front
+or end of the file, that won't be emitted.)
+
+If the package comes from a [[descriptor|package descriptor]], then the output
+will be the version of the text as it exists in the repository; note that Fig
+does significant manipulation of the input to `--publish`, so it will not be
+identical to that.
+
+You can see the digested form of a package by using
+`--dump-package-definition-parsed`.
+
+    fig --dump-package-definition-parsed foo/1.3.4
