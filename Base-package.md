@@ -22,7 +22,7 @@ then the "foo" package from the repository is used as the base package,
 or not**.
 
 If publishing (`--publish` or `--publish-local` is specified on the
-[[command-line]]), then the [[package descriptor|package descriptor]] is the
+[[command-line]]), then the [[package descriptor]] is the
 name to publish to; the base package comes from the filesystem or other
 command-line options and is [[unnamed|named vs unnamed packages]].
 
