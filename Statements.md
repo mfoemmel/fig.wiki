@@ -44,7 +44,7 @@ descriptors|package descriptor]].
 
 * `[[command]]`
 * `[[retrieve]]`
-* [[environment variable|Statements-environment-variable]]
+* [[environment variable|environment variable statements]]
 
 ## Statements for both publish and run time.
 

@@ -6,7 +6,7 @@ The definition of a package for Fig is done using a file (by default
 [[asset|asset statements]] or `[[retrieve]]` statements and
 `[[config]]` blocks.  At this level, order of statements is
 not significant.  A `[[config]]` block can contain
-[[environment variable|Statements-environment-variable]],
+[[environment variable|environment variable statements]],
 `[[include]]` and `[[command]]` statements;
 order of statements within `[[config]]` blocks is significant.
 
@@ -72,7 +72,7 @@ You declare dependencies using `[[include]]` statements.
 ## Specifying runtime environment
 
 You declare the environment via [[environment
-variable|Statements-environment-variable]] and
+variable|environment variable statements]] and
 `[[retrieve]]` statements.
 
 ## Default commands

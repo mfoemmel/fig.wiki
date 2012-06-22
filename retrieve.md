@@ -1,7 +1,7 @@
 # `retrieve`
 
 Specifies a subdirectory, relative to the current directory, to copy files to
-from packages when an [[environment variable|Statements-environment-variable]]
+from packages when an [[environment variable|environment variable statements]]
 is expanded.  The path referred to by the variable will be copied to the
 indicated directory.
 
@@ -43,7 +43,7 @@ within your project directory and you will want to periodically do:
 For a retrieve to do anything, Fig must be doing an update, i.e. `--update` or
 `--update-if-missing` was specified on the [[command-line]].
 
-Furthermore, the [[environment variable|Statements-environment-variable]] that
+Furthermore, the [[environment variable|environment variable statements]] that
 it refers to must be manipulated in a way that requires [[variable
 expansion|variable expansion]].
 

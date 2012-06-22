@@ -16,7 +16,7 @@ effective if `--update` or `--update-if-missing` are specified on the
 [[command-line]], you can get different values for variables based upon whether
 you're updating or not.  (Theoretically, this should not affect the behavior of
 programs that correctly use the effects of [[environment
-variables|Statements-environment-variable]].)
+variables|environment variable statements]].)
 
 ## Preventing expansion
 

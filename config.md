@@ -11,7 +11,7 @@ Statement order within a `config` block is significant (with the exception of
 directories end up in in a PATH-like variable.
 
 Contained statement types: [[environment
-variable|Statements-environment-variable]], `[[command]]`,
+variable|environment variable statements]], `[[command]]`,
 `[[include]]`, and `[[override]]`.  Only
 one `[[command]]` is allowed.
 

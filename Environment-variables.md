@@ -2,7 +2,7 @@
 
 You *must* set `FIG_REMOTE_URL` for Fig to work.  All others are optional.
 
-See [[environment variable statements|Statements-environment-variable]] for
+See [[environment variable statements|environment variable statements]] for
 environment variables that affect your stuff.
 
 
