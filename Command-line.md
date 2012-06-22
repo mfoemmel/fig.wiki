@@ -74,7 +74,7 @@ package.fig file: `[[append]]`,
         --publish-local              install package only in $FIG_HOME
         --force                      force-overwrite existing version of a package to the remote repo
 
-## [[Running commands|Usage-runtime]]
+## [[Running commands|runtime use]]
 
         --                           end of Fig options; anything after this is used as a command to run
         --command-extra-args         end of Fig options; anything after this is appended to the end of a

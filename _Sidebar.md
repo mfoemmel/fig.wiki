@@ -6,7 +6,7 @@
     * [[Package definition|Usage-package-definition]]
     * [[Publishing]]
     * [[Installing/Updating|Usage-installing-updating]]
-    * [[Runtime use|Usage-runtime]]
+    * [[Runtime use|runtime use]]
     * [[Querying|querying]]
     * [[Creating a tarball]]
 * [[Statements/Grammar|Statements]]
