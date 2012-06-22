@@ -1,7 +1,7 @@
 # Expansions in variables
 
 The values of `[[set]]` statements and the components of [[path
-statements|Statements-path]] are subject to expansion of at signs (`@`) and
+statements]] are subject to expansion of at signs (`@`) and
 based upon `[[retrieve]]` statements.
 
 Fig works under the assumption that any variable could represent a filesystem

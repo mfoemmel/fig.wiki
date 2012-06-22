@@ -2,7 +2,7 @@
 
 ## Variable Names
 
-Environment variables in common use for [[path|Statements-path]] statements and
+Environment variables in common use for [[path statements]] and
 corresponding `[[retrieve]]` statements.
 
 <table>

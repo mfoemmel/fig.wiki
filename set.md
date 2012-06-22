@@ -1,7 +1,7 @@
 # `set`
 
 Specifies the value of an environment variable.  Unlike [[path
-statements|Statements-path]], this is the whole value.  Can also be specified
+statements]], this is the whole value.  Can also be specified
 on the [[command-line]] via `--set`.
 
 Values are subject to [[expansion|Expansion-variable]].  If expansion occurs,

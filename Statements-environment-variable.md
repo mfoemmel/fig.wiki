@@ -1,7 +1,7 @@
 # Environment variable statements
 
 Statements used to modify the runtime environment and to specify file retrieval
-are `[[set]]` and [[path|Statements-path]] statements.
+are `[[set]]` and [[path statements]].
 
 All are subject to [[expansion|Expansion-variable]].  If expansion occurs,
 `[[retrieve]]` statements may be activated.
