@@ -23,7 +23,7 @@ a straight-forward [[base package|Package-Base]] defined as
 would have the `classes.jar` from one package overwrite the one from the other.
 This is solved by package name substitution in the retrieve destination.  (The
 conflict in the value of `CLASSPATH` can be taken care of by [[variable
-expansion|Expansion-variable]].)  If our [[base package|Package-Base]] is
+expansion|variable expansion]].)  If our [[base package|Package-Base]] is
 defined as
 
     retrieve CLASSPATH->jars/[package]
@@ -37,4 +37,4 @@ then the directory structure will look like this after copying:
     jars/A/classes.jar
     jars/B/classes.jar
 
-See [[variable expansion|Expansion-variable]] for more.
+See [[variable expansion|variable expansion]] for more.

@@ -4,7 +4,7 @@ Specifies the value of an environment variable.  Unlike [[path
 statements]], this is the whole value.  Can also be specified
 on the [[command-line]] via `--set`.
 
-Values are subject to [[expansion|Expansion-variable]].  If expansion occurs,
+Values are subject to [[expansion|variable expansion]].  If expansion occurs,
 `[[retrieve]]` statements may be activated.
 
 ## Syntax

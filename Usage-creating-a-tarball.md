@@ -49,7 +49,7 @@ There's nothing unusual about the former; you just use
 
 Specifying where to put files requires a bit of planning.  You also need to
 understand how [[retrieve|Expansion-retrieve]] and
-[[variable|Expansion-variable]] expansions work.
+[[variable|variable expansion]] expansions work.
 
 Since you're going to be doing everything else outside of Fig, you don't need
 to use any features other than `[[include]]` and
@@ -169,7 +169,7 @@ Since you're stepping outside the bounds of Fig's runtime, you need to take
 care of the environment yourself.  You had to specify variables for your
 `[[retrieve]]` statements, so you've got a good start on
 identifying what you need to set up.  One thing to watch out for is variables
-using [[sub-path preservation|Expansion-variable]], i.e. they've put "`//`"
+using [[sub-path preservation|variable expansion]], i.e. they've put "`//`"
 into their values.  For example, if one of your dependencies does something
 like
 

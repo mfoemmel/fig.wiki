@@ -3,5 +3,5 @@
 Statements used to modify the runtime environment and to specify file retrieval
 are `[[set]]` and [[path statements]].
 
-All are subject to [[expansion|Expansion-variable]].  If expansion occurs,
+All are subject to [[expansion|variable expansion]].  If expansion occurs,
 `[[retrieve]]` statements may be activated.

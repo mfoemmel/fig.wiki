@@ -7,7 +7,7 @@ the component value.  There are three synonymous names for this statement:
 `[[path]]`.  Can also be specified by the `--append` option on
 the command-line.
 
-Component values are subject to [[expansion|Expansion-variable]].  If expansion
+Component values are subject to [[expansion|variable expansion]].  If expansion
 occurs, `[[retrieve]]` statements may be activated.
 
 Contrast with the `[[set]]` statement.

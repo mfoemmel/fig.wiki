@@ -45,7 +45,7 @@ For a retrieve to do anything, Fig must be doing an update, i.e. `--update` or
 
 Furthermore, the [[environment variable|Statements-environment-variable]] that
 it refers to must be manipulated in a way that requires [[variable
-expansion|Expansion-variable]].
+expansion|variable expansion]].
 
 If nothing uses the environment variable indicated by the statement, the
 statement will have no effect.  So, given a [[base package|Package-Base]] like
@@ -114,5 +114,5 @@ will result in three copy operations.
 
 ## Effects
 
-Look at [[variable expansion|Expansion-variable]] to learn what exactly happens
+Look at [[variable expansion|variable expansion]] to learn what exactly happens
 when these statements are processed.
