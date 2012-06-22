@@ -4,7 +4,7 @@
 * [[Environment variables]]
 * [[Usage]]
     * [[Package definition|Usage-package-definition]]
-    * [[Publishing|Usage-publishing]]
+    * [[Publishing]]
     * [[Installing/Updating|Usage-installing-updating]]
     * [[Runtime use|Usage-runtime]]
     * [[Querying|Usage-querying]]

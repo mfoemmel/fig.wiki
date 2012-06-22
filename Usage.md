@@ -13,7 +13,7 @@ environment variables with in a package definition that will have portions
 substituted with locations from a given depended upon package.
 
 * [[Package definition|Usage-package-definition]]
-* [[Publishing|Usage-publishing]]
+* [[Publishing|publishing]]
 * [[Installing/Updating|Usage-installing-updating]]
 * [[Runtime use|Usage-runtime]]
 * [[Querying|Usage-querying]]

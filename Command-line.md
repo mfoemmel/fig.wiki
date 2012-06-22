@@ -68,7 +68,7 @@ package.fig file: `[[append]]`,
         --archive PATH               include PATH archive in package (when using --publish)
         --resource PATH              include PATH resource in package (when using --publish)
 
-## [[Publishing|Usage-publishing]]
+## [[Publishing|publishing]]
 
         --publish                    install package in $FIG_HOME and in remote repo
         --publish-local              install package only in $FIG_HOME

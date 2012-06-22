@@ -51,7 +51,7 @@ may be changed by setting the `$FIG_HOME` environment variable.
 * [[Environment variables]]
 * [[Usage]]
     * [[Package definition|Usage-package-definition]]
-    * [[Publishing|Usage-publishing]]
+    * [[Publishing]]
     * [[Installing/Updating|Usage-installing-updating]]
     * [[Runtime use|Usage-runtime]]
     * [[Querying|Usage-querying]]
