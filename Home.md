@@ -58,7 +58,7 @@ may be changed by setting the `$FIG_HOME` environment variable.
     * [[Creating a tarball|Usage-creating-a-tarball]]
 * [[Statements/Grammar|Statements]]
     * [[environment variable|Statements-environment-variable]]
-    * [[asset|Statements-asset]]
+    * [[asset|asset statements]]
     * `[[command]]`
     * `[[config]]`
     * `[[override]]`

@@ -1,6 +1,6 @@
 # `archive`
 
-An [[asset statement|Statements-asset]] that specifies an archive file (either a local
+An [[asset statement|asset statements]] that specifies an archive file (either a local
 path or a URL) that is supposed to be incorporated into the package.  This is
 different from a `[[resource]]` in that the contents will be
 extracted as part of installation.  Also unlike a

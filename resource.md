@@ -1,6 +1,6 @@
 # `resource`
 
-An [[asset statement|Statements-asset]] that specifies either a URL or a local
+An [[asset statement|asset statements]] that specifies either a URL or a local
 path (that will have file globbing performed on it) that is supposed to be
 incorporated into the package.  This is different from an
 `[[archive]]` in that the contents will not be extracted as

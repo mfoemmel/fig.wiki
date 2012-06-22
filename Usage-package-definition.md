@@ -3,7 +3,7 @@
 The definition of a package for Fig is done using a file (by default
 `package.fig`) with a simple language.  Comments consist of an octothorpe
 ("`#`") though end of line.  At the top level of a file, you can put
-[[asset|Statements-asset]] or `[[retrieve]]` statements and
+[[asset|asset statements]] or `[[retrieve]]` statements and
 `[[config]]` blocks.  At this level, order of statements is
 not significant.  A `[[config]]` block can contain
 [[environment variable|Statements-environment-variable]],
@@ -26,7 +26,7 @@ kind of statement:
 ## Package contents
 
 You tell Fig what to include in your package using [[asset
-statements|Statements-asset]] (`[[resource]]` and
+statements|asset statements]] (`[[resource]]` and
 `[[archive]]`).  The primary difference between the two is
 that the contents of the files referenced by `[[archive]]`
 statements are extracted upon installation.  Thus, given a `package.fig` file
