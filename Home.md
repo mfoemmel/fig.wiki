@@ -59,11 +59,11 @@ may be changed by setting the `$FIG_HOME` environment variable.
 * [[Statements/Grammar|Statements]]
     * [[environment variable|Statements-environment-variable]]
     * [[asset|Statements-asset]]
-    * `[[command|Statement-command]]`
-    * `[[config|Statement-config]]`
-    * `[[override|Statement-override]]`
-    * `[[include|Statement-include]]`
-    * `[[retrieve|Statement-retrieve]]`
+    * `[[command]]`
+    * `[[config]]`
+    * `[[override]]`
+    * `[[include]]`
+    * `[[retrieve]]`
 * Terminology
     * [[Base Package|Package-Base]]
     * [[Named/Unnamed Package|Package-Named-vs-Unnamed]]

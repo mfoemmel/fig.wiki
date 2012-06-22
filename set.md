@@ -5,7 +5,7 @@ statements|Statements-path]], this is the whole value.  Can also be specified
 on the [[command-line]] via `--set`.
 
 Values are subject to [[expansion|Expansion-variable]].  If expansion occurs,
-`[[retrieve|Statement-retrieve]]` statements may be activated.
+`[[retrieve]]` statements may be activated.
 
 ## Syntax
 

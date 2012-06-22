@@ -4,8 +4,8 @@ Runtime use is always in effect when you run `fig` if you are not
 [[publishing|Usage-publishing]] or [[querying|Usage-querying]].
 
 You can specify what to run on the [[command-line]] by putting it after a pair
-of hyphens ("`--`"), or, if the [[config block|Statement-config]] you're using
-has a `[[command|Statement-command]]` statement in it, you can just let it run.
+of hyphens ("`--`"), or, if the [[config block|config]] you're using
+has a `[[command]]` statement in it, you can just let it run.
 
 ## Explicitly specifying the command
 

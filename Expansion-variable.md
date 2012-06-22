@@ -1,8 +1,8 @@
 # Expansions in variables
 
-The values of `[[set|Statement-set]]` statements and the components of [[path
+The values of `[[set]]` statements and the components of [[path
 statements|Statements-path]] are subject to expansion of at signs (`@`) and
-based upon `[[retrieve|Statement-retrieve]]` statements.
+based upon `[[retrieve]]` statements.
 
 Fig works under the assumption that any variable could represent a filesystem
 path, so these expansions are applied to any variable manipulated within Fig.
@@ -11,7 +11,7 @@ Environment variables inherited by Fig are not subject to this.
 ## When expansion will occur
 
 Variable expansion only happens in [[named packages|Package-Named-vs-Unnamed]].
-Furthermore, since `[[retrieve|Statement-retrieve]]` statements are only
+Furthermore, since `[[retrieve]]` statements are only
 effective if `--update` or `--update-if-missing` are specified on the
 [[command-line]], you can get different values for variables based upon whether
 you're updating or not.  (Theoretically, this should not affect the behavior of
@@ -22,7 +22,7 @@ variables|Statements-environment-variable]].)
 
 As the author of a package, you can prevent at sign expansion by escaping the
 at sign (see below).  There is no way to prevent the
-`[[retrieve|Statement-retrieve]]` statements in a package using your package
+`[[retrieve]]` statements in a package using your package
 from taking effect.
 
 ## At signs
@@ -48,7 +48,7 @@ will be "FOO@BAR".
 
 ## Retrieves
 
-After at sign substitution, [[retrieves|Statement-retrieve]] are taken account.
+After at sign substitution, [[retrieves|retrieve]] are taken account.
 Since a `retrieve` will change the path for a given file or directory, the
 variable needs to have the new location substituted.
 

@@ -39,7 +39,7 @@ In your [[base package|Package-Base]], you need to one, declare your
 dependencies, and two, tell Fig where to put files.
 
 There's nothing unusual about the former; you just use
-`[[include|Statement-include]]` statements.
+`[[include]]` statements.
 
     config default
         include dependency-one/whatever-version
@@ -52,14 +52,14 @@ understand how [[retrieve|Expansion-retrieve]] and
 [[variable|Expansion-variable]] expansions work.
 
 Since you're going to be doing everything else outside of Fig, you don't need
-to use any features other than `[[include|Statement-include]]` and
-`[[retrieve|Statement-retrieve]]` statements.  (Well, you'll need a "default"
-`[[config|Statement-config]]` block to put the includes in.)
+to use any features other than `[[include]]` and
+`[[retrieve]]` statements.  (Well, you'll need a "default"
+`[[config]]` block to put the includes in.)
 
 ### When life is peaches and cream
 
 In a simple world where you know there are no conflicting file names, you can
-just give a flat layout in your `[[retrieve|Statement-retrieve]]` statements.
+just give a flat layout in your `[[retrieve]]` statements.
 One common case is for systems that consist of scripts for Java programs that
 should be in the `PATH` with jar files that should be in `CLASSPATH`.
 
@@ -167,7 +167,7 @@ with the issue that Fig only works based upon the current directory.
 
 Since you're stepping outside the bounds of Fig's runtime, you need to take
 care of the environment yourself.  You had to specify variables for your
-`[[retrieve|Statement-retrieve]]` statements, so you've got a good start on
+`[[retrieve]]` statements, so you've got a good start on
 identifying what you need to set up.  One thing to watch out for is variables
 using [[sub-path preservation|Expansion-variable]], i.e. they've put "`//`"
 into their values.  For example, if one of your dependencies does something
@@ -188,7 +188,7 @@ like
 then you're not going to have a single directory containing all the jar files
 from that package.
 
-Unfortunately, your `[[retrieve|Statement-retrieve]]` statements may not cover
+Unfortunately, your `[[retrieve]]` statements may not cover
 all the variables you need; a package may define any number of environment
 variables not related to files.  You need to ensure that those are set up at
 run time.  To make sure that you've covered everything, you probably want to

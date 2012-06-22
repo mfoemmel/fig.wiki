@@ -14,7 +14,7 @@ are in the remote repository (`[[$FIG_REMOTE_URL|Environment-variables]]`).
 
 ## Configurations for a package
 
-List all of the [[configs|Statement-config]] in a package with
+List all of the [[configs|config]] in a package with
 `--list-configs`.
 
 The configs specified in `package.fig` in the current directory:

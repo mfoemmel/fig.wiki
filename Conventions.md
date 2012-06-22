@@ -3,7 +3,7 @@
 ## Variable Names
 
 Environment variables in common use for [[path|Statements-path]] statements and
-corresponding `[[retrieve|Statement-retrieve]]` statements.
+corresponding `[[retrieve]]` statements.
 
 <table>
 <tr><th>CLASSPATH</th>  <td>Java Class Path</td></tr>

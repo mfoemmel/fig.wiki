@@ -3,12 +3,12 @@
 The definition of a package for Fig is done using a file (by default
 `package.fig`) with a simple language.  Comments consist of an octothorpe
 ("`#`") though end of line.  At the top level of a file, you can put
-[[asset|Statements-asset]] or `[[retrieve|Statement-retrieve]]` statements and
-`[[config|Statement-config]]` blocks.  At this level, order of statements is
-not significant.  A `[[config|Statement-config]]` block can contain
+[[asset|Statements-asset]] or `[[retrieve]]` statements and
+`[[config]]` blocks.  At this level, order of statements is
+not significant.  A `[[config]]` block can contain
 [[environment variable|Statements-environment-variable]],
-`[[include|Statement-include]]` and `[[command|Statement-command]]` statements;
-order of statements within `[[config|Statement-config]]` blocks is significant.
+`[[include]]` and `[[command]]` statements;
+order of statements within `[[config]]` blocks is significant.
 
 A simple (nonsensical) example `package.fig` file that contains one of each
 kind of statement:
@@ -26,9 +26,9 @@ kind of statement:
 ## Package contents
 
 You tell Fig what to include in your package using [[asset
-statements|Statements-asset]] (`[[resource|Statement-resource]]` and
-`[[archive|Statement-archive]]`).  The primary difference between the two is
-that the contents of the files referenced by `[[archive|Statement-archive]]`
+statements|Statements-asset]] (`[[resource]]` and
+`[[archive]]`).  The primary difference between the two is
+that the contents of the files referenced by `[[archive]]`
 statements are extracted upon installation.  Thus, given a `package.fig` file
 containing the statements
 
@@ -48,8 +48,8 @@ last one written.
 
 In the current repository format, archives in a package are stored in a single
 flat directory.  This means that if the last component of the path for an
-`[[archive|Statement-archive]]` statement or a URL for a
-`[[resource|Statement-resource]]` statement are not unique, you will run into
+`[[archive]]` statement or a URL for a
+`[[resource]]` statement are not unique, you will run into
 problems.  In a `package.fig` file containing:
 
     archive a-path/somefile.tar.gz
@@ -67,20 +67,20 @@ fine:
 
 ## Declaring dependencies
 
-You declare dependencies using `[[include|Statement-include]]` statements.
+You declare dependencies using `[[include]]` statements.
 
 ## Specifying runtime environment
 
 You declare the environment via [[environment
 variable|Statements-environment-variable]] and
-`[[retrieve|Statement-retrieve]]` statements.
+`[[retrieve]]` statements.
 
 ## Default commands
 
 If a command to run is not given on the `fig` command-line, the command in a
-`[[command|Statement-command]]` statement is executed.
+`[[command]]` statement is executed.
 
 ## Where to put the contents of a depended upon package
 
 If you need to get the contents of a package in a location outside of the
-repository, you use a `[[retrieve|Statement-retrieve]]` statement.
+repository, you use a `[[retrieve]]` statement.

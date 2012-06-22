@@ -3,14 +3,14 @@
 Specifies a value to be prepended to a `PATH`-like environment variable, e.g.
 `CLASSPATH` for Java.  Does not include the delimiter within the variable, just
 the component value.  There are three synonymous names for this statement:
-`[[add]]`, `[[append|Statement-append]]`, and
-`[[path|Statement-path]]`.  Can also be specified by the `--append` option on
+`[[add]]`, `[[append]]`, and
+`[[path]]`.  Can also be specified by the `--append` option on
 the command-line.
 
 Component values are subject to [[expansion|Expansion-variable]].  If expansion
-occurs, `[[retrieve|Statement-retrieve]]` statements may be activated.
+occurs, `[[retrieve]]` statements may be activated.
 
-Contrast with the `[[set|Statement-set]]` statement.
+Contrast with the `[[set]]` statement.
 
 At the present time, there is no way to append a value to a path variable.
 

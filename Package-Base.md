@@ -72,7 +72,7 @@ In this case, the base package has a [[name|Package-Named-vs-Unnamed]].
 
 ## Specifying the config
 
-In all the examples above, the "default" `[[config|Statement-config]]` will be
+In all the examples above, the "default" `[[config]]` will be
 applied.  If you wish to use a different `config` (or are forced to because
 there is no "default" `config` in the base package), you can specify that via
 `--config` for base packages from files:

@@ -4,8 +4,8 @@ One way of creating a Fig package for [curl](http://curl.haxx.se/) as an
 example of publishing a C program.
 
 Needs further discussion of what's going on with the
-`[[resource|Statement-resource]]` statement vs the values of the
-`[[append|Statement-append]]` statements.
+`[[resource]]` statement vs the values of the
+`[[append]]` statements.
 
 ## Download the package contents
 

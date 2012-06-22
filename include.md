@@ -40,4 +40,4 @@ the including configuration as above; if no configuration is specified in the
 [[package-descriptor]], a configuration named "default" will be looked for.
 
 Version conflicts of included packages by included packages can be resolved by
-`[[override|Statement-override]]` statements.
+`[[override]]` statements.

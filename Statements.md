@@ -31,23 +31,23 @@ A quick summary of the Fig grammar:
         command "echo some command to run"
     end
 
-The `package/version:config` in the `[[include|Statement-include]]` and
-`package/version` in the `[[override|Statement-override]]` above are [[package
+The `package/version:config` in the `[[include]]` and
+`package/version` in the `[[override]]` above are [[package
 descriptors|package descriptor]].
 
 ## Statements solely related to package creation.
 
-* `[[archive|Statement-archive]]`
-* `[[resource|Statement-resource]]`
+* `[[archive]]`
+* `[[resource]]`
 
 ## Statements solely related to runtime effects.
 
-* `[[command|Statement-command]]`
-* `[[retrieve|Statement-retrieve]]`
+* `[[command]]`
+* `[[retrieve]]`
 * [[environment variable|Statements-environment-variable]]
 
 ## Statements for both publish and run time.
 
-* `[[config|Statement-config]]`
-* `[[override|Statement-override]]`
-* `[[include|Statement-include]]`
+* `[[config]]`
+* `[[override]]`
+* `[[include]]`

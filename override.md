@@ -1,6 +1,6 @@
 # `override`
 
-Resolves package version conflicts in [[included|Statement-include]] packages.
+Resolves package version conflicts in [[included|include]] packages.
 
 Say you've got a "base-dependency" package.  Then, in the `package.fig` for
 "middle-dependency-a" you have

@@ -11,16 +11,16 @@
     * [[Creating a tarball|Usage-creating-a-tarball]]
 * [[Statements/Grammar|Statements]]
     * `[[add]]`
-    * `[[append|Statement-append]]`
-    * `[[archive|Statement-archive]]`
-    * `[[command|Statement-command]]`
-    * `[[config|Statement-config]]`
-    * `[[include|Statement-include]]`
-    * `[[override|Statement-override]]`
-    * `[[path|Statement-path]]`
-    * `[[resource|Statement-resource]]`
-    * `[[retrieve|Statement-retrieve]]`
-    * `[[set|Statement-set]]`
+    * `[[append]]`
+    * `[[archive]]`
+    * `[[command]]`
+    * `[[config]]`
+    * `[[include]]`
+    * `[[override]]`
+    * `[[path]]`
+    * `[[resource]]`
+    * `[[retrieve]]`
+    * `[[set]]`
 * Terminology
     * [[Base Package|Package-Base]]
     * [[Named/Unnamed Package|Package-Named-vs-Unnamed]]
