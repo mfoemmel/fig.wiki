@@ -101,7 +101,7 @@ following is _invalid_:
 
 Let's share our little script with the rest of the team by bundling it into a
 package and publishing it. First, point the `FIG_REMOTE_URL` [[environment
-variable|Environment variables]] to the remote repository. If you just want to
+variable|environment variables]] to the remote repository. If you just want to
 play around with Fig, you can have it point to a local directory:
 
     $ export FIG_REMOTE_URL=file://$(pwd)/remote

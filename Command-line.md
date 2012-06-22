@@ -101,7 +101,7 @@ If you aren't publishing, then these will be applied prior to loading the
         --figrc PATH                 add PATH to configuration used for Fig
         --no-figrc                   ignore ~/.figrc
 
-# Options affected by [[environment variables|Environment variables]]
+# Options affected by [[environment variables]]
 
 ## `--list-remote`
 

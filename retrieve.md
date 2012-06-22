@@ -44,8 +44,7 @@ For a retrieve to do anything, Fig must be doing an update, i.e. `--update` or
 `--update-if-missing` was specified on the [[command-line]].
 
 Furthermore, the [[environment variable|environment variable statements]] that
-it refers to must be manipulated in a way that requires [[variable
-expansion|variable expansion]].
+it refers to must be manipulated in a way that requires [[variable expansion]].
 
 If nothing uses the environment variable indicated by the statement, the
 statement will have no effect.  So, given a [[base package]] like

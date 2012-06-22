@@ -53,7 +53,7 @@ a configuration in the base package.  You only get variable names and not
 values because walking a single path through all dependencies cannot be done.
 
 Similarly, using `fig --list-dependencies --list-all-configs` with a [[base
-package|base package]] containing
+package]] containing
 
     config default
         include foo/1.2.3
