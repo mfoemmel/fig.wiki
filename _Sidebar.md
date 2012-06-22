@@ -7,7 +7,7 @@
     * [[Publishing]]
     * [[Installing/Updating|Usage-installing-updating]]
     * [[Runtime use|Usage-runtime]]
-    * [[Querying|Usage-querying]]
+    * [[Querying|querying]]
     * [[Creating a tarball]]
 * [[Statements/Grammar|Statements]]
     * `[[add]]`

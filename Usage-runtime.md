@@ -1,7 +1,7 @@
 # Runtime use
 
 Runtime use is always in effect when you run `fig` if you are not
-[[publishing|publishing]] or [[querying|Usage-querying]].
+[[publishing|publishing]] or [[querying|querying]].
 
 You can specify what to run on the [[command-line]] by putting it after a pair
 of hyphens ("`--`"), or, if the [[config block|config]] you're using

@@ -35,12 +35,12 @@ invoked.
     -?, -h, --help                   display this help text
     -v, --version                    print Fig version
 
-## [[Repository information|Usage-querying]]
+## [[Repository information|querying]]
 
         --list-local, --list         list packages in $FIG_HOME
         --list-remote                list packages in remote repo
 
-## [[Package information|Usage-querying]]
+## [[Package information|querying]]
 
         --list-configs               list configurations
         --list-dependencies          list package dependencies, recursively
