@@ -72,8 +72,9 @@ set to "somedirectory/baz/somefile".
 
 ### Directories vs. files
 
-The value of a retrieve is always treated as a subdirectory of the current
-directory (even if it has a leading slash).
+The value of a retrieve is _always_ treated as a directory (you cannot retrieve
+to a file name) that is a subdirectory of the current directory, even if it has
+a leading slash.  There is no way to retrieve to an absolute path.
 
 If the value of a variable points to a file, then the file will end up in the
 retrieve directory.
