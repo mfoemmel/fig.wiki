@@ -3,7 +3,8 @@
 Fig lets you configure environments three different ways:
 
 * From the command line
-* From a "package.fig" file in the current directory
+* From a [[package definition file]] either named "package.fig" in the current
+  directory or specified via the `--file` option
 * From packages included indirectly via one of the previous two methods
 
 ## Command Line
@@ -34,8 +35,9 @@ PATH:
 
 ## Fig Files
 
-You can also specify environment modifiers in files. Fig looks for a file
-called "package.fig" in the current directory and automatically processes it.
+You can also specify environment modifiers in files. Fig looks for a
+[[file|package definition file]] called "package.fig" in the current directory
+and automatically processes it.
 
 This "package.fig" file implements the previous example:
 

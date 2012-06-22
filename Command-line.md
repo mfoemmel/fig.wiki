@@ -49,17 +49,15 @@ invoked.
         --list-all-configs           for listings, follow all configurations of the base package
     -g, --get VARIABLE               print value of environment variable VARIABLE
 
-## [[Package/configuration specification|Usage-package-definition]]
+## [[Package/configuration specification|package definition]]
 
     -c, --config CONFIG              apply configuration CONFIG, default is "default"
         --file FILE                  read Fig file FILE. Use '-' for stdin. See also --no-file
         --no-file                    ignore package.fig file in current directory
 
-The following are equivalent to the statements by the same name in a
-package.fig file: `[[append]]`,
-`[[override]]`, `[[include]]`,
-`[[set]]`, `[[archive]]`, and
-`[[resource]]`
+The following are equivalent to the statements by the same name in a [[package
+definition file]]: `[[append]]`, `[[override]]`, `[[include]]`, `[[set]]`,
+`[[archive]]`, and `[[resource]]`
 
     -p, --append VARIABLE=VALUE      append (actually, prepend) VALUE to PATH-like environment variable VARIABLE
     -i, --include DESCRIPTOR         include package/version:config specified in DESCRIPTOR in environment

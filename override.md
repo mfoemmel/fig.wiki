@@ -2,20 +2,21 @@
 
 Resolves package version conflicts in [[included|include]] packages.
 
-Say you've got a "base-dependency" package.  Then, in the `package.fig` for
-"middle-dependency-a" you have
+Say you've got a "base-dependency" package.  Then, in the [[package definition
+file]] for "middle-dependency-a" you have
 
     config default
         include base-dependency/1.2.3
     end
 
-And in the `package.fig` for "middle-dependency-b" you have
+And in the [[package definition file]] for "middle-dependency-b" you have
 
     config default
         include base-dependency/3.2.1
     end
 
-Finally, in the `package.fig` for the package you're working on you've got
+Finally, in the [[package definition file]] for the package you're working on
+you've got
 
     config default
         include middle-dependency-a

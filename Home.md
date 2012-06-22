@@ -29,14 +29,15 @@ dependency may prepend its corresponding jar to CLASSPATH.  The metadata may
 also list that package's lower-level Fig package dependencies.
 
 Fig recursively builds an environment consisting of package dependencies
-(typically specified via command-line options or a `package.fig` file), each of
-which as noted above may have its own dependencies, and optionally executes a
-shell command in that environment.  The caller's environment is not affected.
+(typically specified via command-line options or a [[package definition
+file]]), each of which as noted above may have its own dependencies, and
+optionally executes a shell command in that environment.  The caller's
+environment is not affected.
 
-Developers can use `package.fig` files to specify the list of dependencies to
-use for different tasks. This file will typically be versioned along with the
-rest of the source files, ensuring that all developers on a team are using the
-same environments.
+Developers can use a [[package definition file]] to specify the list of
+dependencies to use for different tasks. This file will typically be versioned
+along with the rest of the source files, ensuring that all developers on a team
+are using the same environments.
 
 Packages exist in two places: a "local" repository cache in the user's home
 directory-- also called the fig-home --and a "remote" repository on a shared
@@ -50,7 +51,7 @@ may be changed by setting the `$FIG_HOME` environment variable.
 * [[Command line]]
 * [[Environment variables]]
 * [[Usage]]
-    * [[Package definition|Usage-package-definition]]
+    * [[Package definition]]
     * [[Publishing]]
     * [[Installing/Updating|Usage-installing-updating]]
     * [[Runtime use|runtime use]]
@@ -68,6 +69,7 @@ may be changed by setting the `$FIG_HOME` environment variable.
     * [[Base Package|base package]]
     * [[Named vs Unnamed Packages]]
     * [[Package Descriptor]]
+    * [[Package Definition]]
 * [[Expansions]]
 * [[Examples]]
 * [[Configuration]]

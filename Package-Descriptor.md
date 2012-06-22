@@ -1,7 +1,8 @@
 # Package Descriptor
 
-Both in a `package.fig` file and on the command-line, there is a need to refer
-to packages and their configurations.  This is done via package descriptors.
+Both in a [[package definition file]] and on the [[command-line]], there is a
+need to refer to packages and their configurations.  This is done via package
+descriptors.
 
 A descriptor is of the form "package/version:config".  Which components are
 required or disallowed depends upon the operation; in all cases, a version

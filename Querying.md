@@ -14,10 +14,10 @@ are in the remote repository (`[[$FIG_REMOTE_URL|Environment-variables]]`).
 
 ## Configurations for a package
 
-List all of the [[configs|config]] in a package with
-`--list-configs`.
+List all of the [[configs|config]] in a package with `--list-configs`.
 
-The configs specified in `package.fig` in the current directory:
+The configs specified in `[[package.fig|package definition file]]` in the
+current directory:
 
     fig --list-configs
 

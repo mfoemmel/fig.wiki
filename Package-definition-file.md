@@ -1,17 +1,29 @@
-# Package definition
+# Package definition file
 
-The definition of a package for Fig is done using a file (by default
-`package.fig`) with a simple language.  Comments consist of an octothorpe
-("`#`") though end of line.  At the top level of a file, you can put
-[[asset|asset statements]] or `[[retrieve]]` statements and
-`[[config]]` blocks.  At this level, order of statements is
-not significant.  A `[[config]]` block can contain
-[[environment variable|environment variable statements]],
-`[[include]]` and `[[command]]` statements;
-order of statements within `[[config]]` blocks is significant.
+The definition of a package for Fig can be done using a file (by default
+"package.fig") with a simple language.  Comments consist of an octothorpe
+("`#`") though end of line.
 
-A simple (nonsensical) example `package.fig` file that contains one of each
-kind of statement:
+At the top level of a file, you can put [[asset|asset statements]] or
+`[[retrieve]]` statements and `[[config]]` blocks.  At this level, order of
+statements is not significant.
+
+You need to have at least one `[[config]]` block for the package to be useable.
+The simplest file that could be referenced by anything else would look like
+
+    config default
+    end
+
+This wouldn't be of much use, but it would work.
+
+A `[[config]]` block can contain [[environment variable|environment variable
+statements]], `[[include]]`, `[[override]]`, and `[[command]]` statements.
+Order of statements within `[[config]]` blocks is significant, with the
+exception of `[[override]]` statements, which can appear anywhere in a block,
+in any order.
+
+A simple (nonsensical) example definition file that contains one of each kind
+of statement:
 
     archive path/somefile.tar.gz
     resource foo/*.jar
@@ -19,18 +31,22 @@ kind of statement:
     config default
         set VARIABLE=value
         add CLASSPATH=foo.jar
-        include dependency/1.2.3 override indirect-dependency/4.5.6
+        include dependency/1.2.3
+        override indirect-dependency/4.5.6
         command "echo foo"
     end
 
+Note that Fig doesn't care about newlines, just whitespace.  You could take the
+above file and replace the newlines with space characters and Fig would treat
+it just the same.
+
 ## Package contents
 
-You tell Fig what to include in your package using [[asset
-statements|asset statements]] (`[[resource]]` and
-`[[archive]]`).  The primary difference between the two is
-that the contents of the files referenced by `[[archive]]`
-statements are extracted upon installation.  Thus, given a `package.fig` file
-containing the statements
+You tell Fig what to include in your package using [[asset statements]]
+(`[[resource]]` and `[[archive]]`).  The primary difference between the two is
+that the contents of the files referenced by `[[archive]]` statements are
+extracted upon installation.  Thus, given a `package.fig` file containing the
+statements
 
     archive path/somefile.tar.gz
     resource foo/*.jar
@@ -48,9 +64,8 @@ last one written.
 
 In the current repository format, archives in a package are stored in a single
 flat directory.  This means that if the last component of the path for an
-`[[archive]]` statement or a URL for a
-`[[resource]]` statement are not unique, you will run into
-problems.  In a `package.fig` file containing:
+`[[archive]]` statement or a URL for a `[[resource]]` statement are not unique,
+you will run into problems.  In a definition file containing:
 
     archive a-path/somefile.tar.gz
     archive another-path/somefile.tar.gz
@@ -71,9 +86,8 @@ You declare dependencies using `[[include]]` statements.
 
 ## Specifying runtime environment
 
-You declare the environment via [[environment
-variable|environment variable statements]] and
-`[[retrieve]]` statements.
+You declare the environment via [[environment variable|environment variable
+statements]] and `[[retrieve]]` statements.
 
 ## Default commands
 

@@ -6,14 +6,13 @@ are things like `--list-local` and `--list-remote`.)
 
 ## Source
 
-The base package comes from a local file, the command-line or from a
-repository; this determines whether the package is [[named or
-not|named vs unnamed packages]].
+The base package comes from a local [[file|package definition file]], the
+[[command-line]] or from a repository; this determines whether the package is
+[[named or not|named vs unnamed packages]].
 
-With the exception of publishing commands, if a [[package
-descriptor|package descriptor]] is specified on the command-line, the base
-package comes from the repository and thus the package is "named".  E.g. if you
-run
+With the exception of publishing commands, if a [[package descriptor]] is
+specified on the command-line, the base package comes from the repository and
+thus the package is "named".  E.g. if you run
 
     fig foo/v1.2.3 -- echo foo
 
@@ -43,8 +42,8 @@ Similarly,
 
 creates an empty, in-memory base package.
 
-As an alternative to `package.fig`, you can specify the file the base package
-comes from:
+As an alternative to `package.fig`, you can specify the [[file|package
+definition file]] the base package comes from:
 
     fig --file different.fig -- echo foo
 
@@ -57,14 +56,13 @@ If you are publishing (`--publish` or `--publish-local`), you can use `--set`,
 package.
 
 If you are not publishing, the base package will come from a file or a
-descriptor, but the `--set`, `--append`, and `--include` options will be
-applied after the base package is loaded.
+descriptor, but the `--set`, `--append`, `--include`, and `--override` options
+will be applied after the base package is loaded.
 
 ## From a descriptor
 
-You can specify a package from the repository using a [[package
-descriptor|package descriptor]] (as long as you aren't using `--publish` or
-`--publish-local`):
+You can specify a package from the repository using a [[package descriptor]]
+(as long as you aren't using `--publish` or `--publish-local`):
 
     fig some-package/a-version -- echo foo
 

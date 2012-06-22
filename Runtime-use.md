@@ -27,8 +27,8 @@ expansion happens before Fig even starts running.  You want to do something like
 ## Using commands from packages
 
 If you don't specify a command on the command-line, then any command from the
-active configuration in your [[base package]] will be run.  E.g.
-given a `package.fig` in the current directory containing
+active configuration in your [[base package]] will be run.  E.g.  given a
+`[[package.fig|package definition file]]` in the current directory containing
 
     config default
         command "echo Hello, I am here!"
