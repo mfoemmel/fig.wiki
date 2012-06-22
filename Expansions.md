@@ -5,4 +5,4 @@ list, so you can keep them straight.
 
 * [[Variables|variable expansion]]
 * [[Retrieves|retrieve expansion]]
-* [[Command-lines|Expansion-command-line]]
+* [[Command-lines|command-line expansion]]
