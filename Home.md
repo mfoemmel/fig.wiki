@@ -53,7 +53,7 @@ may be changed by setting the `$FIG_HOME` environment variable.
 * [[Usage]]
     * [[Package definition]]
     * [[Publishing]]
-    * [[Installing/Updating|Usage-installing-updating]]
+    * [[Installing/Updating|installing and updating]]
     * [[Runtime use|runtime use]]
     * [[Querying|querying]]
     * [[Creating a tarball]]

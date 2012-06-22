@@ -81,7 +81,7 @@ definition file]]: `[[append]]`, `[[override]]`, `[[include]]`, `[[set]]`,
 If you aren't publishing, then these will be applied prior to loading the
 [[base package]].
 
-## [[Repository maintenance|Usage-installing-updating]]
+## [[Repository maintenance|installing and updating]]
 
     -u, --update                     check remote repo for updates and download to $FIG_HOME as necessary
     -m, --update-if-missing          check remote repo for updates only if package missing from $FIG_HOME
