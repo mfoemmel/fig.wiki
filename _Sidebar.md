@@ -10,7 +10,7 @@
     * [[Querying|Usage-querying]]
     * [[Creating a tarball|Usage-creating-a-tarball]]
 * [[Statements/Grammar|Statements]]
-    * `[[add|Statement-add]]`
+    * `[[add]]`
     * `[[append|Statement-append]]`
     * `[[archive|Statement-archive]]`
     * `[[command|Statement-command]]`
