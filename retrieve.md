@@ -70,7 +70,7 @@ containing:
         set CLASSPATH=whatever
     end
 
-If, however, the [[base package|Package-base]] has a
+If, however, the [[base package|base package]] has a
 [[name|Package-Named-vs-Unnamed]] (which means that it will have been
 published), then retrieval will happen.  So, one could have the above
 `package.fig` and do
