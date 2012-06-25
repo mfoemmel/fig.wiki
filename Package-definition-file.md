@@ -72,10 +72,10 @@ you will run into problems.  In a definition file containing:
     archive http://example/some/path/somefile.tar.gz
     resource ftp://whatever/foo/bar/somefile.tar.gz
 
-all of the files would end up clobbering each other.  Fig actually checks for
-this situation and will prevent publishing such a package, but it's something
-you need to look out for.  Note that local resources with different paths are
-fine:
+all of the files would end up clobbering each other.  Fig does check for this
+situation and will prevent publishing such a package, but it's something you
+need to look out for.  Note that same-named local resources with different
+paths are fine:
 
     resource something/somefile.tgz
     resource wherever/somefile.tgz
