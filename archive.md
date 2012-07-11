@@ -12,3 +12,12 @@ Can also be specified on the [[command-line]] via the `--archive` option.
 
     archive URL
     archive local/path
+
+## **WARNING**
+
+All paths are treated as relative to the current directory, even if you think
+it's absolute.  I.e., on a \*nix-like system,
+
+    archive /usr/share/dict/words.gz
+
+will be treated as `$PWD/usr/share/dict/words.gz`.
