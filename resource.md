@@ -20,6 +20,6 @@ Can also be specified on the [[command-line]] via the `--resource` option.
 All paths are treated as relative to the current directory, even if you think
 it's absolute.  I.e., on a \*nix-like system,
 
-    resource /usr/share/dict/words.gz
+    resource /usr/share/dict/words
 
 will be treated as `$PWD/usr/share/dict/words`.
