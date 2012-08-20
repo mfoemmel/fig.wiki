@@ -26,6 +26,9 @@ the other configuration preceded by a colon:
         ...
     end
 
+If you're familiar with Bourne-shell scripting, you can think of an `include`
+as the equivalent of sourcing another script.
+
 ## Declare a package dependency
 
 States that one package should be installed prior to the current one; can
