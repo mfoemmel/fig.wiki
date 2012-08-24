@@ -49,7 +49,7 @@ Otherwise the two options behave identically.
 ### Specifying the contents
 
 You can create the [[package definition]] entirely from the command-line or
-from a [[file|package definition files]].
+from a [[file|package definition file]].
 
 If all you need is a default configuration with a few files and environment
 variables, you can do it entirely from the command-line:
