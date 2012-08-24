@@ -7,7 +7,7 @@ installation.
 
 Can also be specified on the [[command-line]] via the `--archive` option.
 
-See [[asset statement]] for more on how this works.
+See [[asset statement|asset statements]] for more on how this works.
 
 ## Syntax
 
