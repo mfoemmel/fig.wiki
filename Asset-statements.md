@@ -4,3 +4,41 @@ These are used to specify what files go into a package.
 
 * `[[archive]]`
 * `[[resource]]`
+
+## Syntax
+
+    archive  URL
+    archive  local/path
+    resource URL
+    resource local/path
+
+## **WARNING**
+
+All local paths are treated as relative to the current directory, even if you
+think it's absolute.  I.e., on a \*nix-like system,
+
+    archive /usr/share/dict/words.gz
+
+will be treated as `$PWD/usr/share/dict/words.gz`.
+
+## What happens with the value of the statement.
+
+1. A determination of whether the value is a URL or not.  This is done by
+   checking whether it matches the scheme part of [[RFC
+   1738|https://www.rfc-editor.org/rfc/rfc1738.txt]].  I.e. it starts with a
+   sequence of alphanumerics, plus signs, periods and hyphens, followed by a
+   colon; as a regular expression this is `/ \A [a-z0-9+.-]+ : /ix`.
+1. If the value is a URL, it will be downloaded from that path as part of
+   [[publishing]].  Note that only `ftp:`, `http:`, and `file:` schemes have
+   serious testing; there is some rudimentary `ssh:` support.  Behavior of URLs
+   that contain query parameters or involve redirects is questionable.
+1. If the value is not a URL, file globbing will be performed on it, allowing
+   you to do things like include all jar files below a directory, e.g.
+   "`resource jars/**/*.jar`".
+   * If this is an `[[archive]]` statement, then the file will be
+     downloaded/copied at [[publish|publishing]] time and, at time of
+     [[update|installing and updating]], it will be extracted.
+   * If this is a `[[resource]]` statement, then the file will be
+     downloaded/copied at [[publish|publishing]] time.  If the value is a URL,
+     then the file will end up in the base directory; otherwise, the relative
+     path will be preserved.
