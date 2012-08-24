@@ -85,7 +85,7 @@ specified and whether a [[publish action|publishing]] is invoked.
 
 The following are equivalent to the statements by the same name in a [[package
 definition file]]: `[[append]]`, `[[set]]`, `[[include]]`, `[[override]]`,
-`[[archive]]`, and `[[resource]]`
+`[[archive]]`, and `[[resource]]`.  See also [[package definition]].
 
     -p, --append VARIABLE=VALUE      append (actually, prepend) VALUE to PATH-like environment variable VARIABLE
     -s, --set VARIABLE=VALUE         set environment variable VARIABLE to VALUE

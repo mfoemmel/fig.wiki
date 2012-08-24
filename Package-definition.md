@@ -1,10 +1,54 @@
 # Package definition
 
-Specifying the contents of a package can be done via a [[package definition
-file]] (usually "package.fig") and/or via
-`--set`/`--append`/`--archive`/`--resource`/`--include`/`--override`
-[[command-line]] options.
+A package definition is the description of the contents of a package.  It can
+come from either or both of:
 
-When publishing, the definition of a package can be done either via a package
-definition file or via command-line options, but not both.  In other
-circumstances you can combine a file with command-line options.
+* A published package or a [[package definition file]] (usually "package.fig")
+* [[Command-line]] options `--set` / `--append` / `--archive` / `--resource` /
+  `--include` / `--override`.
+
+When [[publishing]], the definition of a package can be done from either
+command-line options or a [[package definition file]], but not both.
+
+## From the command-line
+
+### Options by themselves
+
+The command-line options create an in-memory package equivalent to a [[package
+definition file]] containing a "default" `[[config]]` with the equivalent
+statements.  For example, the command line
+
+    fig --set TOAST=french --resource include/bacon.h --include eggs/fried ...
+
+produces an in-memory package equivalent to the file
+
+    resource include/bacon.h
+    config default
+        set FOO=bar
+        include eggs/fried
+    end
+
+As in a [[package definition file]], the order of options that go into a
+`[[config]]` block is significant, i.e.
+
+    fig --set ROAST=french --include coffee/Ethiopian ...
+
+is not the same as
+
+    fig --include coffee/Ethiopian --set ROAST=french ...
+
+### Options combined with another package definition
+
+When not [[publishing]], you can use both command-line options and a published
+package or a [[package definition file]].  The result is a virtual package
+created from the command-line options that have an `[[include]]` of the other
+package as the first statement in the `[[config]]` block.  Assuming that there's a "package.fig" file in the current directory, running
+
+    fig --set PASTA=rigatoni ...
+
+produces an in-memory package equivalent to
+
+    config default
+        include <package loaded from package.fig>:default
+        set PASTA=rigatoni
+    end

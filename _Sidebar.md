@@ -8,7 +8,7 @@
     * [[Package Descriptor]]
     * [[Package Definition]]
 * [[Usage]]
-    * [[Package definition]]
+    * [[Package definition files|Package definition file]]
     * [[Publishing]]
     * [[Installing/Updating|installing and updating]]
     * [[Runtime use|runtime use]]
