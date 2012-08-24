@@ -50,6 +50,11 @@ may be changed by setting the `$FIG_HOME` environment variable.
 
 * [[Command line]]
 * [[Environment variables]]
+* Terminology
+    * [[Base Package|base package]]
+    * [[Named vs Unnamed Packages]]
+    * [[Package Descriptor]]
+    * [[Package Definition]]
 * [[Usage]]
     * [[Package definition]]
     * [[Publishing]]
@@ -65,11 +70,6 @@ may be changed by setting the `$FIG_HOME` environment variable.
     * `[[override]]`
     * `[[include]]`
     * `[[retrieve]]`
-* Terminology
-    * [[Base Package|base package]]
-    * [[Named vs Unnamed Packages]]
-    * [[Package Descriptor]]
-    * [[Package Definition]]
 * [[Expansions]]
 * [[Examples]]
 * [[Configuration]]

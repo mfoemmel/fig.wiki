@@ -2,6 +2,11 @@
 
 * [[Command line]]
 * [[Environment variables]]
+* Terminology
+    * [[Base Package|base package]]
+    * [[Named vs Unnamed Packages]]
+    * [[Package Descriptor]]
+    * [[Package Definition]]
 * [[Usage]]
     * [[Package definition]]
     * [[Publishing]]
@@ -21,11 +26,6 @@
     * `[[resource]]`
     * `[[retrieve]]`
     * `[[set]]`
-* Terminology
-    * [[Base Package|base package]]
-    * [[Named vs Unnamed Packages]]
-    * [[Package Descriptor]]
-    * [[Package Definition]]
 * [[Examples]]
 * [[Configuration]]
 * [[Conventions]]
