@@ -29,16 +29,15 @@ will be treated as `$PWD/usr/share/dict/words.gz`.
    sequence of alphanumerics, plus signs, periods and hyphens, followed by a
    colon; as a regular expression this is `/ \A [a-z0-9+.-]+ : /ix`.
 1. If the value is a URL, it will be downloaded from that path as part of
-   [[publishing]].  Note that only `ftp:`, `http:`, and `file:` schemes have
-   serious testing; there is some rudimentary `ssh:` support.  Behavior of URLs
-   that contain query parameters or involve redirects is questionable.
+   [[publishing]] and will end up in the base directory.  Note that only
+   `ftp:`, `http:`, and `file:` schemes have serious testing; there is some
+   rudimentary `ssh:` support.  Behavior of URLs that contain query parameters
+   or involve redirects is questionable.
 1. If the value is not a URL, file globbing will be performed on it, allowing
    you to do things like include all jar files below a directory, e.g.
    "`resource jars/**/*.jar`".
-   * If this is an `[[archive]]` statement, then the file will be
-     downloaded/copied at [[publish|publishing]] time and, at time of
-     [[update|installing and updating]], it will be extracted.
-   * If this is a `[[resource]]` statement, then the file will be
-     downloaded/copied at [[publish|publishing]] time.  If the value is a URL,
-     then the file will end up in the base directory; otherwise, the relative
-     path will be preserved.
+   * If this is an `[[archive]]` statement, then the file will be copied at
+     [[publish|publishing]] time and, at time of [[update|installing and
+     updating]], it will be extracted.
+   * If this is a `[[resource]]` statement, then the file will be copied at
+     [[publish|publishing]] time.  The relative path will be preserved.
