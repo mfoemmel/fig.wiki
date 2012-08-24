@@ -14,6 +14,7 @@ shouldn't care where anything is located.
 ## Syntax
 
     retrieve VARIABLE->some/directory/path
+    retrieve ANOTHER_VARIABLE->some/[package]/path
 
 Note that there is no whitespace allowed around the "`->`".
 
@@ -108,7 +109,9 @@ running
 
     fig package/version -- whatever
 
-will result in three copy operations.
+will result in three copy operations.  (See [[retrieve expansion]] for what
+happens with the string "[package]" in the right-hand side of the `retrieve`
+above.)
 
 ## Effects
 

@@ -1,4 +1,4 @@
-# Expansions in variables
+# Expansions in environment variables
 
 The values of `[[set]]` statements and the components of [[path statements]]
 are subject to expansion of at signs (`@`) and based upon `[[retrieve]]`
@@ -53,7 +53,8 @@ needs to have the new location substituted.
 
 By default, files will copied directly into the target directory, truncating
 any sub-paths.  Say that `@/foo/bar/baz/somefile` is the location of a file
-within a package and that the following statements are in effect:
+within a package and that the following statements are in effect (they *will*
+be in separate packages):
 
     retrieve SOMEPATH->somedirectory
     set SOMEPATH=@/foo/bar/baz/somefile
@@ -68,6 +69,21 @@ that you need preserved.  If these statements are in effect:
 
 Then, `somefile` will be copied into `somedirectory/baz` and `SOMEPATH` will be
 set to "somedirectory/baz/somefile".
+
+Note also that the right hand side of the `[[retrieve]]` statement is subject
+to [[retrieve expansion]].  If we've got a [[base package]] like
+
+    retrieve SOMEPATH->somedirectory/[package]
+    config default
+        include croutons/57
+        include cranberries/29
+    end
+
+then files referenced by variable statements that manipulate `SOMEPATH` in
+package "croutons" will be copied under `somedirectory/croutons` and likewise
+`SOMEPATH` files from the package "cranberries" will end up under
+`somedirectory/cranberries`.
+
 
 ### Directories vs. files
 
