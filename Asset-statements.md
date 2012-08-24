@@ -37,7 +37,7 @@ will be treated as `$PWD/usr/share/dict/words.gz`.
    you to do things like include all jar files below a directory, e.g.
    "`resource jars/**/*.jar`".
    * If this is an `[[archive]]` statement, then the file will be copied at
-     [[publish|publishing]] time and, at time of [[update|installing and
-     updating]], it will be extracted.
+     [[publish|publishing]] time and, at time of
+     [[update|installing and updating]], it will be extracted.
    * If this is a `[[resource]]` statement, then the file will be copied at
      [[publish|publishing]] time.  The relative path will be preserved.
