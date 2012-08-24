@@ -1,8 +1,8 @@
 # Package definition file
 
-The definition of a package for Fig can be done using a file (by default
-"package.fig") with a simple language.  Comments consist of an octothorpe
-("`#`") though end of line.
+The [[definition of a package|package definition]] for Fig can be done using a
+file (by default "package.fig") with a simple language.  Comments consist of an
+octothorpe ("`#`") though end of line.
 
 At the top level of a file, you can put [[asset|asset statements]] or
 `[[retrieve]]` statements and `[[config]]` blocks.  At this level, order of
