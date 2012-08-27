@@ -7,7 +7,7 @@ Is it just to be used as a simple set of files or environment variables?  Is it
 a library?  An application?  Are you going to set up a default set of
 variables/files or are you going to require users to specify a set?
 
-### Simple example with environment variables
+### A simple example with just environment variables
 
 Say you've got some service provided from different hosts based upon geographic
 location.  You could provide connectivity information with a package defined as
@@ -39,7 +39,7 @@ Publishing is accomplished using the `--publish` and `--publish-local` options.
 
 If you're experimenting with the creation of your package, you should use
 `--publish-local`, which unsurprisingly doesn't make the result public, but
-only to yourself.
+only accessible to yourself.
 
 The `--publish` option checks whether a package with the same name and version
 already exists and won't overwrite it unless the `--force` option is specified.
@@ -56,10 +56,26 @@ variables, you can do it entirely from the command-line:
 
     fig --publish some-package/some-version --set 'CLASSPATH=@/stuff.jar' --resource stuff.jar --include junit/4.1 --include jetlang/0.2.7
 
+This is equivalent to a [[package definition file]] containing
+
+    resource stuff.jar
+    config default
+        set CLASSPATH=@/stuff.jar
+        include junit/4.1
+        include jetlang/0.2.7
+    end
+
+The following options are equivalent to the statements by the same name:
+`--append`, `--set`, `--include`, `--override`, `--archive`, and `--resource`.
+Just as with the statements in a [[package definition file]], the order of
+`--archive`, `--resource`, and `--override` options is not significant, but the
+order of `--append`, `--set`, and `--include` options is.
+
 If you need multiple or non-"default" [[config blocks|config]] or you need a
 `[[retrieve]]` or `[[command]]`, you will need to use a [[package definition
-file]].  Assuming that you're publishing multiple packages from a single source
-directory, you can use the `--file` option to specify the package contents.
+file]].  You can use the `--file` option to specify the package contents (e.g.
+if you're publishing multiple packages from a single source directory) or just
+allow the default "package.fig" file to be used.
 
     fig --publish service/3.23 --file service.fig
     fig --publish service-client/3.23 --file service-client.fig
@@ -92,8 +108,9 @@ A bundling of [[log4cplus|http://log4cplus.sourceforge.net/]].
 After publishing this simply invoking `fig -u package/version` will "do stuff".
 
 A real world example of this was where a particular setup was required prior to
-running a bundled version of [[Chromium|http://www.chromium.org/Home]].
+running a bundled version of [[Chromium|http://www.chromium.org/Home]] with a
+particular set of command-line options.
 
 ### Supporting users that need to get everything outside of Fig
 
-See [[creating a tarball]].
+See [[creating a tarball]], a complicated example from the user perspective.
