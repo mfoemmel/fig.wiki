@@ -13,9 +13,11 @@ you're going to get a failure.  You need to tell Fig that it can do downloads
 
     fig --update-if-missing package/version:config -- echo foo
 
-Also, [[retrieves|retrieve]] won't happen without including `--update` or
-`--update-if-missing` on the [[command line|Command-line]], even if the package
-exists in the local repository.
+Once you've got the packages in your local repository, you don't have to use
+one of the update options.
+
+On the other hand, [[retrieves|retrieve]] won't happen without doing updates,
+even if the package exists in the local repository.
 
 In terms of observed environment, there is *no* difference between `--update`
 and `--update-if-missing` unless someone used `--force` with `--publish`.
