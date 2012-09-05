@@ -1,35 +1,13 @@
 # Publishing
 
-## Who are the users of your package?
+## "Design" your package
+
+You need to determine who the users of your package are.
 
 How you define your package is dependent upon how it is expected to be used.
 Is it just to be used as a simple set of files or environment variables?  Is it
 a library?  An application?  Are you going to set up a default set of
 variables/files or are you going to require users to specify a set?
-
-### A simple example with just environment variables
-
-Say you've got some service provided from different hosts based upon geographic
-location.  You could provide connectivity information with a package defined as
-
-    config europe
-        set SERVICE_HOST=10.1.34.243
-        set SERVICE_PORT=28934
-    end
-
-    config australasia
-        set SERVICE_HOST=10.1.37.25
-        set SERVICE_PORT=33062
-    end
-
-    config africa
-        set SERVICE_HOST=10.1.12.239
-        set SERVICE_PORT=52917
-    end
-
-and your users could take advantage of this like
-
-    fig service/342.233:australasia -- some command
 
 ## Mechanics
 
@@ -82,6 +60,30 @@ allow the default "package.fig" file to be used.
 
 ## Scenarios
 
+### A simple example with just environment variables
+
+Say you've got some service provided from different hosts based upon geographic
+location.  You could provide connectivity information with a package defined as
+
+    config europe
+        set SERVICE_HOST=10.1.34.243
+        set SERVICE_PORT=28934
+    end
+
+    config australasia
+        set SERVICE_HOST=10.1.37.25
+        set SERVICE_PORT=33062
+    end
+
+    config africa
+        set SERVICE_HOST=10.1.12.239
+        set SERVICE_PORT=52917
+    end
+
+and your users could take advantage of this like
+
+    fig service/342.233:australasia -- some command
+
 ### Simple open source library
 
 A bundling of [[log4cplus|http://log4cplus.sourceforge.net/]].
@@ -113,4 +115,5 @@ particular set of command-line options.
 
 ### Supporting users that need to get everything outside of Fig
 
-See [[creating a tarball]], a complicated example from the user perspective.
+See [[creating a tarball]], a complicated example from the user perspective;
+you have to provide the hooks that the users will need.
