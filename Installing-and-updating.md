@@ -1,7 +1,7 @@
 # Installing/Updating
 
-Updates happen by specifying `--update` or `--update-if-missing` on the
-[[command line|Command-line]].
+Updates happen by specifying `--update`/`-u` or `--update-if-missing`/`-m` on
+the [[command line|Command-line]].
 
 In order to use a package, it has to exist in the local repository
 (`[[$FIG_HOME|Environment-variables]]`).  If you start with a fresh environment
@@ -26,3 +26,8 @@ between the local and remote repository versions of any downloaded package
 versions.  With `--update`, unnecessary re-downloading of the same data for a
 given package will happen (again assuming someone did not overwrite the remote
 version of the package).
+
+Note that `--update` **always** contacts the remote repository due to having to
+look for forced publishes.  If you've used `--publish-local`, you will get a
+failure when to trying to use your published package from another local working
+directory; just use `--update-if-missing`/`-m` instead.

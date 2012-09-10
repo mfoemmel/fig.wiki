@@ -17,7 +17,7 @@ Publishing is accomplished using the `--publish` and `--publish-local` options.
 
 If you're experimenting with the creation of your package, you should use
 `--publish-local`, which unsurprisingly doesn't make the result public, but
-only accessible to yourself.
+only accessible to yourself.  (Note, if you use this option, you will need to use `[[--update-if-missing/-m|installing and updating]]` and not `[[--update/-u|installing and updating]]` to access packages from another local working directory.
 
 The `--publish` option checks whether a package with the same name and version
 already exists and won't overwrite it unless the `--force` option is specified.
