@@ -2,7 +2,7 @@
 
 Fig endeavors to make quoting and escaping simple, consistent, and follow the [Principle of Least Surprise](https://en.wikipedia.org/wiki/Principle_of_least_astonishment) (hereafter "PLS").  There are a few places where being consistent and following the PLS result in conflicts.
 
-Quoting and escaping will be defined below in terms of the v1 grammar for [[Package definition files|Package definition file]], with command-line parsing described in ways that it differs from that.
+Quoting and escaping will be defined below in terms of the v1 grammar for [[package definition files|package definition file]], with command-line parsing described in ways that it differs from that.
 
 
 # In a package definition file
@@ -15,7 +15,7 @@ Most values can appear as unquoted, double quoted, and single quoted.  For examp
 
 Unquoted and double quoted values act identically except that double quoted values allow whitespace and don't consider a single quote to be a metacharacter.  Single quoting a value disables most metacharacters and side-effects.
 
-Escaping of metacharacters is done via backslashes ("\").  Escaping of a character that is not a metacharacter is a syntax error.  Due to the variety of [[expansions]], what the set of metacharacters is varies depends upon context; in general, backslash and one or both of single quote and double quote is considered a metacharacter.
+Escaping of metacharacters is done via backslashes ("\").  Escaping of a character that is not a metacharacter is a syntax error.  Due to the variety of [[expansions]], what the set of metacharacters is varies depends upon context; in general, at least backslash and one or both of single quote and double quote are considered metacharacters.
 
 For unquoted values, both single and double quote are considered metacharacters.  Context-specific metacharacters are in effect.
 
@@ -24,6 +24,8 @@ For double quoted values, single quotes are *not* metacharacters and it is a syn
 For single quoted values, *only* single quotes and backslash are metacharacters, regardless of context.
 
 ## Examples
+
+In the following, the interest is in syntax.  Most examples are not practical; you hopefully don't have to deal with file names consisting of a single quote character
 
 ### Unquoted values
 
@@ -56,7 +58,9 @@ Valid:
     resource "bar baz"
     resource "bar\\baz"
     resource "bar\"baz"
+    resource "\""
     resource "bar'baz"
+    resource "'"
     resource "include/*.h" # Note: this *will* glob C header files
 
 Invalid:
@@ -73,14 +77,17 @@ Valid:
     resource 'bar'
     resource 'bar baz'
     resource 'bar\\baz'
+    resource '\\'
     resource 'bar\'baz'
+    resource '\''
     resource 'bar"baz'
-    resource "include/*.h" # This will *not* glob C header files
+    resource '"'
+    resource 'include/*.h' # This will *not* glob C header files
 
 Invalid:
 
-    set foo='''         # Unbalanced quotes
-    set foo='bar\"baz'  # No escaping of double quotes
+    resource '''         # Unbalanced quotes
+    resource 'bar\"baz'  # No escaping of double quotes
 
 
 # Command line
