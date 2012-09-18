@@ -1,7 +1,5 @@
 Attempting to make things simple, consistent, and follow the Principle of Least Surprise (PLS).
 
-Examples are all done in the v1 grammar with `set`/`--set` because it's got the most flexible values.
-
 Quoted expression contexts:
 
 * In package definition
@@ -9,9 +7,6 @@ Quoted expression contexts:
     * Double quoted
     * Single quoted
 * Command line
-    * Unquoted
-    * Double quoted?
-    * Single quoted?
 
 
 In package definition
@@ -99,15 +94,17 @@ Invalid:
 Command line
 ============
 
-    fig --set foo=bar
+The `--set`/`--append` options appear to be simple: just match package definition syntax, but allow the unquoted variant to include whitespace.
 
+    fig --set 'foo="bar baz"'
+    fig --set 'foo=bar baz'
+    fig --set "foo='bar baz'"
 
-    fig -- echo 'foo bar'         => «foo bar»
-    fig -- echo '"foo bar"'       => «"foo bar"»
-    fig -- echo "'foo bar'"       => «'foo bar'»
-    fig -- echo '\"foo bar\'"'"   => «"foo bar'»
+The problem is what to do about backslashes with unquoted right-hand-side: do they act like the unquoted or double-quoted statements in a package definition?
 
-What happens with `fig --set 'foo=" bar'`?
+Then, given that, what to do about the quoting of commands or the `--command-extra-args` values?  What's the output of
+
+    fig -- echo "'foo bar'"
 
 
 Miscellaneous
