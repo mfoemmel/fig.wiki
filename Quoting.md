@@ -13,6 +13,12 @@ Most values can appear as unquoted, double quoted, and single quoted.  For examp
     resource "a-file.txt"
     resource 'a-file.txt'
 
+Similarly, an environment variable can be specified as any of
+
+    set foo=bar
+    set foo="bar"
+    set foo='bar'
+
 Unquoted and double quoted values act identically except that double quoted values allow whitespace and don't consider a single quote to be a metacharacter.  Single quoting a value disables most metacharacters and side-effects.
 
 Escaping of metacharacters is done via backslashes ("\").  Escaping of a character that is not a metacharacter is a syntax error.  Due to the variety of [[expansions]], what the set of metacharacters is varies depends upon context; in general, at least backslash and one or both of single quote and double quote are considered metacharacters.
@@ -105,6 +111,34 @@ Invalid:
 
 
 # Command line
+
+Treating the package definition syntax above as the basis, here are how various places in the command line handle escaping.
+
+## Commands
+
+For [[runtime use]], the only metacharacters are backslash and the "@" sign; everything else is passed through to the shell or program.  For example
+
+    fig -- echo '"foo"'
+
+will emit «`"foo"`» because the shell will not be involved and
+
+    fig -- 'echo "foo"'
+
+will emit «`foo`» because the shell will be involved.  Attempting to run
+
+    fig -- echo '\"foo\"'
+
+or
+
+    fig -- echo "\'foo\'"
+
+will result in a syntax error because quotes are not metacharacters.
+
+
+## `--archive`/`--resource`
+
+
+## `--set`/`--append`
 
 The `--set`/`--append` options appear to be simple: just match package definition syntax, but allow the unquoted variant to include whitespace.
 

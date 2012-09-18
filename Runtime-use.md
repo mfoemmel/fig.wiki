@@ -7,6 +7,8 @@ You can specify what to run on the [[command-line]] by putting it after a pair
 of hyphens ("`--`"), or, if the [[config block|config]] you're using has a
 `[[command]]` statement in it, you can just let it run.
 
+In both cases, [[command-line expansion]] is performed.
+
 ## Explicitly specifying the command
 
 Simply run something like
@@ -23,7 +25,15 @@ will result in any `CLASSPATH` manipulations by Fig being ignored because the
 expansion happens before Fig even starts running.  You want to do something
 like
 
+    fig -- 'java -classpath $CLASSPATH ...'
+
+You need to specify the above as a single parameter to Fig so that it invokes
+the shell to interpret your command.  If you specify this as
+
     fig -- java -classpath '$CLASSPATH' ...
+
+then the `java` command will recieve a literal `$CLASSPATH` (including the
+dollar sign) as a parameter.
 
 ## Using commands from packages
 

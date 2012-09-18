@@ -1,4 +1,4 @@
-# Expansion of "@package" in commands
+# Expansion of "@" and "@package" in commands
 
 All arguments of a command to be run, either from Fig's [[command-line]] or a
 `[[command]]` statement are subject to "@package" and "@" expansion.  Anywhere
