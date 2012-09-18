@@ -29,6 +29,7 @@ Valid:
     set foo=\\bar
     set foo=\"bar
     set foo=\'bar
+    set foo=@bar
     set foo=\@bar   # Escape of «@» is specific to variable statements.
     set foo=\'bar\"
 
@@ -55,6 +56,7 @@ Valid:
     set foo="bar\\baz"
     set foo="bar\"baz"
     set foo="bar'baz"
+    set foo="@bar"
     set foo="\@bar"     # Escape of «@» is specific to variable statements.
 
     # Literal newlines allowed.
