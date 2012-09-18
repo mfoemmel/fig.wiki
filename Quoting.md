@@ -25,14 +25,15 @@ For single quoted values, *only* single quotes and backslash are metacharacters,
 
 ## Examples
 
-In the following, the interest is in syntax.  Most examples are not practical; you hopefully don't have to deal with file names consisting of a single quote character
+In the following, the interest is in syntax.  Most examples are not practical; you hopefully don't have to deal with file names consisting of a single quote character.
 
 ### Unquoted values
 
 Valid:
 
-    resource bar
-    resource \\bar
+    set      foo=bar
+    set      foo=
+    set      foo=\\bar
     resource \"bar
     resource \'bar
     resource \'bar\"
@@ -54,20 +55,27 @@ Invalid:
 
 Valid:
 
-    resource "bar"
-    resource "bar baz"
+    set      foo="bar"
+    set      foo=""
+    set      foo="bar baz"
+    set      foo=" "
     resource "bar\\baz"
     resource "bar\"baz"
     resource "\""
     resource "bar'baz"
     resource "'"
     resource "include/*.h" # Note: this *will* glob C header files
+    set      foo="\@bar"   # Escape of «@» is specific to variable statements.
+
+    # Literal newlines allowed.
+    set      foo="bar
+    baz"
 
 Invalid:
 
-    resource """         # Unbalanced quotes.
-    resource "bar\'baz"  # No escaping of single quotes.
-    resource "bar\nbaz"  # C-style escapes not handled (yet)
+    resource """            # Unbalanced quotes.
+    resource "bar\'baz"     # No escaping of single quotes.
+    set      foo="bar\nbaz" # C-style escapes not handled (yet)
 
 
 ### Single quoted values
@@ -83,11 +91,17 @@ Valid:
     resource 'bar"baz'
     resource '"'
     resource 'include/*.h' # This will *not* glob C header files
+    set      foo='bar@baz' # «@» would not be expanded.
+
+    # Literal newlines allowed.
+    set foo='bar
+    baz'
 
 Invalid:
 
     resource '''         # Unbalanced quotes
     resource 'bar\"baz'  # No escaping of double quotes
+    set      foo='\@bar' # No escaping of «@»
 
 
 # Command line
