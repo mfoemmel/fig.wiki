@@ -2,7 +2,7 @@
 
 Fig endeavors to make quoting and escaping simple, consistent, and follow the [Principle of Least Surprise](https://en.wikipedia.org/wiki/Principle_of_least_astonishment) (hereafter "PLS").  There are a few places where being consistent and following the PLS result in conflicts.
 
-Quoting and escaping will be defined below in terms of the v1 grammar for [[package definition files|package definition file]], with command-line parsing described in ways that it differs from that.
+Since quoting and escaping is consistent in the v1 [[package definition|package definition file]] grammar, quoting and escaping will be defined in terms of that, with command-line parsing described in ways that it differs from it.
 
 
 # In a package definition file
@@ -41,7 +41,7 @@ For single quoted values, *only* single quotes and backslash are metacharacters,
     * Double quoted, metacharacters are backslash, at sign, and double quotes.
     * Single quoted, metacharacters are backslash and single quotes.  No package expansion happens.
 
-* `[[retrieve]]`: Open square bracket "`[`", due to "`[package]`" name expansion.
+* `[[retrieve]]`: Open square bracket "[", due to "[package]" name expansion.
     * Unquoted, metacharacters are backslash, open square bracket, and single and double quotes.
     * Double quoted, metacharacters are backslash, open square bracket, and double quotes.
     * Single quoted, metacharacters are backslash and single quotes.  No "`[package]`" name happens.
@@ -54,7 +54,7 @@ For single quoted values, *only* single quotes and backslash are metacharacters,
 
 ## Examples
 
-In the following, the interest is in syntax.  Most examples are not practical; you hopefully don't have to deal with file names consisting of a single quote character.
+In the following, the interest is in syntax.  Many examples are not practical; you hopefully don't have to deal with file names consisting of a single quote character.
 
 ### Unquoted values
 
@@ -160,17 +160,28 @@ will result in a syntax error because quotes are not metacharacters in this cont
 
 ## `--archive`/`--resource`
 
+Asset option values are parsed as if they were inside double quotes.  If globbing is not desired, the values need to be surrounded by single quotes, e.g.
+
+    fig --set variable=value --resource "'somepath/*'"
 
 ## `--set`/`--append`
 
-The `--set`/`--append` options appear to be simple: just match package definition syntax, but allow the unquoted variant to include whitespace.
+The values are parsed identically to their [[package definition file]] syntax with the exception that an unquoted right-hand side is treated as if there were double quotes around it.
 
-    fig --set 'foo="bar baz"'
+Thus, running
+
     fig --set 'foo=bar baz'
-    fig --set "foo='bar baz'"
 
-The problem is what to do about backslashes with unquoted right-hand-side: do they act like the unquoted or double-quoted statements in a package definition?
+is equivalent to a file containing
 
-Then, given that, what to do about the quoting of commands or the `--command-extra-args` values?  What's the output of
+    set foo="bar baz"
 
-    fig -- echo "'foo bar'"
+and, while a file containing
+
+    set foo=bar\'baz
+
+is valid, running
+
+    fig --set "foo=bar\'baz"
+
+results in a syntax error.
