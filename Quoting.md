@@ -29,6 +29,29 @@ For double quoted values, single quotes are *not* metacharacters and it is a syn
 
 For single quoted values, *only* single quotes and backslash are metacharacters, regardless of context.
 
+## Metacharacters by type of statement that supports a quoted value
+
+* [[Asset statements]]: There are no special metacharacters.
+    * Unquoted, metacharacters are backslash, and single and double quotes.
+    * Double quoted, metacharacters are backslash and double quotes.
+    * Single quoted, metacharacters are backslash and single quotes.  This turns off globbing.
+
+* [[Environment variable statements]]: At sign ("@"), due to package path expansion.
+    * Unquoted, metacharacters are backslash, at sign, and single and double quotes.
+    * Double quoted, metacharacters are backslash, at sign, and double quotes.
+    * Single quoted, metacharacters are backslash and single quotes.  No package expansion happens.
+
+* `[[retrieve]]`: Open square bracket "`[`", due to "`[package]`" name expansion.
+    * Unquoted, metacharacters are backslash, open square bracket, and single and double quotes.
+    * Double quoted, metacharacters are backslash, open square bracket, and double quotes.
+    * Single quoted, metacharacters are backslash and single quotes.  No "`[package]`" name happens.
+
+* `[[command]]`: At sign ("@"), due to package path expansion.
+    * Unquoted, metacharacters are backslash, at sign, and single and double quotes.
+    * Double quoted, metacharacters are backslash, at sign, and double quotes.
+    * Single quoted, metacharacters are backslash and single quotes.  No package expansion happens.
+
+
 ## Examples
 
 In the following, the interest is in syntax.  Most examples are not practical; you hopefully don't have to deal with file names consisting of a single quote character.
@@ -130,9 +153,9 @@ will emit «`foo`» because the shell will be involved.  Attempting to run
 
 or
 
-    fig -- echo "\'foo\'"
+    fig --command-extra-args "\'foo\'"
 
-will result in a syntax error because quotes are not metacharacters.
+will result in a syntax error because quotes are not metacharacters in this context.
 
 
 ## `--archive`/`--resource`
