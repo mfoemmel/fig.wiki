@@ -1,8 +1,8 @@
 # `set`
 
-Specifies the value of an environment variable.  Unlike [[path statements]],
-this is the whole value.  Can also be specified on the [[command-line]] via
-`--set`.
+An [[environment variable statement|environment variable statements]] that
+specifies the full value of a variable, unlike [[path statements]].  Can also
+be specified on the [[command-line]] via `--set`.
 
 Values are subject to [[expansion|variable expansion]].  If expansion occurs,
 `[[retrieve]]` statements may be activated.

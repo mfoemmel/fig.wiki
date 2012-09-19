@@ -1,8 +1,9 @@
 # Path statement
 
-Specifies a value to be prepended to a `PATH`-like environment variable, e.g.
-`CLASSPATH` for Java.  Does not include the delimiter within the variable, just
-the component value.  There are three synonymous names for this statement:
+An [[environment variable statement|environment variable statements]] that
+specifies a value to be prepended to a `PATH`-like variable, e.g.  `CLASSPATH`
+for Java.  Does not include the delimiter within the variable, just the
+component value.  There are three synonymous names for this statement:
 `[[add]]`, `[[append]]`, and `[[path]]`.  Can also be specified by the
 `--append` option on the command-line.
 
