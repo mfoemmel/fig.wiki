@@ -30,9 +30,9 @@ This is used to build up a `PATH`-like variable.  Each occurrence prepends a
 new segment to the variable.  Given a configuration like
 
     config something
-        add VARIABLE=foo
-        add VARIABLE=bar
-        add VARIABLE=baz
+        add    VARIABLE=foo
+        append VARIABLE=bar
+        path   VARIABLE=baz
     end
 
 the final value of `VARIABLE` would be "`baz:bar:foo`". (On Unix-like systems;
