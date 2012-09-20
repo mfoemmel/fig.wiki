@@ -10,6 +10,11 @@ A quick summary of the v1 grammar:
 
     # Shell/Awk/Perl/Ruby/etc.-like comments
     #
+    # Newlines are not treated differently from any other whitespace other than
+    # for terminating comments.  For a file that contains no comments, all
+    # newlines could be substituted with space characters and Fig will parse it
+    # identically.
+    #
     # Order of statements at the file level is NOT significant, except for the
     # grammar statement, which has to be the first statement in a file and
     # cannot appear anywhere other than as the first statement.

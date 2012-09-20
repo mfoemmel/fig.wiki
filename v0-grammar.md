@@ -2,13 +2,19 @@
 
 This matches the original grammar for Fig.  It has a number of limitations
 addressed in the [[v1 grammar]].  In particular, except for `[[command]]`
-statements, values cannot contain whitespace.
+statements, values cannot contain whitespace.  Also, no statements can contain
+the comment delimiter, even escaped.
 
 # Simplified representation
 
 A quick summary of the v0 grammar:
 
     # Shell/Awk/Perl/Ruby/etc.-like comments
+    #
+    # Newlines are not treated differently from any other whitespace other than
+    # for terminating comments.  For a file that contains no comments, all
+    # newlines could be substituted with space characters and Fig will parse it
+    # identically.
     #
     # Order of statements at the file level is NOT significant, except for the
     # grammar statement, which has to be the first statement in a file and
