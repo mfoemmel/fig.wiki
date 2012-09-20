@@ -1,11 +1,11 @@
 # Preamble
 
-Fig endeavors to make quoting and escaping simple, consistent, and follow the [Principle of Least Surprise](https://en.wikipedia.org/wiki/Principle_of_least_astonishment) (hereafter "PLS").  There are a few places where being consistent and following the PLS result in conflicts.
+Fig endeavors to make quoting and escaping simple, consistent, and follow the [Principle of Least Surprise](https://en.wikipedia.org/wiki/Principle_of_least_astonishment).  Unfortunately, on the command-line, being consistent and following the Principle of Least Surprise results in conflicts.
 
-Since quoting and escaping is consistent in the v1 [[package definition|package definition file]] grammar, quoting and escaping will be defined in terms of that, with command-line parsing described in ways that it differs from it.
+Since the [[v0 grammar]] is lacking in ability to handle everything the command-line does, quoting and escaping will be defined in terms of the [[v1 grammar]], with command-line parsing described in ways that it differs from it.
 
 
-# In a package definition file
+# In a [[v1|v1 grammar]] package definition file
 
 Most values can appear as unquoted, double quoted, and single quoted.  For example, a simple resource can appear as any one of
 
@@ -111,8 +111,10 @@ Invalid:
 
 Valid:
 
-    resource 'bar'
-    resource 'bar baz'
+    set      foo='bar'
+    set      foo=''
+    set      foo='bar baz'
+    set      foo=' '
     resource 'bar\\baz'
     resource '\\'
     resource 'bar\'baz'
