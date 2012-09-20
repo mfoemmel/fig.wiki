@@ -21,8 +21,33 @@ At the present time, there is no way to append a value to a path variable.
     end
 
 No whitespace is allowed around the equals sign.  The value cannot be empty.
-No whitespace, semicolons, colons, double quotes, less-than signs, greater-than
-signs, or pipe symbols are allowed in the value.
+
+The allowed characters in the variable name are the alphanumerics plus
+underscore, similar to most Unix shells.
+
+In the [[v0 grammar]], no whitespace, semicolons, colons, quotes (single or
+double), less-than signs, greater-than signs, or pipe symbols are allowed in
+the value.
+
+    grammar v0
+
+    config something
+        add A=@/path
+        add B=\@/whatever   # At sign escaped, will not be expanded.
+    end
+
+In the [[v1 grammar]], the value follows standard [[quoting and
+escaping|quoting]] rules.  The at sign ("@") is considered a metacharacter due
+to [[expansion|variable expansion]].
+
+    grammar v1
+
+    config something
+        add A=whereever
+        add B="@/some path"     # At signs in double quotes are expanded.
+        add C="\@/not expanded" # At sign escaped, will not be expanded.
+        add D='@/not expanded'  # At signs in single quotes are expanded.
+    end
 
 ## Use
 

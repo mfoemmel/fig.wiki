@@ -6,8 +6,8 @@ statements, values cannot contain whitespace.
 
 # Simplified representation
 
-A quick summary of the v0 grammar (see [[package definition file]] and the
-details for each statement for full syntax):
+A quick summary of the v0 grammar (see the details for each statement for full
+syntax):
 
     # Shell/Awk/Perl/Ruby/etc.-like comments
     #
