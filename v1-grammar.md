@@ -1,0 +1,41 @@
+# The v1 grammar
+
+This grammar overcomes most limitations in the [[v0 grammar]], most
+particularly handling of [[quoting and escaping|quoting]] values.  Also
+[[command]] statements must be terminated by the "end" keyword.
+
+# Simplified representation
+
+A quick summary of the v1 grammar:
+
+    # Shell/Awk/Perl/Ruby/etc.-like comments
+    #
+    # Order of statements at the file level is NOT significant, except for the
+    # grammar statement, which has to be the first statement in a file and
+    # cannot appear anywhere other than as the first statement.
+
+    # If the grammar statement is not present, then the v0 grammar is assumed.
+    grammar v1
+
+    resource [path | URL]
+    archive  [path | URL]
+
+    retrieve VARIABLE->relative/path/to/directory
+
+    config name
+        # Order of statements within a config IS significant (except for
+        # overrides).
+        set VARIABLE=value
+        add VARIABLE=value
+        override package/version
+        include package/version:config
+
+        command
+            echo "some command" 'to run'
+        end
+    end
+
+The `package/version:config` in the `[[include]]` and `package/version` in the
+`[[override]]` above are [[package descriptors|package descriptor]].
+
+See [[package definition file]] for more.
