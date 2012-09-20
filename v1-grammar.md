@@ -2,7 +2,7 @@
 
 This grammar overcomes most limitations in the [[v0 grammar]], most
 particularly handling of [[quoting and escaping|quoting]] values.  Also
-[[command]] statements must be terminated by the "end" keyword.
+`[[command]]` statements must be terminated by the "end" keyword.
 
 # Simplified representation
 
