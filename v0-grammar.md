@@ -2,12 +2,12 @@
 
 This matches the original grammar for Fig.  It has a number of limitations
 addressed in the [[v1 grammar]].  In particular, except for `[[command]]`
-statements, values cannot contain whitespace.  Also, no statements can contain
-the comment delimiter, even escaped.
+statements, values cannot contain whitespace.
 
 # Simplified representation
 
-A quick summary of the v0 grammar:
+A quick summary of the v0 grammar (see [[package definition file]] and the
+details for each statement for full syntax):
 
     # Shell/Awk/Perl/Ruby/etc.-like comments
     #
@@ -15,7 +15,7 @@ A quick summary of the v0 grammar:
     # for terminating comments.  For a file that contains no comments, all
     # newlines could be substituted with space characters and Fig will parse it
     # identically.
-    #
+
     # Order of statements at the file level is NOT significant, except for the
     # grammar statement, which has to be the first statement in a file and
     # cannot appear anywhere other than as the first statement.
@@ -30,7 +30,7 @@ A quick summary of the v0 grammar:
 
     config name
         # Order of statements within a config IS significant (except for
-        # overrides).
+        # overrides and the command statement).
         set VARIABLE=value
         add VARIABLE=value
         override package/version
@@ -41,4 +41,13 @@ A quick summary of the v0 grammar:
 The `package/version:config` in the `[[include]]` and `package/version` in the
 `[[override]]` above are [[package descriptors|package descriptor]].
 
-See [[package definition file]] for more.
+# Comments
+
+In v0, comments are *anything* between an octothorpe ("#") and newline.  There
+is no way to include an octothorpe in any value, include via escaping.  Thus,
+the following is syntacticly invalid:
+
+    grammar v0
+    config name
+        command "echo foo \# bar"
+    end

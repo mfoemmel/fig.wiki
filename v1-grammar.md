@@ -6,7 +6,8 @@ particularly handling of [[quoting and escaping|quoting]] values.  Also
 
 # Simplified representation
 
-A quick summary of the v1 grammar:
+A quick summary of the v1 grammar (see [[package definition file]] and the
+details for each statement for full syntax):
 
     # Shell/Awk/Perl/Ruby/etc.-like comments
     #
@@ -14,7 +15,7 @@ A quick summary of the v1 grammar:
     # for terminating comments.  For a file that contains no comments, all
     # newlines could be substituted with space characters and Fig will parse it
     # identically.
-    #
+
     # Order of statements at the file level is NOT significant, except for the
     # grammar statement, which has to be the first statement in a file and
     # cannot appear anywhere other than as the first statement.
@@ -29,7 +30,7 @@ A quick summary of the v1 grammar:
 
     config name
         # Order of statements within a config IS significant (except for
-        # overrides).
+        # overrides and the command statement).
         set VARIABLE=value
         add VARIABLE=value
         override package/version
@@ -43,4 +44,14 @@ A quick summary of the v1 grammar:
 The `package/version:config` in the `[[include]]` and `package/version` in the
 `[[override]]` above are [[package descriptors|package descriptor]].
 
-See [[package definition file]] for more.
+# Comments
+
+Comments start with an octothorpe ("#") and end at the next newline.
+Octothorpes can be included in a value by quoting it.
+
+    grammar v1
+    resource "foo#bar"
+
+    config default
+        set foo='bar#baz'
+    end
