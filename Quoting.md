@@ -7,7 +7,7 @@ Since the [[v0 grammar]] is lacking in ability to handle everything the command-
 
 # In a [[v1|v1 grammar]] package definition file
 
-Most values can appear as unquoted, double quoted, and single quoted.  For example, a simple resource can appear as any one of
+Most values can appear as unquoted, double quoted, and single quoted in ways similar to most Unix shells.  For example, a simple resource can appear as any one of
 
     resource a-file.txt
     resource "a-file.txt"

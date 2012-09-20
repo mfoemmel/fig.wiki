@@ -5,13 +5,6 @@ These are used to specify what files go into a package.
 * `[[archive]]`
 * `[[resource]]`
 
-## Syntax
-
-    archive  URL
-    archive  local/path
-    resource URL
-    resource local/path
-
 ## **WARNING**
 
 All local paths are treated as relative to the current directory, even if you
@@ -20,6 +13,26 @@ think it's absolute.  I.e., on a \*nix-like system,
     archive /usr/share/dict/words.gz
 
 will be treated as `$PWD/usr/share/dict/words.gz`.
+
+## Syntax
+
+    archive  URL
+    archive  local/path
+    resource URL
+    resource local/path
+
+The location cannot be empty.
+
+In the [[v0 grammar]], no whitespace, at signs, semicolons, colons, quotes
+(single or double), less-than signs, greater-than signs, or pipe symbols are
+allowed in the value.  If the value contains glob characters, the value must
+not be in double quotes; if the value does not contain glob characters, it may
+be surrounded by double quotes.  There is no way to prevent globbing.
+
+In the [[v1 grammar]], there are no special value restrictions.  The value
+follows standard [[quoting and escaping|quoting]] rules; for escaping, there
+are no special metacharacters.  To prevent globbing, put the value in single
+quotes.
 
 ## What happens with the value of the statement.
 
