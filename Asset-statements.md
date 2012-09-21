@@ -16,10 +16,19 @@ will be treated as `$PWD/usr/share/dict/words.gz`.
 
 ## Syntax
 
+The syntax in a [[package definition file]] is
+
     archive  URL
     archive  local/path
     resource URL
     resource local/path
+
+On the [[command-line]], the syntax is
+
+    fig --archive  URL ...
+    fig --archive  local/path ...
+    fig --resource URL ...
+    fig --resource local/path ...
 
 The location cannot be empty.
 
@@ -46,9 +55,9 @@ quotes.
    `ftp:`, `http:`, and `file:` schemes have serious testing; there is some
    rudimentary `ssh:` support.  Behavior of URLs that contain query parameters
    or involve redirects is questionable.
-1. If the value is not a URL, file globbing will be performed on it, allowing
-   you to do things like include all jar files below a directory, e.g.
-   "`resource jars/**/*.jar`".
+1. If the value is not a URL and not single-quoted, file globbing will be
+   performed on it, allowing you to do things like include all jar files below
+   a directory, e.g. "`resource jars/**/*.jar`".
    * If this is an `[[archive]]` statement, then the file will be copied at
      [[publish|publishing]] time and, at time of
      [[update|installing and updating]], it will be extracted.

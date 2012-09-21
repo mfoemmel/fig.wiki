@@ -11,5 +11,14 @@ See [[asset statement|asset statements]] for more on how this works.
 
 ## Syntax
 
+The syntax in a [[package definition file]] is
+
     archive URL
     archive local/path
+
+On the [[command-line]], the syntax is
+
+    fig --archive URL ...
+    fig --archive local/path ...
+
+Full syntax details in [[asset statements]].

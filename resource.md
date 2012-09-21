@@ -12,5 +12,14 @@ See [[asset statement|asset statements]] for more on how this works.
 
 ## Syntax
 
+The syntax in a [[package definition file]] is
+
     resource URL
     resource local/path
+
+On the [[command-line]], the syntax is
+
+    fig --resource URL ...
+    fig --resource local/path ...
+
+Full syntax details in [[asset statements]].
