@@ -43,3 +43,5 @@ The `package/version` is specified as a [[package descriptors|package
 descriptor]] where config portion is not allowed.
 
 Can also be specified on the [[command-line]] via the `--override` option.
+
+There is no difference in syntax between grammar versions.

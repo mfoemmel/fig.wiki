@@ -13,6 +13,8 @@ Where `package-descriptor` is a [[package descriptor]].
 
 Can also be specified on the [[command-line]] via the `--include` option.
 
+There is no difference in syntax between grammar versions.
+
 # Pull one configuration into another
 
 You can get the effects of one configuration in another by using the name of
