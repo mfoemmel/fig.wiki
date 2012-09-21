@@ -2,6 +2,7 @@
 
     fig [...] [DESCRIPTOR] [-- COMMAND]
     fig [...] [DESCRIPTOR] --command-extra-args VALUES
+    fig [...] [DESCRIPTOR] --run-command-statement
 
     fig {-g | --get} VARIABLE                                  [DESCRIPTOR] [...]
     fig --list-dependencies [--list-tree] [--list-all-configs] [DESCRIPTOR] [...]
@@ -102,12 +103,10 @@ definition file]]: `[[append]]`, `[[set]]`, `[[include]]`, `[[override]]`,
 
 ## [[Running commands|runtime use]]
 
+        --run-command-statement      run the command in even in local file
         --                           end of Fig options; anything after this is used as a command to run
         --command-extra-args         end of Fig options; anything after this is appended to the end of a
                                      "command" statement in a "config" block.
-
-If you aren't publishing, then these will be applied prior to loading the
-[[base package]].
 
 ## [[Repository maintenance|installing and updating]]
 
@@ -117,6 +116,9 @@ If you aren't publishing, then these will be applied prior to loading the
         --clean                      remove package from $FIG_HOME
         --update-lock-response TYPE  what to do when update lock already exists
                                        (wait, fail, ignore, default is wait)
+
+If you aren't publishing, then these will be applied prior to loading the
+[[base package]].
 
 ## Output
 
