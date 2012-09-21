@@ -22,9 +22,11 @@ underscore, similar to most Unix shells.
 
 No whitespace is allowed around the equals sign.
 
-In the [[v0 grammar]], the value cannot contain quotes (single or double) or
-whitespace.  [[Path statements]] have additional value restrictions in the [[v0
-grammar]].
+For the command-line, note [[command-line quoting]].
+
+For package definition files, in the [[v0 grammar]], the value cannot contain
+quotes (single or double) or whitespace.  [[Path statements]] have additional
+value restrictions in the [[v0 grammar]].
 
     grammar v0
 

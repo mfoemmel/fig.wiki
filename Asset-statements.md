@@ -32,11 +32,14 @@ On the [[command-line]], the syntax is
 
 The location cannot be empty.
 
-In the [[v0 grammar]], no whitespace, at signs, semicolons, colons, quotes
-(single or double), less-than signs, greater-than signs, or pipe symbols are
-allowed in the value.  If the value contains glob characters, the value must
-not be in double quotes; if the value does not contain glob characters, it may
-be surrounded by double quotes.  There is no way to prevent globbing.
+For the command-line, note [[command-line quoting]].
+
++For package definition files, in the [[v0 grammar]], no whitespace, at signs,
+semicolons, colons, quotes (single or double), less-than signs, greater-than
+signs, or pipe symbols are allowed in the value.  If the value contains glob
+characters, the value must not be in double quotes; if the value does not
+contain glob characters, it may be surrounded by double quotes.  There is no
+way to prevent globbing.
 
 In the [[v1 grammar]], there are no special value restrictions.  The value
 follows standard [[quoting and escaping|v1 grammar quoting]] rules; for
