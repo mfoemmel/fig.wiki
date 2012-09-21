@@ -1,14 +1,14 @@
 # `config`
 
 A grouping of statements that specifies dependencies, runtime environment, and
-default commands.  For all packages, there must either be a configuration named
+default commands.  For all packages, there needs to be a configuration named
 "default" or you will always have to specify a configuration on the
-command-line or in an `[[include]]` statement.
+command-line or in an `[[include]]` statement when referring to the package.
 
 Statement order within a `config` block is significant (with the exception of
-[[overrides|override]]), e.g. the order that a series of `[[add]]` statements
-is in will determine the order that the directories end up in in a PATH-like
-variable.
+[[overrides|override]] and the `[[command]]` statement), e.g. the order that a
+series of `[[add]]` statements is in will determine the order that the
+directories end up in in a PATH-like variable.
 
 Contained statement types: [[environment variable|environment variable
 statements]], `[[command]]`, `[[include]]`, and `[[override]]`.  Only one
@@ -16,13 +16,26 @@ statements]], `[[command]]`, `[[include]]`, and `[[override]]`.  Only one
 
 # Syntax
 
-    config something
+In a [[package definition file]]:
+
+    config name
+        override ...
         set ...
         add ...
-        override ...
         include ...
         command ...
     end
 
-May not be nested.  If you wish to incorporate the effects of one configuration
-into another, use an `[[include]]` statement.
+The name of a `config` block may only consist of alphanumerics, underscore,
+hyphen, and period, as described in [[package descriptor]], and cannot be
+[[quoted or escaped|quoting]].
+
+Blocks may not be nested.  If you wish to incorporate the effects of one
+configuration into another, use an `[[include]]` statement.
+
+There is no difference in syntax between the [[v0|v0 grammar]] and [[v1|v1
+grammar]] grammars.
+
+There is no representation of this on the [[command-line]], but all values
+specified by `--set`/`--append`/`--include`/`--override` options are put into
+an in-memory default configuration.
