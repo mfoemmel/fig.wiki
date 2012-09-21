@@ -16,9 +16,20 @@ shouldn't care where anything is located.
     retrieve VARIABLE->some/directory/path
     retrieve ANOTHER_VARIABLE->some/[package]/path
 
-Note that there is no whitespace allowed around the "`->`".
+Syntactically, this is similar to [[path statements]], with the use of equals
+sign replaced with the arrow ("`->`").
 
-The value of the retrieve (the right-hand side of "`->`"):
+There is no whitespace allowed around the arrow.  The allowed characters in the
+variable name are the alphanumerics plus underscore, similar to most Unix
+shells.  No quoting or escaping of the variable name or arrow is allowed.
+
+In the [[v0 grammar]] the value of the retrieve (the right-hand side of "`->`") is restricted to alphanumerics, slash, underscore, period, hyphen, and square brackets.
+
+In the [[v1 grammar]], the value has no character restrictions.  In terms of
+standard [[quoting and escaping|v1 grammar quoting]], left square bracket is
+considered a metacharacter.
+
+Regardless of grammar, the value:
 
 1. Should be a directory path (it's going to end up being a directory whether
    you want it to be or not).  The path is relative to the current directory
@@ -39,7 +50,7 @@ within your project directory and you will want to periodically do:
     cd base/directory/for/project
     fig --update
 
-# Conditions in which statement will be processed
+# Conditions in which statement will be triggered
 
 For a retrieve to do anything, Fig must be doing an update, i.e. `--update` or
 `--update-if-missing` was specified on the [[command-line]].

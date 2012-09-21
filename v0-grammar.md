@@ -54,7 +54,7 @@ The `package/version:config` in the `[[include]]` and `package/version` in the
 
 In v0, comments are *anything* between an octothorpe ("#") and newline.  There
 is no way to include an octothorpe in any value, include via escaping.  Thus,
-the following is syntacticly invalid:
+the following is syntactically invalid:
 
     grammar v0
     config name
