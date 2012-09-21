@@ -7,11 +7,17 @@ be specified on the [[command-line]] via `--set`.
 Values are subject to [[expansion|variable expansion]].  If expansion occurs,
 `[[retrieve]]` statements may be activated.
 
-## Syntax
+# Syntax
+
+In a [[package definition file]]:
 
     config something
         set VARIABLE=value
     end
+
+On the [[command-line]]:
+
+    fig --set VARIABLE=value ...
 
 No whitespace is allowed around the equals sign.  The value can be empty.
 

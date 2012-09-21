@@ -14,11 +14,17 @@ Contrast with the `[[set]]` statement.
 
 At the present time, there is no way to append a value to a path variable.
 
-## Syntax
+# Syntax
+
+In a [[package definition file]]:
 
     config something
         add VARIABLE=value
     end
+
+On the [[command-line]]:
+
+    fig --append VARIABLE=value ...
 
 No whitespace is allowed around the equals sign.  The value cannot be empty.
 
@@ -49,7 +55,7 @@ to [[expansion|variable expansion]].
         add D='@/not expanded'  # At signs in single quotes are expanded.
     end
 
-## Use
+# Use
 
 This is used to build up a `PATH`-like variable.  Each occurrence prepends a
 new segment to the variable.  Given a configuration like
