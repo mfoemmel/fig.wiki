@@ -5,7 +5,7 @@ These are used to specify what files go into a package.
 * `[[archive]]`
 * `[[resource]]`
 
-## **WARNING**
+# **WARNING**
 
 All local paths are treated as relative to the current directory, even if you
 think it's absolute.  I.e., on a \*nix-like system,
@@ -14,7 +14,7 @@ think it's absolute.  I.e., on a \*nix-like system,
 
 will be treated as `$PWD/usr/share/dict/words.gz`.
 
-## Syntax
+# Syntax
 
 The syntax in a [[package definition file]] is
 
@@ -43,7 +43,7 @@ follows standard [[quoting and escaping|quoting]] rules; for escaping, there
 are no special metacharacters.  To prevent globbing, put the value in single
 quotes.
 
-## What happens with the value of the statement.
+# What happens with the value of the statement.
 
 1. A determination is made of whether the value is a URL or not.  This is done
    by checking whether it matches the scheme part of [[RFC

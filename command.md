@@ -15,7 +15,7 @@ For example, given the above package declaration, if you were to run `fig
 --command-extra-args It is a nice day.`, you would get "Hello there. It is a
 nice day." as output.
 
-## Syntax
+# Syntax
 
     config something
         command "command-line"

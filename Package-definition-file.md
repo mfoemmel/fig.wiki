@@ -4,9 +4,11 @@ The [[definition of a package|package definition]] for Fig can be done using a
 file (by default "package.fig") with a simple language.  Comments consist of an
 octothorpe ("`#`") though end of line.
 
-At the top level of a file, you can put [[asset|asset statements]] or
-`[[retrieve]]` statements and `[[config]]` blocks.  At this level, order of
-statements is not significant.
+At the top level of a file, you can put a `[[grammar]]` statement,
+[[asset|asset statements]] or `[[retrieve]]` statements and `[[config]]`
+blocks.  At this level, order of statements is not significant, with the
+exception of the `[[grammar]]` statement which, if present, must be the first
+one.
 
 You need to have at least one `[[config]]` block for the package to be useable.
 The simplest file that could be referenced by anything else would look like
@@ -19,12 +21,13 @@ This wouldn't be of much use, but it would work.
 A `[[config]]` block can contain [[environment variable|environment variable
 statements]], `[[include]]`, `[[override]]`, and `[[command]]` statements.
 Order of statements within `[[config]]` blocks is significant, with the
-exception of `[[override]]` statements, which can appear anywhere in a block,
-in any order.
+exception of `[[override]]` and `[[command]]` statements, which can appear
+anywhere in a block, in any order.
 
 A simple (nonsensical) example definition file that contains one of each kind
 of statement:
 
+    grammar v0
     archive path/somefile.tar.gz
     resource foo/*.jar
     retrieve LOCATION_VARIABLE->some-relative-directory-path/[package]
@@ -36,11 +39,14 @@ of statement:
         command "echo foo"
     end
 
-Note that Fig doesn't care about newlines, just whitespace.  You could take the
-above file and replace the newlines with space characters and Fig would treat
-it just the same.
+Note that Fig doesn't care about newlines (other than for comments), just
+whitespace.  You could take the above file and replace the newlines with space
+characters and Fig would treat it just the same.
 
-## Package contents
+For more details see the [[v0 grammar]], the [[v1 grammar]], and individual
+statement descriptions.
+
+# Package contents
 
 You tell Fig what to include in your package using [[asset statements]]
 (`[[resource]]` and `[[archive]]`).  The primary difference between the two is
@@ -60,7 +66,7 @@ If multiple archives contain the same file, one version will end up overwriting
 the other.  There are no guarantees as to which version of a file will be the
 last one written.
 
-### Caveat
+## Caveat
 
 In the current repository format, archives in a package are stored in a single
 flat directory.  This means that if the last component of the path for an
@@ -80,21 +86,21 @@ paths are fine:
     resource something/somefile.tgz
     resource wherever/somefile.tgz
 
-## Declaring dependencies
+# Declaring dependencies
 
 You declare dependencies using `[[include]]` statements.
 
-## Specifying runtime environment
+# Specifying runtime environment
 
 You declare the environment via [[environment variable|environment variable
 statements]] and `[[retrieve]]` statements.
 
-## Default commands
+# Default commands
 
 If a command to run is not given on the `fig` command-line, the command in a
 `[[command]]` statement is executed.
 
-## Where to put the contents of a depended upon package
+# Where to put the contents of a depended upon package
 
 If you need to get the contents of a package in a location outside of the
 repository, you use a `[[retrieve]]` statement.

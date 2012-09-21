@@ -4,6 +4,15 @@ This matches the original grammar for Fig.  It has a number of limitations
 addressed in the [[v1 grammar]].  In particular, except for `[[command]]`
 statements, values cannot contain whitespace.
 
+# Triggering
+
+To explicitly declare that a particular [[package definition file]] should be
+parsed in this format, use a `[[grammar]]` statement:
+
+    grammar v0
+
+Note that, if there is no `[[grammar]]` statement, then this syntax is assumed.
+
 # Simplified representation
 
 A quick summary of the v0 grammar (see the details for each statement for full

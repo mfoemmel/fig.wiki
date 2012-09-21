@@ -4,7 +4,7 @@ All operations involving packages have a base package, the root of the
 dependency tree that is being worked on.  (Operations not involving packages
 are things like `--list-local` and `--list-remote`.)
 
-## Source
+# Source
 
 The base package comes from a local [[file|package definition file]], the
 [[command-line]] or from a repository; this determines whether the package is
@@ -25,7 +25,7 @@ If publishing (`--publish` or `--publish-local` is specified on the
 the base package comes from the filesystem or other command-line options and is
 [[unnamed|named vs unnamed packages]].
 
-## From a file
+# From a file
 
 For a command like
 
@@ -49,7 +49,7 @@ definition file]] the base package comes from:
 
 For any of these, the base package is [[unnamed|named vs unnamed packages]].
 
-## From the command-line
+# From the command-line
 
 If you are publishing (`--publish` or `--publish-local`), you can use `--set`,
 `--append`, `--override`, `--include`, `--archive`, and `--resource` to define
@@ -59,7 +59,7 @@ If you are not publishing, the base package will come from a file or a
 descriptor, but the `--set`, `--append`, `--include`, and `--override` options
 will be applied after the base package is loaded.
 
-## From a descriptor
+# From a descriptor
 
 You can specify a package from the repository using a [[package descriptor]]
 (as long as you aren't using `--publish` or `--publish-local`):
@@ -68,7 +68,7 @@ You can specify a package from the repository using a [[package descriptor]]
 
 In this case, the base package has a [[name|named vs unnamed packages]].
 
-## Specifying the config
+# Specifying the config
 
 In all the examples above, the "default" `[[config]]` will be applied.  If you
 wish to use a different `config` (or are forced to because there is no

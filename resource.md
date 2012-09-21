@@ -10,7 +10,7 @@ Can also be specified on the [[command-line]] via the `--resource` option.
 
 See [[asset statement|asset statements]] for more on how this works.
 
-## Syntax
+# Syntax
 
 The syntax in a [[package definition file]] is
 

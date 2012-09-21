@@ -11,7 +11,7 @@ a side-effect on the manipulation of an environment variable.
 Note that this statement goes around the major design philosophy of Fig: you
 shouldn't care where anything is located.
 
-## Syntax
+# Syntax
 
     retrieve VARIABLE->some/directory/path
     retrieve ANOTHER_VARIABLE->some/[package]/path
@@ -26,7 +26,7 @@ The value of the retrieve (the right-hand side of "`->`"):
 
 1. Is subject to [[substitution of the package name|retrieve expansion]].
 
-## Reason for existence
+# Reason for existence
 
 Fig would prefer to keep the files for all dependencies in the local repository
 and have your code find the actual locations via environment variables.  The
@@ -39,7 +39,7 @@ within your project directory and you will want to periodically do:
     cd base/directory/for/project
     fig --update
 
-## Conditions in which statement will be processed
+# Conditions in which statement will be processed
 
 For a retrieve to do anything, Fig must be doing an update, i.e. `--update` or
 `--update-if-missing` was specified on the [[command-line]].
@@ -113,7 +113,7 @@ will result in three copy operations.  (See [[retrieve expansion]] for what
 happens with the string "[package]" in the right-hand side of the `retrieve`
 above.)
 
-## Effects
+# Effects
 
 Look at [[variable expansion]] to learn what exactly happens when these
 statements are processed.

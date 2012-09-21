@@ -1,6 +1,6 @@
 # Installation and Development
 
-## Installation
+# Installation
 
     gem install fig
 
@@ -9,11 +9,11 @@ Development Kit available from http://rubyinstaller.org/downloads. Instructions
 for installation of the Development Kit are available at
 https://github.com/oneclick/rubyinstaller/wiki/Development-Kit.
 
-## Building the gem
+# Building the gem
 
     rake build
 
-## Building a gem for ruby 1.8.7 on Windows
+# Building a gem for ruby 1.8.7 on Windows
 
 You can no longer use the rakefile to produce this specific gem. You will need
 to create a fig.gemspec file manually. Use the list of gem dependencies found

@@ -33,7 +33,7 @@ config
         include middle-dependency-b
     end
 
-## Syntax
+# Syntax
 
     config something
         override package/version

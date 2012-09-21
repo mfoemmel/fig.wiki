@@ -14,7 +14,7 @@ Contained statement types: [[environment variable|environment variable
 statements]], `[[command]]`, `[[include]]`, and `[[override]]`.  Only one
 `[[command]]` is allowed.
 
-## Syntax
+# Syntax
 
     config something
         set ...

@@ -5,7 +5,7 @@ of Fig.  Fig was designed to have your code run under it, with the filesystem
 managed in a way that you don't care about and your programs locating things by
 environment variables.
 
-## Requirements for your dependencies
+# Requirements for your dependencies
 
 You can't depend upon arbitrary package and get its contents as if it were a
 tarball.  Anything that you want from the package must be directly referenced
@@ -33,7 +33,7 @@ dependencies' dependencies need to give you these hooks.
 You can use `[[--list-dependencies|Querying-Dependencies]]` to find everything
 you depend upon.
 
-## Requirements for your base package
+# Requirements for your base package
 
 In your [[base package]], you need to one, declare your dependencies, and two,
 tell Fig where to put files.
@@ -55,7 +55,7 @@ Since you're going to be doing everything else outside of Fig, you don't need
 to use any features other than `[[include]]` and `[[retrieve]]` statements.
 (Well, you'll need a "default" `[[config]]` block to put the includes in.)
 
-### When life is peaches and cream
+## When life is peaches and cream
 
 In a simple world where you know there are no conflicting file names, you can
 just give a flat layout in your `[[retrieve]]` statements.  One common case is
@@ -82,14 +82,14 @@ variables:
         ...
     end
 
-### Things get complicated
+## Things get complicated
 
 When you've got dependencies that can have files containing the same names, you
 need to figure out how you're going to break out your directory structure.
 (You need to understand [[retrieve expansion]] in order to understand the
 "`[package]`" usage in the examples below.)
 
-#### Isolated packages
+### Isolated packages
 
 One scheme is to put the entire contents of packages into their own
 directories, then, if necessary, put symlinks into your directories that point
@@ -120,7 +120,7 @@ To get this to happen, define your [[base package]] something like this:
         ...
     end
 
-#### Minimal segregation
+### Minimal segregation
 
 An alternative is to keep a single base directory structure and break things
 out under those.  Say you want a file layout like
@@ -146,7 +146,7 @@ You can get this sort of thing with a [[base package]] that looks like:
         ...
     end
 
-## Building the tarball
+# Building the tarball
 
 Assuming you're creating tarballs with versioned contents (the tarball contains
 a single base directory with everything else within that), you've got to deal
@@ -160,7 +160,7 @@ with the issue that Fig only works based upon the current directory.
     (cd my-system-v1.2.3 && fig --update --file path/to/package.fig)
     tar zcf my-system-v1.2.3.tar.gz my-system-v1.2.3
 
-## Requirements for your run time
+# Requirements for your run time
 
 Since you're stepping outside the bounds of Fig's runtime, you need to take
 care of the environment yourself.  You had to specify variables for your

@@ -3,13 +3,13 @@
 If you've got a long chain of dependencies of packages, it can be challenging
 to figure out the full effects on the environment.
 
-## `--get VARIABLE`
+# `--get VARIABLE`
 
 Emits the net value of a single variable, e.g.
 
     fig --get LD_LIBRARY_PATH
 
-## `--list-variables`
+# `--list-variables`
 
 This gives you the environment variables and their values that Fig
 adds/overrides from the environment variables inherited by the invoking program
@@ -45,7 +45,7 @@ including variables inherited by Fig itself, do something like this:
 
     fig ... -- printenv | sort
 
-## Tracing where values come from
+# Tracing where values come from
 
 If you want to figure out where values are coming from or all possible values,
 you can add `[[--list-tree/--list-all-configs|Querying-Deeper]]` to

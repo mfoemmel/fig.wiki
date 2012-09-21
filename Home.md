@@ -1,6 +1,6 @@
 # Fig
 
-## Short version
+# Short version
 
 Fig is a package management tool with both install time and run time behavior;
 by the use of environment variables defined within a Fig package file, at run
@@ -17,7 +17,7 @@ and project-oriented.  (See also [[Fig versus Maven]].)
 Unlike other package-management tools, there is no existence of a package
 outside of a repository, i.e. there's no equivalent of a `.deb` or `.jar` file.
 
-## Long version
+# Long version
 
 Fig is a utility for configuring environments and managing dependencies across
 a team of developers.
@@ -46,7 +46,7 @@ install them in the fig-home as needed.  Fig does not contact the remote
 repository unless it needs to.  The default fig-home is `$HOME/.fighome`, but
 may be changed by setting the `$FIG_HOME` environment variable.
 
-## Documentation Sections
+# Documentation Sections
 
 * [[Command line]]
 * [[Environment variables]]
@@ -67,6 +67,7 @@ may be changed by setting the `$FIG_HOME` environment variable.
     * [[asset|asset statements]]
     * `[[command]]`
     * `[[config]]`
+    * `[[grammar]]`
     * `[[override]]`
     * `[[include]]`
     * `[[retrieve]]`

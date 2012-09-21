@@ -10,9 +10,9 @@ come from either or both of:
 When [[publishing]], the definition of a package can be done from either
 command-line options or a [[package definition file]], but not both.
 
-## From the command-line
+# From the command-line
 
-### Options by themselves
+## Options by themselves
 
 The command-line options create an in-memory package equivalent to a [[package
 definition file]] containing a "default" `[[config]]` with the equivalent
@@ -37,7 +37,7 @@ is not the same as
 
     fig --include coffee/Ethiopian --set ROAST=french ...
 
-### Options combined with another package definition
+## Options combined with another package definition
 
 When not [[publishing]], you can use both command-line options and a published
 package or a [[package definition file]].  The result is a virtual package

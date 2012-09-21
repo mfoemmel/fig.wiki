@@ -1,6 +1,6 @@
 # Some conventions for using Fig.
 
-## Variable Names
+# Variable Names
 
 Environment variables in common use for [[path statements]] and corresponding
 `[[retrieve]]` statements.

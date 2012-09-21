@@ -9,7 +9,7 @@ of hyphens ("`--`"), or, if the [[config block|config]] you're using has a
 
 In both cases, [[command-line expansion]] is performed.
 
-## Explicitly specifying the command
+# Explicitly specifying the command
 
 Simply run something like
 
@@ -35,7 +35,7 @@ the shell to interpret your command.  If you specify this as
 then the `java` command will recieve a literal `$CLASSPATH` (including the
 dollar sign) as a parameter.
 
-## Using commands from packages
+# Using commands from packages
 
 If you don't specify a command on the command-line, then any command from the
 active configuration in your [[base package]] will be run.  E.g.  given a

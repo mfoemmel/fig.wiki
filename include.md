@@ -3,7 +3,7 @@
 Can be used in two ways: to combine configurations and to declare package
 dependencies.
 
-## Syntax
+# Syntax
 
     config something
         include package-descriptor
@@ -13,7 +13,7 @@ Where `package-descriptor` is a [[package descriptor]].
 
 Can also be specified on the [[command-line]] via the `--include` option.
 
-## Pull one configuration into another
+# Pull one configuration into another
 
 You can get the effects of one configuration in another by using the name of
 the other configuration preceded by a colon:
@@ -29,7 +29,7 @@ the other configuration preceded by a colon:
 If you're familiar with Bourne-shell scripting, you can think of an `include`
 as the equivalent of sourcing another script.
 
-## Declare a package dependency
+# Declare a package dependency
 
 States that one package should be installed prior to the current one; can
 specify a configuration in the other package.

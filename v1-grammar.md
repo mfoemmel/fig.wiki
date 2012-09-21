@@ -4,6 +4,16 @@ This grammar overcomes most limitations in the [[v0 grammar]], most
 particularly handling of [[quoting and escaping|quoting]] values.  Also
 `[[command]]` statements must be terminated by the "end" keyword.
 
+# Triggering
+
+To declare that a particular [[package definition file]] should be
+parsed in this format, use a `[[grammar]]` statement:
+
+    grammar v1
+
+Note that, if there is no `[[grammar]]` statement in a file, then the [[v0
+grammar]] will be used.
+
 # Simplified representation
 
 A quick summary of the v1 grammar (see the details for each statement for full

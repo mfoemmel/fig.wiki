@@ -18,8 +18,7 @@ organizing these concerns.
 
 ## Statements solely related to package creation.
 
-* `[[archive]]`
-* `[[resource]]`
+* [[asset|asset statements]]
 
 ## Statements solely related to runtime effects.
 

@@ -1,6 +1,6 @@
 # Publishing
 
-## "Design" your package
+# "Design" your package
 
 You need to determine who the users of your package are.
 
@@ -9,9 +9,9 @@ Is it just to be used as a simple set of files or environment variables?  Is it
 a library?  An application?  Are you going to set up a default set of
 variables/files or are you going to require users to specify a set?
 
-## Mechanics
+# Mechanics
 
-### Command-line basics
+## Command-line basics
 
 Publishing is accomplished using the `--publish` and `--publish-local` options.
 
@@ -27,10 +27,12 @@ already exists and won't overwrite it unless the `--force` option is specified.
 
 Otherwise the two options behave identically.
 
-### Specifying the contents
+## Specifying the contents
 
-You can create the [[package definition]] entirely from the command-line or
-from a [[file|package definition file]].
+You can create the [[package definition]] entirely from the [[command-line]] or
+from a [[file|package definition file]].  You should read the description of
+[[package definition files|package definition file]], even if you're only going
+to use the command-line.
 
 If all you need is a default configuration with a few files and environment
 variables, you can do it entirely from the command-line:
@@ -61,9 +63,9 @@ allow the default "package.fig" file to be used.
     fig --publish service/3.23 --file service.fig
     fig --publish service-client/3.23 --file service-client.fig
 
-## Scenarios
+# Scenarios
 
-### A simple example with just environment variables
+## A simple example with just environment variables
 
 Say you've got some service provided from different hosts based upon geographic
 location.  You could provide connectivity information with a package defined as
@@ -87,7 +89,7 @@ and your users could take advantage of this like
 
     fig service/342.233:australasia -- some command
 
-### Simple open source library
+## Simple open source library
 
 A bundling of [[log4cplus|http://log4cplus.sourceforge.net/]].
 
@@ -101,7 +103,7 @@ A bundling of [[log4cplus|http://log4cplus.sourceforge.net/]].
         append LIBPATH=@/log4cplus-1.0.4.1-rc2/package/lib/liblog4cplus.a
     end
 
-### Bundled application
+## Bundled application
 
     resource whatever
     config default
@@ -116,7 +118,7 @@ A real world example of this was where a particular setup was required prior to
 running a bundled version of [[Chromium|http://www.chromium.org/Home]] with a
 particular set of command-line options.
 
-### Supporting users that need to get everything outside of Fig
+## Supporting users that need to get everything outside of Fig
 
 See [[creating a tarball]], a complicated example from the user perspective;
 you have to provide the hooks that the users will need.

@@ -1,6 +1,6 @@
 # Querying Dependencies
 
-## `--list-dependencies`
+# `--list-dependencies`
 
 This will give you the total set of packages you're pulling in.
 
@@ -27,7 +27,7 @@ However, if stdout is not connected to a terminal:
 
     [no output]
 
-## Tracing where dependencies come from
+# Tracing where dependencies come from
 
 If you want to figure out where dependencies are coming from or all possible
 dependencies, you can add `[[--list-tree/--list-all-configs|Querying-Deeper]]`

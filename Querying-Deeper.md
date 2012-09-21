@@ -5,7 +5,7 @@ to figure out where a particular setting came from.  You can get more detail
 from both `[[--list-dependencies|Querying-Dependencies]]` and
 `[[--list-variables|Querying-Variables]]` by adding these options.
 
-## `--list-all-configs`, a.k.a. "What's everything I can possibly get?"
+# `--list-all-configs`, a.k.a. "What's everything I can possibly get?"
 
 Unlike the default behavior which will only look at a single base
 configuration, this option will cause Fig to follow all of the dependencies
@@ -68,7 +68,7 @@ will emit
     foo/1.2.3
     foo/4.5.6
 
-## `--list-tree`, a.k.a. "Hey, where'd that come from?"
+# `--list-tree`, a.k.a. "Hey, where'd that come from?"
 
 Following the example from `--list-dependencies` above, if you additionally
 specify `--list-tree`, you'll get a nested dependency tree:

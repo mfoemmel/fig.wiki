@@ -3,7 +3,7 @@
 One way of creating a Fig package for [Clojure](http://clojure.org) as an
 example of packaging a Java library.
 
-## Download the package contents
+# Download the package contents
 
     wget -U "" http://repo1.maven.org/maven2/org/clojure/clojure/${VERSION}/clojure-${VERSION}.zip
     unzip clojure-${VERSION}.zip
@@ -11,7 +11,7 @@ example of packaging a Java library.
     mv clojure-${VERSION}/clojure-${VERSION}.jar clojure.jar
     mv clojure-${VERSION}-sources.jar clojure-sources.jar
 
-## `package.fig` contents
+# `package.fig` contents
 
     resource clojure.jar
     resource clojure-sources.jar
@@ -21,6 +21,6 @@ example of packaging a Java library.
         append SOURCEPATH=@/clojure-sources.jar
     end
 
-## Publishing
+# Publishing
 
     fig --publish clojure/${VERSION}

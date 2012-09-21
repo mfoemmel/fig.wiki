@@ -20,6 +20,7 @@
     * `[[archive]]`
     * `[[command]]`
     * `[[config]]`
+    * `[[grammar]]`
     * `[[include]]`
     * `[[override]]`
     * `[[path]]`

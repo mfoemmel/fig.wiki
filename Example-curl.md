@@ -6,7 +6,7 @@ example of publishing a C program.
 Needs further discussion of what's going on with the `[[resource]]` statement
 vs the values of the `[[append]]` statements.
 
-## Download the package contents
+# Download the package contents
 
     set -e
 
@@ -27,7 +27,7 @@ vs the values of the `[[append]]` statements.
 
     make -j8 install
 
-## `package.fig` contents
+# `package.fig` contents
 
     resource package/**/*
 
@@ -45,6 +45,6 @@ vs the values of the `[[append]]` statements.
         append DOCPATH=@/package/share//man
     end
 
-## Publishing
+# Publishing
 
     fig --publish curl/${VERSION}

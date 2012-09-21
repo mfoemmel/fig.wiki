@@ -8,7 +8,7 @@ Fig works under the assumption that any variable could represent a filesystem
 path, so these expansions are applied to any variable manipulated within Fig.
 Environment variables inherited by Fig are not subject to this.
 
-## When expansion will occur
+# When expansion will occur
 
 Variable expansion only happens in [[named packages|named vs unnamed
 packages]].  Furthermore, since `[[retrieve]]` statements are only effective if
@@ -18,13 +18,13 @@ not.  (Theoretically, this should not affect the behavior of programs that
 correctly use the effects of [[environment variables|environment variable
 statements]].)
 
-## Preventing expansion
+# Preventing expansion
 
 As the author of a package, you can prevent at sign expansion by escaping the
 at sign (see below).  There is no way to prevent the `[[retrieve]]` statements
 in a package using your package from taking effect.
 
-## At signs
+# At signs
 
 First, all at signs (`@`) are replaced with the base directory of the package,
 unless escaped.  E.g., for a [[named package|named vs unnamed packages]]
@@ -45,7 +45,7 @@ a backslash.  For example, the value of `VARIABLE` given
 
 will be "FOO@BAR".
 
-## Retrieves
+# Retrieves
 
 After at sign substitution, [[retrieves|retrieve]] are taken account.  Since a
 `retrieve` will change the path for a given file or directory, the variable
@@ -85,7 +85,7 @@ package "croutons" will be copied under `somedirectory/croutons` and likewise
 `somedirectory/cranberries`.
 
 
-### Directories vs. files
+## Directories vs. files
 
 The value of a retrieve is _always_ treated as a directory (you cannot retrieve
 to a file name) that is a subdirectory of the current directory, even if it has

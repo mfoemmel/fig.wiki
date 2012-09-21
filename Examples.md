@@ -7,7 +7,7 @@ Fig lets you configure environments three different ways:
   directory or specified via the `--file` option
 * From packages included indirectly via one of the previous two methods
 
-## Command Line
+# Command Line
 
 To get started, let's define an environment variable via the command line and
 execute a command in the new environment. We'll set the "GREETING" variable to
@@ -33,7 +33,7 @@ PATH:
     $ fig -s GREETING=Hello -p PATH=bin -- hello
     Hello, World
 
-## Fig Files
+# Fig Files
 
 You can also specify environment modifiers in files. Fig looks for a
 [[file|package definition file]] called "package.fig" in the current directory
@@ -70,7 +70,7 @@ A single Fig file may have multiple configurations:
         append PATH=@/bin
     end
 
-## Config Sections
+# Config Sections
 
 Configurations other than "default" can be specified using the "-c" option:
 
@@ -97,7 +97,7 @@ following is _invalid_:
         end
     end
 
-## Packages
+# Packages
 
 Let's share our little script with the rest of the team by bundling it into a
 package and publishing it. First, point the `FIG_REMOTE_URL` [[environment
@@ -144,7 +144,7 @@ appending it to the package name using a colon:
     $ fig -i hello/1.0.0:french -- hello
     Bonjour, World
 
-## Retrieves
+# Retrieves
 
 By default, the resources associated with a package live in the Fig home
 directory, which defaults to "$HOME/.fighome". This doesn't always play nicely
@@ -182,7 +182,7 @@ the version).
      $ cat lib/hello-lib/hello.foo
      print 'hello'
 
-## Examples of packaging open source projects
+# Examples of packaging open source projects
 
 * A C program/library, [[curl|Example-curl]].
 * A Java library, [[Clojure|Example-Clojure]].
