@@ -34,9 +34,10 @@ grammar]].
         set C=\@/whatever   # At sign escaped, will not be expanded.
     end
 
-In the [[v1 grammar]], the value follows standard [[quoting and
-escaping|quoting]] rules.  The at sign ("@") is considered a metacharacter due
-to [[expansion|variable expansion]].
+In the [[v1 grammar]], the value follows standard [[quoting and escaping|v1
+grammar quoting]] rules; the variable name and equals sign may not be quoted.
+The at sign ("@") is considered a metacharacter due to [[expansion|variable
+expansion]].
 
     grammar v1
 

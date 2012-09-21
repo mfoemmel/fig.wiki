@@ -39,9 +39,9 @@ not be in double quotes; if the value does not contain glob characters, it may
 be surrounded by double quotes.  There is no way to prevent globbing.
 
 In the [[v1 grammar]], there are no special value restrictions.  The value
-follows standard [[quoting and escaping|quoting]] rules; for escaping, there
-are no special metacharacters.  To prevent globbing, put the value in single
-quotes.
+follows standard [[quoting and escaping|v1 grammar quoting]] rules; for
+escaping, there are no special metacharacters.  To prevent globbing, put the
+value in single quotes.
 
 # What happens with the value of the statement.
 

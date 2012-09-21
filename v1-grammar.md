@@ -1,8 +1,8 @@
 # The v1 grammar
 
 This grammar overcomes most limitations in the [[v0 grammar]], most
-particularly handling of [[quoting and escaping|quoting]] values.  Also
-`[[command]]` statements must be terminated by the "end" keyword.
+particularly handling of [[quoting and escaping|v1 grammar quoting]] values.
+Also `[[command]]` statements must be terminated by the "end" keyword.
 
 # Triggering
 

@@ -28,7 +28,7 @@ In a [[package definition file]]:
 
 The name of a `config` block may only consist of alphanumerics, underscore,
 hyphen, and period, as described in [[package descriptor]], and cannot be
-[[quoted or escaped|quoting]].
+[[quoted or escaped|v1 grammar quoting]].
 
 Blocks may not be nested.  If you wish to incorporate the effects of one
 configuration into another, use an `[[include]]` statement.

@@ -105,6 +105,8 @@ is significantly different than running
 
     fig --include package/version:config --set FOO=BAR ...
 
+Also, pay attention to [[quoting and escaping rules|command-line quoting]].
+
 ## [[Publishing|publishing]]
 
         --publish                    install package in $FIG_HOME and in remote repo
@@ -117,6 +119,9 @@ is significantly different than running
         --                           end of Fig options; anything after this is used as a command to run
         --command-extra-args         end of Fig options; anything after this is appended to the end of a
                                      "command" statement in a "config" block.
+
+Note that the values after `--` and `--command-extra-args` are subject to
+[[quoting and escaping|command-line quoting]].
 
 ## [[Repository maintenance|installing and updating]]
 
