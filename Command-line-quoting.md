@@ -36,8 +36,14 @@ context.
 # `--archive`/`--resource`
 
 Asset option values are treated like their [[equivalent statements|asset
-statements]], but as if they were already inside double quotes.  If globbing is
-not desired, the values need to be surrounded by single quotes, e.g.
+statements]], but as if they were already inside double quotes.  Thus,
+
+    fig --set variable=value --resource '"somepath/*"'
+
+is a syntax error.
+
+If globbing is not desired, the values need to be surrounded by single quotes,
+e.g.
 
     fig --set variable=value --resource "'somepath/*'"
 
