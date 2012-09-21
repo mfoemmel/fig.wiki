@@ -5,7 +5,10 @@ Runtime use is always in effect when you run `fig` if you are not
 
 You can specify what to run on the [[command-line]] by putting it after a pair
 of hyphens ("`--`"), or, if the [[config block|config]] you're using has a
-`[[command]]` statement in it, you can just let it run.
+`[[command]]` statement in it and the package has been published, you can just
+let it run by specifying no action.  By default, Fig will not run a
+`[[command]]` statement in an unpublished package, but you can force the issue
+by using `--run-command-statement`.
 
 In both cases, [[command-line expansion]] is performed.
 
@@ -38,18 +41,8 @@ dollar sign) as a parameter.
 # Using commands from packages
 
 If you don't specify a command on the command-line, then any command from the
-active configuration in your [[base package]] will be run.  E.g.  given a
-`[[package.fig|package definition file]]` in the current directory containing
-
-    config default
-        command "echo Hello, I am here!"
-    end
-
-running
-
-    fig
-
-will result in the obvious output.  Similarly, with a "fig-example" package
+active configuration in your [[base package]] will be run, if it has a
+[[name|named vs unnamed packages]].  E.g. given a a "fig-example" package
 containing
 
     config build
@@ -62,6 +55,22 @@ running
 
 will run the `make` command.
 
+On the other hand, given a `[[package.fig|package definition file]]` in the
+current directory containing
+
+    config default
+        command "echo Hello, I am here!"
+    end
+
+running
+
+    fig
+
+will result in a "nothing to do" message.  To get this to run, you need to use
+`--run-command-statement`.
+
+    fig --run-command-statement
+
 You can give extra parameters to the command using the `--command-extra-args`
 option.  Given a [[base package]] like
 
@@ -71,6 +80,6 @@ option.  Given a [[base package]] like
 
 running
 
-    fig --command-extra-args planet
+    fig fig-example/version --command-extra-args planet
 
 will result in "Hello, planet" being emitted.
