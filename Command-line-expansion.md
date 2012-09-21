@@ -16,7 +16,7 @@ or simply running `fig` with a [[base package]] containing
         command "echo foo@somepackage/bar"
     end
 
-the output will look like the expansion of `$FIG_HOME/.../somepackage/bar`.
+the output will look like the expansion of `foo$FIG_HOME/.../somepackage/bar`.
 
 At signs can be escaped via backslashes, e.g.
 
