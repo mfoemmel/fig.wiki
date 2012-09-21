@@ -52,7 +52,15 @@ The following options are equivalent to the statements by the same name:
 `--append`, `--set`, `--include`, `--override`, `--archive`, and `--resource`.
 Just as with the statements in a [[package definition file]], the order of
 `--archive`, `--resource`, and `--override` options is not significant, but the
-order of `--append`, `--set`, and `--include` options is.
+order of `--append`, `--set`, and `--include` options is.  So the result of
+running
+
+    fig --publish package/version --set FOO=BAR --include thingy/v2.3
+
+may or may not be materially different from running
+
+    fig --publish package/version --include thingy/v2.3 --set FOO=BAR
+
 
 If you need multiple or non-"default" [[config blocks|config]] or you need a
 `[[retrieve]]` or `[[command]]`, you will need to use a [[package definition
