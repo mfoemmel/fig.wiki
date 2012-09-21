@@ -9,7 +9,8 @@ dependencies.
         include package-descriptor
     end
 
-Where `package-descriptor` is a [[package descriptor]].
+Where `package-descriptor` is a [[package descriptor]].  No quoting or escaping
+of the descriptor is allowed.
 
 Can also be specified on the [[command-line]] via the `--include` option.
 
