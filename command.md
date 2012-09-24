@@ -25,7 +25,7 @@ contained in double quotes and cannot contain double quotes.
     grammar v0
 
     config something
-        command "command-line"
+        command "command-line with the path to package @foo included."
     end
 
 The command will be handed through to the shell after [[expansion|command-line
@@ -41,7 +41,7 @@ considered metacharacters, due to [[package expansion|command-line expansion]].
 
     config something
         command
-            bare words 'or' "quoted words."
+            bare words 'or' "quoted words with the path to package @foo included."
         end
     end
 
