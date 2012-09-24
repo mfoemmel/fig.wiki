@@ -49,6 +49,14 @@ considered metacharacters, due to [[package expansion|command-line expansion]].
         command date end
     end
 
+    config list-c-files
+        command 'ls *.c' end  # The shell will interpret this.
+    end
+
+    config list-a_file-named-star.c
+        command ls *.c end    # Will look for a file named "*.c".
+    end
+
 If the `--command-extra-args` option was used, then those values are added to
 the end of the sequence.  Each string in the sequence has [[package
 expansion|command-line expansion]] done to it, subject to the standard
