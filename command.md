@@ -45,6 +45,10 @@ considered metacharacters, due to [[package expansion|command-line expansion]].
         end
     end
 
+    config run-date
+        command date end
+    end
+
 If the `--command-extra-args` option was used, then those values are added to
 the end of the sequence.  Each string in the sequence has [[package
 expansion|command-line expansion]] done to it, subject to the standard
