@@ -8,7 +8,7 @@ These are used to specify what files go into a package.
 # **WARNING**
 
 All local paths are treated as relative to the current directory, even if you
-think it's absolute.  I.e., on a \*nix-like system,
+think it's absolute, i.e., on a \*nix-like system,
 
     archive /usr/share/dict/words.gz
 
@@ -34,12 +34,14 @@ The location cannot be empty.
 
 For the command-line, note [[command-line quoting]].
 
-+For package definition files, in the [[v0 grammar]], no whitespace, at signs,
+For package definition files, in the [[v0 grammar]], no whitespace, at signs,
 semicolons, colons, quotes (single or double), less-than signs, greater-than
-signs, or pipe symbols are allowed in the value.  If the value contains glob
-characters, the value must not be in double quotes; if the value does not
-contain glob characters, it may be surrounded by double quotes.  There is no
-way to prevent globbing.
+signs, or pipe symbols are allowed in the value (In terms of a regular
+expression, the allowed values are `[^@'"<>|\s]+`).  If the value contains glob
+characters (`*?[]{}`), it's a syntax error for the value to be in double
+quotes.  If the value does not contain glob characters, it may be surrounded by
+double quotes (but still cannot contain whitespace).  There is no way to
+prevent globbing.
 
 In the [[v1 grammar]], there are no special value restrictions.  The value
 follows standard [[quoting and escaping|v1 grammar quoting]] rules; for
