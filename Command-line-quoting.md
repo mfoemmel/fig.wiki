@@ -12,8 +12,9 @@ with parsing described in ways that it differs from that.
 
 # Commands
 
-For [[runtime use]], the only metacharacters are backslash and the "@" sign;
-everything else is passed through to the shell or program.  For example
+For [[runtime use]], the only metacharacters are backslash and the "@" sign
+(due to [[command-line expansion]]); everything else is passed through to the
+shell or program.  For example
 
     fig -- echo '"foo"'
 
@@ -36,37 +37,43 @@ context.
 # `--archive`/`--resource`
 
 Asset option values are treated like their [[equivalent statements|asset
-statements]], but as if they were already inside double quotes.  Thus,
+statements]], but as if whitespace was allowed in the middle of a bare value.
+Thus,
 
     fig --set variable=value --resource '"somepath/*"'
 
-is a syntax error.
+is treated as if it were double quoted and the quotes won't end up in the value.
 
 If globbing is not desired, the values need to be surrounded by single quotes,
 e.g.
 
     fig --set variable=value --resource "'somepath/*'"
 
+
+
 # `--set`/`--append`
 
 The values are parsed identically to the syntax of their [[equivalent
 statements|environment variable statements]] with the exception that an
-unquoted right-hand side is treated as if there were double quotes around it.
+unquoted right-hand side of the equals sign is treated as if whitespace was
+allowed in the middle of a bare value.
 
 Thus, running
 
     fig --set 'foo=bar baz'
 
-is equivalent to a file containing
+or
+
+    fig --set 'foo="bar baz"'
+
+is net equivalent to a file containing
 
     set foo="bar baz"
 
-and, while a file containing
-
-    set foo=bar\'baz
-
-is valid, running
+Thus, also, running
 
     fig --set "foo=bar\'baz"
 
-results in a syntax error.
+is the equivalent of a file containing
+
+    set foo=bar\'baz
