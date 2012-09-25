@@ -77,3 +77,13 @@ Thus, also, running
 is the equivalent of a file containing
 
     set foo=bar\'baz
+
+This causes similar syntax errors, e.g.
+
+    fig --set "foo=\"bar\'baz\""
+
+is a syntax error because
+
+    set foo="bar\'baz"
+
+is a syntax error (no escaping of single quotes inside double quotes).
