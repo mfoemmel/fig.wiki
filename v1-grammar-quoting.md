@@ -34,6 +34,27 @@ syntax error to escape one.  Context-specific metacharacters are in effect.
 For single quoted values, *only* single quotes and backslash are
 metacharacters, regardless of context.
 
+# Interaction with comments
+
+There is no way to get an octothorpe in a value without quoting.  The code
+
+    set foo=bar#baz
+
+will set the `foo` variable to "bar".  It is necessary to use one of
+
+    set foo='bar#baz'
+    set foo="bar#baz"
+
+to set the value of `foo` to "bar#baz".
+
+Attempting to use escaping will not work.  The code
+
+    set foo=bar\#baz
+
+has a syntax error due to an incomplete escape because this is parsed as
+
+    set foo=bar\
+
 # Metacharacters by type of statement that supports a quoted value
 
 * [[Asset statements]]: There are no special metacharacters.
