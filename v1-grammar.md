@@ -57,7 +57,7 @@ The `package/version:config` in the `[[include]]` and `package/version` in the
 # Comments
 
 Comments start with an octothorpe ("#") and end at the next newline.
-Octothorpes can be included in a value by quoting it.
+Octothorpes can be included in a value by [[quoting|v1 grammar quoting]] them.
 
     grammar v1
     resource "foo#bar"
