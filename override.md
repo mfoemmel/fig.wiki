@@ -39,9 +39,8 @@ config
         override package/version
     end
 
-The `package/version` is specified as a [[package descriptors|package
-descriptor]] where config portion is not allowed.  No quoting or escaping of
-the descriptor is allowed.
+The `package/version` is specified as a [[package descriptor]] where config
+portion is not allowed.  No quoting or escaping of the descriptor is allowed.
 
 Can also be specified on the [[command-line]] via the `--override` option.
 
