@@ -37,10 +37,18 @@ containing
 the value of `VARIABLE` will have `@` replaced with a subdirectory of
 `[[$FIG_HOME|Environment-variables]]`.  You can prevent the expansion from
 happening (if, say, you need an at sign as part of the value) by escaping with
-a backslash.  For example, the value of `VARIABLE` given
+a backslash or using [[v1 grammar quoting]].  For example, the value of
+`VARIABLE` given
 
     config default
         set VARIABLE=FOO\@BAR
+    end
+
+or
+
+    grammar v1
+    config default
+        set VARIABLE='FOO@BAR'
     end
 
 will be "FOO@BAR".
@@ -57,7 +65,7 @@ within a package and that the following statements are in effect (they *will*
 be in separate packages):
 
     retrieve SOMEPATH->somedirectory
-    set SOMEPATH=@/foo/bar/baz/somefile
+    set      SOMEPATH=@/foo/bar/baz/somefile
 
 Then, `somefile` will be copied into `somedirectory` and `SOMEPATH` will be set
 to "somedirectory/somefile".  If you need to preserve subdirectory structure,
@@ -65,7 +73,7 @@ indicate this in the value by using `//` as a directory delimiter at the level
 that you need preserved.  If these statements are in effect:
 
     retrieve SOMEPATH->somedirectory
-    set SOMEPATH=@/foo/bar//baz/somefile
+    set      SOMEPATH=@/foo/bar//baz/somefile
 
 Then, `somefile` will be copied into `somedirectory/baz` and `SOMEPATH` will be
 set to "somedirectory/baz/somefile".
@@ -84,7 +92,6 @@ package "croutons" will be copied under `somedirectory/croutons` and likewise
 `SOMEPATH` files from the package "cranberries" will end up under
 `somedirectory/cranberries`.
 
-
 ## Directories vs. files
 
 The value of a retrieve is _always_ treated as a directory (you cannot retrieve
@@ -101,7 +108,7 @@ have a representation in the retrieve directory.
 Given statements
 
     retrieve SOMEPATH->somedirectory
-    set SOMEPATH=@/wherever/example.txt
+    set      SOMEPATH=@/wherever/example.txt
 
 the file will end up in "`somedirectory/example.txt`".
 
@@ -113,7 +120,7 @@ Given a "wherever" directory containing
 and statements
 
     retrieve SOMEPATH->somedirectory
-    set SOMEPATH=@/wherever
+    set      SOMEPATH=@/wherever
 
 the retrieve will create paths "`somedirectory/alpha.ext`" and
 "`somedirectory/subdirectory/beta.otherext`".

@@ -27,16 +27,23 @@ anywhere in a block, in any order.
 A simple (nonsensical) example definition file that contains one of each kind
 of statement:
 
-    grammar v0
+    grammar v1
+
     archive path/somefile.tar.gz
     resource foo/*.jar
-    retrieve LOCATION_VARIABLE->some-relative-directory-path/[package]
+
+    retrieve LOCATION_VARIABLE->"some relative directory path/[package]"
+
     config default
         set VARIABLE=value
-        add CLASSPATH=foo.jar
+        add CLASSPATH='foo.jar'
+
         include dependency/1.2.3
         override indirect-dependency/4.5.6
-        command "echo foo"
+
+        command
+            echo 'Hello, world!'
+        end
     end
 
 Note that Fig doesn't care about newlines (other than for comments), just
@@ -54,7 +61,7 @@ that the contents of the files referenced by `[[archive]]` statements are
 extracted upon installation.  Thus, given a `package.fig` file containing the
 statements
 
-    archive path/somefile.tar.gz
+    archive  path/somefile.tar.gz
     resource foo/*.jar
 
 the bundled up package will contain all of the jar files in the `foo/`
@@ -73,9 +80,9 @@ flat directory.  This means that if the last component of the path for an
 `[[archive]]` statement or a URL for a `[[resource]]` statement are not unique,
 you will run into problems.  In a definition file containing:
 
-    archive a-path/somefile.tar.gz
-    archive another-path/somefile.tar.gz
-    archive http://example/some/path/somefile.tar.gz
+    archive  a-path/somefile.tar.gz
+    archive  another-path/somefile.tar.gz
+    archive  http://example/some/path/somefile.tar.gz
     resource ftp://whatever/foo/bar/somefile.tar.gz
 
 all of the files would end up clobbering each other.  Fig does check for this
@@ -102,5 +109,5 @@ If a command to run is not given on the `fig` command-line, the command in a
 
 # Where to put the contents of a depended upon package
 
-If you need to get the contents of a package in a location outside of the
+If you need to get the contents of a package to a location outside of the
 repository, you use a `[[retrieve]]` statement.

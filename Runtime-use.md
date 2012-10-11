@@ -45,6 +45,7 @@ active configuration in your [[base package]] will be run, if it has a
 [[name|named vs unnamed packages]].  E.g. given a a "fig-example" package
 containing
 
+    grammar v0
     config build
         command "make"
     end
@@ -58,6 +59,7 @@ will run the `make` command.
 On the other hand, given a `[[package.fig|package definition file]]` in the
 current directory containing
 
+    grammar v0
     config default
         command "echo Hello, I am here!"
     end
@@ -74,6 +76,7 @@ will result in a "nothing to do" message.  To get this to run, you need to use
 You can give extra parameters to the command using the `--command-extra-args`
 option.  Given a [[base package]] like
 
+    grammar v0
     config default
         command "echo Hello,"
     end

@@ -1,8 +1,9 @@
 # The v0 grammar
 
 This matches the original grammar for Fig.  It has a number of limitations
-addressed in the [[v1 grammar]].  In particular, except for `[[command]]`
-statements, values cannot contain whitespace.
+addressed in the [[v1 grammar]].  In particular, no values for anything can
+contain an octothorpe ("#") and, except for `[[command]]` statements, values
+cannot contain whitespace.
 
 # Triggering
 

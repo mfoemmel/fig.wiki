@@ -2,7 +2,8 @@
 
 # Grammar summaries
 
-See [[v0 grammar]] and [[v1 grammar]].
+See [[v0 grammar]] and [[v1 grammar]], plus [[expansions]] and [[v1 grammar
+quoting]].
 
 # Publishing vs runtime statements
 
@@ -18,6 +19,7 @@ organizing these concerns.
 
 ## Statements solely related to package creation.
 
+* [[grammar]]
 * [[asset|asset statements]]
 
 ## Statements solely related to runtime effects.

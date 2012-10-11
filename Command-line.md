@@ -51,6 +51,9 @@ Almost all operations involve a [[base package]].  Where the [[base package]]
 comes from is determined by whether a [[descriptor|package descriptor]] is
 specified and whether a [[publish action|publishing]] is invoked.
 
+Pay attention to [[quoting and escaping|command-line quoting]]; values on the
+command-line are interpreted close to the way that the [[v1 grammar]] does.
+
 # Options by type
 
 ## Fig information
@@ -122,6 +125,10 @@ Also, pay attention to [[quoting and escaping rules|command-line quoting]].
 
 Note that the values after `--` and `--command-extra-args` are subject to
 [[quoting and escaping|command-line quoting]].
+
+*Warning*: if the [[package definition]] uses the [[v1 grammar]], then the use
+of `--command-extra-args` will force the [[command]] statement to not use the
+shell, even if the [[command]] statement has only one component.
 
 ## [[Repository maintenance|installing and updating]]
 
