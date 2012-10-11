@@ -104,8 +104,8 @@ statements]] and `[[retrieve]]` statements.
 
 # Default commands
 
-If a command to run is not given on the `fig` command-line, the command in a
-`[[command]]` statement is executed.
+If a command to run is not given on the `fig` [[command-line]], the command in
+a `[[command]]` statement is executed.
 
 # Where to put the contents of a depended upon package
 
