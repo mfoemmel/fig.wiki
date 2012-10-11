@@ -1,10 +1,9 @@
 # Environment Variables that affect Fig
 
+These are the environment variables that affect Fig.  See [[environment
+variable statements]] for environment variables that affect your stuff.
+
 You *must* set `FIG_REMOTE_URL` for Fig to work.  All others are optional.
-
-See [[environment variable statements]] for environment variables that affect
-your stuff.
-
 
 # Package storage
 
