@@ -39,7 +39,8 @@ You can look at the raw text for a package using
 `--dump-package-definition-text`.
 
 If the [[package definition]] comes from a `package.fig` or other file
-specified by the `--file` option, then this will be identical to that.  In a directory with a `package.fig` file,
+specified by the `--file` option, then this will be identical to that.  In a
+directory with a `package.fig` file,
 
     fig --dump-package-definition-text
 
@@ -55,3 +56,7 @@ You can see the digested form of a package by using
 `--dump-package-definition-parsed`.
 
     fig --dump-package-definition-parsed foo/1.3.4
+
+When you use things like `--set` and `--override` on the command line, Fig synthesizes an in-memory package to contain them.  You can see the result of this using `--dump-package-definition-for-command-line`.
+
+    fig --dump-package-definition-for-command-line --append foo=bar --include package/version
