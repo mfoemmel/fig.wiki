@@ -13,8 +13,9 @@ In order to use the contents of one package from another, you define
 environment variables with in a package definition that will have portions
 substituted with locations from a given depended upon package.
 
-* [[Package definition]]
+* [[Package definition files|Package definition file]]
 * [[Publishing]]
 * [[Installing/Updating|installing and updating]]
-* [[Runtime use]]
-* [[Querying]]
+* [[Runtime use|runtime use]]
+* [[Querying|querying]]
+* [[Creating a tarball]]
