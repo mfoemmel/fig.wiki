@@ -19,7 +19,7 @@ organizing these concerns.
 
 ## Statements solely related to package creation.
 
-* [[grammar]]
+* `[[grammar]]`
 * [[asset|asset statements]]
 
 ## Statements solely related to runtime effects.

@@ -44,4 +44,4 @@ portion is not allowed.  No quoting or escaping of the descriptor is allowed.
 
 Can also be specified on the [[command-line]] via the `--override` option.
 
-There is no difference in syntax between grammar versions.
+There is no difference in syntax between [[grammar versions|statements]].
