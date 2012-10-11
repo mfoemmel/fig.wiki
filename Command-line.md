@@ -4,14 +4,6 @@
     fig [...] [DESCRIPTOR] --command-extra-args VALUES
     fig [...] [DESCRIPTOR] --run-command-statement
 
-    fig {-g | --get} VARIABLE                                  [DESCRIPTOR] [...]
-    fig --list-dependencies [--list-tree] [--list-all-configs] [DESCRIPTOR] [...]
-    fig --list-variables    [--list-tree] [--list-all-configs] [DESCRIPTOR] [...]
-    fig --list-configs                                         [DESCRIPTOR] [...]
-    fig --dump-package-definition-text                         [DESCRIPTOR] [...]
-    fig --dump-package-definition-parsed                       [DESCRIPTOR] [...]
-    fig {--list-local | --list-remote}                                      [...]
-
     fig {--publish | --publish-local} DESCRIPTOR
         [--resource       PATH]
         [--archive        PATH]
@@ -20,12 +12,21 @@
         [--force]
         [...]
 
+    fig {-g | --get} VARIABLE                                  [DESCRIPTOR] [...]
+    fig --list-dependencies [--list-tree] [--list-all-configs] [DESCRIPTOR] [...]
+    fig --list-variables    [--list-tree] [--list-all-configs] [DESCRIPTOR] [...]
+    fig --list-configs                                         [DESCRIPTOR] [...]
+    fig --dump-package-definition-text                         [DESCRIPTOR] [...]
+    fig --dump-package-definition-parsed                       [DESCRIPTOR] [...]
+    fig --dump-package-definition-for-command-line             [DESCRIPTOR] [...]
+    fig {--list-local | --list-remote}                                      [...]
+
     fig --clean DESCRIPTOR [...]
 
     fig --help
     fig --help-long
     fig --options
-    fig {-v | --version}
+    fig {-v | --version | --version-plain}
 
 Standard options (represented as "`[...]`" above):
 
@@ -62,6 +63,7 @@ command-line are interpreted close to the way that the [[v1 grammar]] does.
         --help-long                  display full usage
         --options                    just list Fig options
     -v, --version                    print Fig version
+        --version-plain              print Fig version without embellishment (no newline)
 
 ## [[Repository information|querying]]
 
@@ -80,11 +82,13 @@ command-line are interpreted close to the way that the [[v1 grammar]] does.
                                      emit the unparsed definition of the base package, if there is one
         --dump-package-definition-parsed
                                      emit the parsed definition of the base package
+        --dump-package-definition-for-command-line
+                                     emit the synthetic package for the other options (--set/--archive/etc.)
 
 ## [[Package/configuration specification|package definition]]
 
     -c, --config CONFIG              apply configuration CONFIG, default is "default"
-        --file FILE                  read Fig file FILE. Use '-' for stdin. See also --no-file
+        --file FILE                  read package definition FILE. Use '-' for stdin. See also --no-file
         --no-file                    ignore package.fig file in current directory
 
 The following are equivalent to the statements by the same name in a [[package
@@ -118,7 +122,7 @@ Also, pay attention to [[quoting and escaping rules|command-line quoting]].
 
 ## [[Running commands|runtime use]]
 
-        --run-command-statement      run the command in even in local file
+        --run-command-statement      run the command in even in package definition file (i.e. no descriptor)
         --                           end of Fig options; anything after this is used as a command to run
         --command-extra-args         end of Fig options; anything after this is appended to the end of a
                                      "command" statement in a "config" block.
