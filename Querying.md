@@ -57,6 +57,8 @@ You can see the digested form of a package by using
 
     fig --dump-package-definition-parsed foo/1.3.4
 
-When you use things like `--set` and `--override` on the command line, Fig synthesizes an in-memory package to contain them.  You can see the result of this using `--dump-package-definition-for-command-line`.
+When you use things like `--set` and `--override` on the command line, Fig
+synthesizes an in-memory package to contain them.  You can see the result of
+this using `--dump-package-definition-for-command-line`.
 
     fig --dump-package-definition-for-command-line --append foo=bar --include package/version
