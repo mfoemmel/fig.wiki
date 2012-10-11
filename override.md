@@ -28,7 +28,7 @@ by specifying one version to override any inclusion anywhere below the current
 config
 
     config default
-        override base-dependency/3.2.1
+        override base-dependency/golly-gee-willikers-version
         include middle-dependency-a
         include middle-dependency-b
     end
