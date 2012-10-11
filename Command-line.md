@@ -131,8 +131,8 @@ Note that the values after `--` and `--command-extra-args` are subject to
 [[quoting and escaping|command-line quoting]].
 
 *Warning*: if the [[package definition]] uses the [[v1 grammar]], then the use
-of `--command-extra-args` will force the [[command]] statement to not use the
-shell, even if the [[command]] statement has only one component.
+of `--command-extra-args` will force the `[[command]]` statement to not use the
+shell, even if the `[[command]]` statement has only one component.
 
 ## [[Repository maintenance|installing and updating]]
 
@@ -142,9 +142,6 @@ shell, even if the [[command]] statement has only one component.
         --clean                      remove package from $FIG_HOME
         --update-lock-response TYPE  what to do when update lock already exists
                                        (wait, fail, ignore, default is wait)
-
-If you aren't publishing, then these will be applied prior to loading the
-[[base package]].
 
 ## Output
 
