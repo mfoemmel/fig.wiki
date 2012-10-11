@@ -49,5 +49,5 @@ expansion]].
         add C=' '
         set D="@/some path"     # At signs in double quotes are expanded.
         add E="\@/not expanded" # At sign escaped, will not be expanded.
-        set F='@/not expanded'  # At signs in single quotes are expanded.
+        set F='@/not expanded'  # At signs in single quotes are not expanded.
     end
