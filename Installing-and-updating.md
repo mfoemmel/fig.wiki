@@ -1,7 +1,7 @@
 # Installing/Updating
 
-Initial installation and updates happen by specifying `--update`/`-u` or
-`--update-if-missing`/`-m` on the [[command line|Command-line]].
+Initial installation and updates of packages happen by specifying
+`--update`/`-u` or `--update-if-missing`/`-m` on the [[command line]].
 
 In order to use a package, it has to exist in the local repository
 (`[[$FIG_HOME|Environment-variables]]`).  If you start with a fresh environment
