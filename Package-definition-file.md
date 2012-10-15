@@ -93,9 +93,8 @@ paths are fine:
 
 # Declaring dependencies
 
-You declare dependencies using `[[include]]` statements.  `[[override]]`
-statements don't exist to affect your direct dependencies, but your
-dependencies' dependencies.
+You declare dependencies using `[[include]]` statements.  You use
+`[[override]]` statements to affect your dependencies' dependencies.
 
 # Specifying runtime environment
 
