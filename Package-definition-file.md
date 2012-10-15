@@ -1,8 +1,8 @@
 # Package definition file
 
 The [[definition of a package|package definition]] for Fig can be done using a
-file (by default "package.fig") with a simple language.  Comments consist of an
-octothorpe ("`#`") though end of line.
+file (by default "package.fig") with a [[simple language|statements]].
+Comments consist of an octothorpe ("`#`") though end of line.
 
 At the top level of a file, you can put a `[[grammar]]` statement,
 [[asset|asset statements]] or `[[retrieve]]` statements and `[[config]]`
@@ -15,8 +15,6 @@ The simplest file that could be referenced by anything else would look like
 
     config default
     end
-
-This wouldn't be of much use, but it would work.
 
 A `[[config]]` block can contain [[environment variable|environment variable
 statements]], `[[include]]`, `[[override]]`, and `[[command]]` statements.
@@ -42,7 +40,7 @@ of statement:
         override indirect-dependency/4.5.6
 
         command
-            echo 'Hello, world!'
+            echo 'Hello,' "world!"
         end
     end
 
@@ -95,7 +93,9 @@ paths are fine:
 
 # Declaring dependencies
 
-You declare dependencies using `[[include]]` statements.
+You declare dependencies using `[[include]]` statements.  `[[override]]`
+statements don't exist to affect your direct dependencies, but your
+dependencies' dependencies.
 
 # Specifying runtime environment
 
