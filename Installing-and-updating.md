@@ -31,3 +31,18 @@ Note that `--update` **always** contacts the remote repository due to having to
 look for forced publishes.  If you've used `--publish-local`, you will get a
 failure when to trying to use your published package from another local working
 directory; just use `--update-if-missing`/`-m` instead.
+
+# Repository locking
+
+In order to prevent local repository (`$FIG_HOME`) corruption, Fig will attempt
+to lock the repository directory.  By default, Fig will wait for any existing
+lock to be released.  By using the `--update-lock-response` option you can tell
+Fig to fail if there's an existing lock or to ignore locking completely (which
+may cause issues with other running instances of Fig).
+
+Locking is currently not supported on MS Windows, i.e. `--update-lock-response`
+is always forced to be "`ignore`".
+
+Given the vagaries of NFS, if `$FIG_HOME` points to a directory on an NFS
+mount, locking may or may not work.  You may not be able to get a lock at all
+or you might think you're locking the directory when you really aren't.
