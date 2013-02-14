@@ -13,7 +13,7 @@ To get started, let's define an environment variable via the command line and
 execute a command in the new environment. We'll set the "GREETING" variable to
 "Hello", then run a command that uses that variable:
 
-    $ fig -s GREETING=Hello -- echo '$GREETING, World'
+    $ fig -s GREETING=Hello -- 'echo $GREETING, World'
     Hello, World
 
 Also note that when running Fig, the original environment isn't affected:
@@ -23,7 +23,7 @@ Also note that when running Fig, the original environment isn't affected:
 
 Fig also lets you append environment variables using the system-specified path
 separator (e.g. colon on Unix, semicolon on windows). This is useful for adding
-directories to the PATH, LD_LIBRARY_PATH, CLASSPATH, etc. For example, let's
+directories to the CLASSPATH, PATH, LD_LIBRARY_PATH, etc. For example, let's
 create a "bin" directory, add a shell script to it, then include it in the
 PATH:
 
@@ -32,6 +32,12 @@ PATH:
     $ chmod +x bin/hello
     $ fig -s GREETING=Hello -p PATH=bin -- hello
     Hello, World
+
+How could you use Fig in the real world?  Let's suppose a package.fig exists in the current directory and a "build" config section references one or more Java packages that populate CLASSPATH, and/or whose dependencies also contribute to CLASSPATH via "append" statements.  Then a typical invocation of fig to run a Java compile might look something like this:
+
+    $ fig --update-if-missing --config=build  -- 'javac -cp $CLASSPATH:/more/paths -d classes src/main/java/com/my.org/Main.java more/files.java'
+
+Fig packages included in the "config" section\--and their transitive dependencies\--are retrieved from the Fig repo if not already existing locally in $FIG_HOME.  Fig aggregates into the CLASSPATH environment variable a delimiter-separated list of paths to each of those packages in the dependency tree, and then calls *javac* in the context of that CLASSPATH.
 
 # Fig Files
 
