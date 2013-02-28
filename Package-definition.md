@@ -37,6 +37,9 @@ is not the same as
 
     fig --include coffee/Ethiopian --set ROAST=french ...
 
+You can see the constructed package via the
+`--dump-package-definition-for-command-line` option.
+
 ## Options combined with another package definition
 
 When not [[publishing]], you can use both command-line options and a published
