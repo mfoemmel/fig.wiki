@@ -44,8 +44,9 @@ You can see the constructed package via the
 
 When not [[publishing]], you can use both command-line options and a published
 package or a [[package definition file]].  The result is a virtual package
-created from the command-line options that have an `[[include]]` of the other
-package as the first statement in the `[[config]]` block.  Assuming that there's a "package.fig" file in the current directory, running
+created from the command-line options that has an `[[include]]` of the other
+package as the first statement in the `[[config]]` block.  Assuming that
+there's a "package.fig" file in the current directory, running
 
     fig --set PASTA=rigatoni ...
 
