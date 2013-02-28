@@ -99,7 +99,7 @@ and your users could take advantage of this like
 
 ## Simple open source library
 
-A bundling of [[log4cplus|http://log4cplus.sourceforge.net/]].
+A bundling of [log4cplus](http://log4cplus.sourceforge.net/).
 
     resource log4cplus-1.0.4.1-rc2/package/**/*
 
@@ -123,7 +123,7 @@ A bundling of [[log4cplus|http://log4cplus.sourceforge.net/]].
 After publishing this simply invoking `fig -u package/version` will "do stuff".
 
 A real world example of this was where a particular setup was required prior to
-running a bundled version of [[Chromium|http://www.chromium.org/Home]] with a
+running a bundled version of [Chromium](http://www.chromium.org/Home) with a
 particular set of command-line options.
 
 ## Supporting users that need to get everything outside of Fig

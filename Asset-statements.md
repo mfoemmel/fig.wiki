@@ -51,8 +51,8 @@ value in single quotes.
 # What happens with the value of the statement.
 
 1. A determination is made of whether the value is a URL or not.  This is done
-   by checking whether it matches the scheme part of [[RFC
-   1738|https://www.rfc-editor.org/rfc/rfc1738.txt]].  I.e. it starts with a
+   by checking whether it matches the scheme part of [RFC
+   1738](https://www.rfc-editor.org/rfc/rfc1738.txt).  I.e. it starts with a
    sequence of alphanumerics, plus signs, periods and hyphens, followed by a
    colon; as a regular expression this is `/ \A [a-z0-9+.-]+ : /ix`.
 1. If the value is a URL, it will be downloaded from that path as part of
