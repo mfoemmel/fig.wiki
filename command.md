@@ -20,7 +20,7 @@ nice day." as output.
 Just to be absolutely clear, if the [[package definition]] is in the [[v0
 grammar]], the command-line will always interpreted by the shell, whereas the
 shell will or will not be involved based upon how many values are in the
-command-line sequence in the [[v1 grammar]].
+command-line sequence in the [[v1 grammar]] or later.
 
 # Syntax
 
@@ -39,7 +39,7 @@ The command will be handed through to the shell after [[expansion|command-line
 expansion]] with any values from the `--command-extra-args` option concatenated
 to the end, separated by space characters.
 
-## [[v1 grammar]]
+## [[v1 grammar]] and later
 
 In the [[v1 grammar]], the command-line is specified as a sequence of strings,
 either bare words or [[quoted|v1 grammar quoting]], terminated by a bare

@@ -36,8 +36,8 @@ then the directory structure will look like this after copying:
     jars/A/classes.jar
     jars/B/classes.jar
 
-Expansion can be prevented in the [[v1 grammar]] by escaping the left square
-bracket or by single quoting the value:
+Expansion can be prevented in the [[v1 grammar]] or later by escaping the left
+square bracket or by single quoting the value:
 
     retrieve VARIABLE->blah\[package]blah
     retrieve VARIABLE->'blah[package]blah'

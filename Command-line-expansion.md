@@ -24,7 +24,8 @@ At signs can be escaped via backslashes, e.g.
 
     fig -- echo 'foo\@something/bar'
 
-or by using the [[v1 grammar]] and [[single quoting|v1 grammar quoting]].
+or by using the [[v1 grammar]] or later and [[single quoting|v1 grammar
+quoting]].
 
     grammar v1
     config default

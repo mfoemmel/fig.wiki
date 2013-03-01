@@ -151,9 +151,9 @@ Also, pay attention to [[quoting and escaping rules|command-line quoting]].
 Note that the values after `--` and `--command-extra-args` are subject to
 [[quoting and escaping|command-line quoting]].
 
-*Warning*: if the [[package definition]] uses the [[v1 grammar]], then the use
-of `--command-extra-args` will force the `[[command]]` statement to not use the
-shell, even if the `[[command]]` statement has only one component.
+*Warning*: if the [[package definition]] uses the [[v1 grammar]] or later, then
+the use of `--command-extra-args` will force the `[[command]]` statement to not
+use the shell, even if the `[[command]]` statement has only one component.
 
 ## [[Repository maintenance|installing and updating]]
 

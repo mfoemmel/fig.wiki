@@ -1,8 +1,8 @@
 # Quoting and escaping in a v1 package definition file
 
-Most values in a [[v1|v1 grammar]] [[package definition file]] can appear as
-unquoted, double quoted, and single quoted in ways similar to most Unix shells.
-For example, a simple resource can appear as any one of
+Most values in a [[v1|v1 grammar]] or later [[package definition file]] can
+appear as unquoted, double quoted, and single quoted in ways similar to most
+Unix shells.  For example, a simple resource can appear as any one of
 
     resource a-file.txt
     resource "a-file.txt"

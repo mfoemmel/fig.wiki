@@ -43,8 +43,8 @@ quotes.  If the value does not contain glob characters, it may be surrounded by
 double quotes (but still cannot contain whitespace).  There is no way to
 prevent globbing.
 
-In the [[v1 grammar]], there are no special value restrictions.  The value
-follows standard [[quoting and escaping|v1 grammar quoting]] rules; for
+In the [[v1 grammar]] and later, there are no special value restrictions.  The
+value follows standard [[quoting and escaping|v1 grammar quoting]] rules; for
 escaping, there are no special metacharacters.  To prevent globbing, put the
 value in single quotes.
 
