@@ -21,13 +21,10 @@ Path of local repository cache. Defaults to `$HOME/.fighome`.
 
 # File transfer
 
-## `FIG_USERNAME`
+## `FIG_USERNAME` and `FIG_PASSWORD`
 
-Required for SFTP, or FTP with `--login`, unless `$HOME/.netrc` is configured.
-
-## `FIG_PASSWORD`
-
-Required for SFTP, or FTP with `--login`, unless `$HOME/.netrc` is configured.
+Can be used for [[authentication with FTP with `--login` or with SFTP|remote
+authentication]].
 
 ## `FIG_FTP_THREADS`
 

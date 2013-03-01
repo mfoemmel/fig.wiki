@@ -191,12 +191,5 @@ variable.
 
 ## `--login`
 
-If the `--login` option is supplied, Fig will look for credentials.  If
-environment variables `FIG_USERNAME` and/or `FIG_PASSWORD` are
-defined, Fig will use them instead of prompting the user.  If ~/.netrc exists,
-with an entry corresponding to the host parsed from `FIG_REMOTE_URL`, that
-entry will take precedence over `FIG_USERNAME` and `FIG_PASSWORD`.
-If sufficient credentials are still not found, Fig will prompt for whatever is
-still missing, and use the accumulated credentials to authenticate against the
-remote server.  Even if both environment variables are defined, Fig will only
-use them if `--login` is given.
+By default, FTP URLs are accessed anonymously.  If you need to
+[[authenticate|remote authentication]], use this option.

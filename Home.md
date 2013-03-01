@@ -49,7 +49,10 @@ may be changed by setting the `$FIG_HOME` environment variable.
 # Documentation Sections
 
 * [[Command line]]
-* [[Environment variables]]
+* Setup
+    * [[Environment variables]]
+    * [[Configuration]]
+    * [[Remote authentication]]
 * Terminology
     * [[Base Package|base package]]
     * [[Named vs Unnamed Packages]]
@@ -73,7 +76,6 @@ may be changed by setting the `$FIG_HOME` environment variable.
     * `[[retrieve]]`
 * [[Expansions]]
 * [[Examples]]
-* [[Configuration]]
 * [[Conventions]]
 * [[Fig versus Maven]]
 * [[Installation and Development]]

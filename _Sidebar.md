@@ -1,12 +1,15 @@
 # [[Fig|Home]]
 
 * [[Command line]]
-* [[Environment variables]]
 * Terminology
     * [[Base Package|base package]]
     * [[Named vs Unnamed Packages]]
     * [[Package Descriptor]]
     * [[Package Definition]]
+* Setup
+    * [[Environment variables]]
+    * [[Configuration]]
+    * [[Remote authentication]]
 * [[Usage]]
     * [[Package definition files|Package definition file]]
     * [[Publishing]]
@@ -27,8 +30,8 @@
     * `[[resource]]`
     * `[[retrieve]]`
     * `[[set]]`
+* [[Expansions]]
 * [[Examples]]
-* [[Configuration]]
 * [[Conventions]]
 * [[Fig versus Maven]]
 * [[Installation and Development]]
