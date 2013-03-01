@@ -48,8 +48,8 @@ Note that Fig doesn't care about newlines (other than for comments), just
 whitespace.  You could take the above file and replace the newlines with space
 characters and Fig would treat it just the same.
 
-For more details see the [[v0 grammar]], the [[v1 grammar]], and individual
-statement descriptions.
+For more details see the [[v0|v0 grammar]], [[v1|v1 grammar]], and [[v2|v2
+grammar]] grammars, and individual statement descriptions.
 
 # Package contents
 
