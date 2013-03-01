@@ -33,3 +33,4 @@ organizing these concerns.
 * `[[config]]`
 * `[[override]]`
 * `[[include]]`
+* `[[include-file]]`

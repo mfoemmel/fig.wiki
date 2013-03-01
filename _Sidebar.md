@@ -25,6 +25,7 @@
     * `[[config]]`
     * `[[grammar]]`
     * `[[include]]`
+    * `[[include-file]]`
     * `[[override]]`
     * `[[path]]`
     * `[[resource]]`

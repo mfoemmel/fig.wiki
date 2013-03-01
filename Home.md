@@ -73,6 +73,7 @@ may be changed by setting the `$FIG_HOME` environment variable.
     * `[[grammar]]`
     * `[[override]]`
     * `[[include]]`
+    * `[[include-file]]`
     * `[[retrieve]]`
 * [[Expansions]]
 * [[Examples]]
