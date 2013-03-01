@@ -4,6 +4,7 @@ Placeholder.
 
 # Syntax
 
+    grammar v2
     config something
         include-file path:config
     end

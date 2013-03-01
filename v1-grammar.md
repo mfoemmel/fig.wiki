@@ -6,6 +6,9 @@ Beyond quoting issues, the primary difference from the v0 grammar is that
 `[[command]]` statements must be terminated by the "end" keyword in order to
 allow specifying that things should not go through the shell.
 
+This grammar does not support `[[include-file]]`.  You need to use the [[v2
+grammar]] for that.
+
 # Triggering
 
 To declare that a particular [[package definition file]] should be

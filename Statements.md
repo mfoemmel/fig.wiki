@@ -2,8 +2,8 @@
 
 # Grammar summaries
 
-See [[v0 grammar]] and [[v1 grammar]], plus [[expansions]] and [[v1 grammar
-quoting]].
+See [[v0|v0 grammar]], [[v1|v1 grammar]], and [[v2|v2 grammar]] grammars, plus
+[[expansions]] and [[v1 grammar quoting]].
 
 # Publishing vs runtime statements
 
