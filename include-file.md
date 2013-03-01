@@ -9,7 +9,7 @@ The details of this are still considered experimental.  Interactions of
 
     grammar v2
     config something
-        include-file "some path":config
+        include-file 'some path':config
     end
 
 The path is required.  The config is optional; as per `[[include]]`, it
