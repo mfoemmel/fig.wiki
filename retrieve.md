@@ -25,9 +25,9 @@ shells.  No quoting or escaping of the variable name or arrow is allowed.
 
 In the [[v0 grammar]] the value of the retrieve (the right-hand side of "`->`") is restricted to alphanumerics, slash, underscore, period, hyphen, and square brackets.
 
-In the [[v1 grammar]], the value has no character restrictions.  In terms of
-standard [[quoting and escaping|v1 grammar quoting]], left square bracket is
-considered a metacharacter.
+In the [[v1 grammar]] and later, the value has no character restrictions.  In
+terms of standard [[quoting and escaping|v1 grammar quoting]], left square
+bracket is considered a metacharacter.
 
 Regardless of grammar, the value:
 
@@ -53,7 +53,8 @@ within your project directory and you will want to periodically do:
 # Conditions in which statement will be triggered
 
 For a retrieve to do anything, Fig must be doing an update, i.e. `--update` or
-`--update-if-missing` was specified on the [[command-line]].
+`--update-if-missing` was specified on the [[command-line]], and the
+`--suppress-retrieves` option must not have been specified.
 
 Furthermore, the [[environment variable|environment variable statements]] that
 it refers to must be manipulated in a way that requires [[variable expansion]].
