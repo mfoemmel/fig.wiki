@@ -22,6 +22,9 @@ grammar]], the command-line will always interpreted by the shell, whereas the
 shell will or will not be involved based upon how many values are in the
 command-line sequence in the [[v1 grammar]] or later.
 
+The shell used can be specified by the `SHELL` or `ComSpec` [[environment
+variable|environment variables]].
+
 # Syntax
 
 ## [[v0 grammar]]
