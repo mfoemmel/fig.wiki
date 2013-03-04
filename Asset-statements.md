@@ -56,10 +56,9 @@ value in single quotes.
    sequence of alphanumerics, plus signs, periods and hyphens, followed by a
    colon; as a regular expression this is `/ \A [a-z0-9+.-]+ : /ix`.
 1. If the value is a URL, it will be downloaded from that path as part of
-   [[publishing]] and will end up in the base directory.  Note that only
-   `ftp:`, `http:`, and `file:` schemes have serious testing; there is some
-   rudimentary `ssh:` support.  Behavior of URLs that contain query parameters
-   or involve redirects is questionable.
+   [[publishing]] and will end up in the base directory.  Currently supported
+   protocols are `ftp:`, `http:`, `https:`, `sftp:`, and `file:`.  Behavior of
+   URLs that contain query parameters or involve redirects is not well tested.
 1. If the value is not a URL and not single-quoted, file globbing will be
    performed on it, allowing you to do things like include all jar files below
    a directory, e.g. "`resource jars/**/*.jar`".
