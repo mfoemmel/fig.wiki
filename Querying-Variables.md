@@ -9,11 +9,24 @@ Emits the net value of a single variable, e.g.
 
     fig --get LD_LIBRARY_PATH
 
+Since [[path variables|path statements]] are aggregate values, it can be hard
+to get at single components of them.  One trick is to suppress includes and
+select the config that manipulates the variable.  Given a package containing
+
+    config something
+        ...
+        add CLASSPATH=@/lib/foo.jar
+        ...
+    end
+
+one could get at that single value via
+
+    fig --config something --suppress-all-includes --get CLASSPATH
+
 # `--list-variables`
 
 This gives you the environment variables and their values that Fig
-adds/overrides from the environment variables inherited by the invoking program
-(e.g. shell, `cron`, etc.).
+adds/overrides from the environment variables inherited by the invoking program (e.g. shell, `cron`, etc.).
 
 Say you've got package A that looks like
 
