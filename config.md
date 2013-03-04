@@ -37,6 +37,7 @@ configuration into another, use an `[[include]]` statement.
 There is no difference in syntax between the [[v0|v0 grammar]] and [[v1|v1
 grammar]] grammars.  The [[v2 grammar]] allows `[[include-file]]` statements.
 
-There is no representation of this on the [[command-line]], but all values
-specified by `--set`/`--append`/`--include`/`--include-file`/`--override`
-options are put into an in-memory default configuration.
+There is no representation of this statement type on the [[command-line]], but
+all values specified by
+`--set`/`--append`/`--include`/`--include-file`/`--override` options are put
+into an in-memory default configuration.
