@@ -34,7 +34,7 @@ hyphen, and period, as described in [[package descriptor]], and cannot be
 Blocks may not be nested.  If you wish to incorporate the effects of one
 configuration into another, use an `[[include]]` statement.
 
-There is no difference in syntax between the [[v0|v0 grammar]], and [[v1|v1
+There is no difference in syntax between the [[v0|v0 grammar]] and [[v1|v1
 grammar]] grammars.  The [[v2 grammar]] allows `[[include-file]]` statements.
 
 There is no representation of this on the [[command-line]], but all values
