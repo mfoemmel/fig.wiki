@@ -86,8 +86,8 @@ command-line are interpreted close to the way that the [[v1 grammar]] does.
 
     -g, --get VARIABLE               print value of environment variable VARIABLE
         --list-configs               list configurations
-        --list-dependencies          list package dependencies, recursively
-        --list-variables             list all variables defined/used by package and its dependencies
+        --[[list-dependencies|Querying Dependencies]]          list package dependencies, recursively
+        --[[list-variables|Querying Variables]]             list all variables defined/used by package and its dependencies
         --list-tree                  for listings, output a tree instead of a list
         --graphviz                   for listings, output DOT (http://graphviz.org/content/dot-language)
         --list-all-configs           for listings, follow all configurations of the base package
