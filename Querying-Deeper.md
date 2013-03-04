@@ -146,3 +146,13 @@ running `fig --list-variables --list-tree` will get you
 
 as a `add`, `append`, or `path` statement will prepend the value to the
 existing value of the variable.
+
+# `--graphviz`, a.k.a. "ASCII art is boring, give me something prettier."
+
+Instead of `--list-tree` you can use `--graphviz` to get
+[DOT](http://graphviz.org/content/dot-language) emitted.  Save the output to a
+file or redirect to a program that understands
+[Graphviz](http://graphviz.org/).  Among the standard programs, `dot` is most
+likely the most useful to you.
+
+    fig ... --graphviz | dot -Tx11
