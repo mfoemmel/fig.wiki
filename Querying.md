@@ -33,6 +33,11 @@ Use `[[--list-dependencies|Querying-Dependencies]]`.
 
 Use `[[--list-variables|Querying-Variables]]`.
 
+# Figuring out where a file came from
+
+If you've had retrieves pull files into your current directory, you can ask
+which package they came from with the `--source-package` option.
+
 # Looking at [[package definitions|package definition]]
 
 You can look at the raw text for a package using
