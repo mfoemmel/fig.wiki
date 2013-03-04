@@ -41,6 +41,6 @@ When [[running an external program|runtime use]], Fig uses the value of
 ## `FIG_SVN_EXECUTABLE` and `FIG_GIT_EXECUTABLE`
 
 When publishing, Fig attempts to discover information from Subversion and Git.
-By default, it will try to run "svn" and "git", meaning that those program will
+By default, it will try to run "svn" and "git", meaning that those programs will
 need to be in your `PATH`, but you can set these variables to alternate
 locations or to the empty string to turn off support for that specific VCS.
