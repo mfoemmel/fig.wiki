@@ -79,7 +79,7 @@ definition file]]` file containing:
 
     retrieve CLASSPATH->some/directory/to/copy/jar/files/to
     config default
-        set CLASSPATH=whatever
+        add CLASSPATH=whatever
     end
 
 If, however, the [[base package]] has a [[name|named vs unnamed packages]]
@@ -96,7 +96,7 @@ you have a package "prerequisite" with the following
 
     retrieve CLASSPATH->from-prerequisite
     config default
-        set CLASSPATH=@/whatever
+        add CLASSPATH=@/whatever
     end
 
 and a [[base package]] like

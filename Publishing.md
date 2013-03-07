@@ -37,13 +37,13 @@ to use the command-line.
 If all you need is a default configuration with a few files and environment
 variables, you can do it entirely from the command-line:
 
-    fig --publish some-package/some-version --set 'CLASSPATH=@/stuff.jar' --resource stuff.jar --include junit/4.1 --include jetlang/0.2.7
+    fig --publish some-package/some-version --append 'CLASSPATH=@/stuff.jar' --resource stuff.jar --include junit/4.1 --include jetlang/0.2.7
 
 This is equivalent to a [[package definition file]] containing
 
     resource stuff.jar
     config default
-        set CLASSPATH=@/stuff.jar
+        add CLASSPATH=@/stuff.jar
         include junit/4.1
         include jetlang/0.2.7
     end
