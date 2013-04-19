@@ -29,8 +29,8 @@
 
 List options (represented as "[...list options...]" above):
 
-      [--list-tree | --graphviz]
-      [--list-all-configs]
+        [--list-tree | --graphviz]
+        [--list-all-configs]
 
 Standard options (represented as "`[...]`" above):
 
@@ -57,6 +57,7 @@ Standard options (represented as "`[...]`" above):
 
         [--suppress-vcs-comments-in-published-packages]
         [--suppress-warning-include-statement-missing-version]
+        [--suppress-warning-unused-retrieve]
 
 A `DESCRIPTOR` is a [[package descriptor]].
 
@@ -173,7 +174,9 @@ use the shell, even if the `[[command]]` statement has only one component.
         --log-level LEVEL            set logging level to LEVEL
                                        (off, fatal, error, warn, info, debug, all)
         --suppress-warning-include-statement-missing-version
-                                     don't complain about "include package" without a version
+                                     don't complain about an include statement without a version
+        --suppress-warning-unused-retrieve
+                                     don't complain about a retrieve statement that isn't used
 
 ## [[Fig Configuration|Configuration]]
 

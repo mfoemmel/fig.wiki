@@ -34,10 +34,11 @@ XML).  Overridable via the `--log-config` command-line option.
 
 ## "suppress warnings"
 
-An array of named warnings to turn off.  The only value currently looked for is
-"include statement missing version".  Thus, to avoid specifying the
-`--suppress-warning-include-statement-missing-version` command-line option all
-the time, you could have the following in `~/.figrc`:
+An array of named warnings to turn off.  Values currently looked for are
+"include statement missing version" and "unused retrieve".  Thus, to avoid
+specifying the `--suppress-warning-include-statement-missing-version`
+[[command-line]] option all the time, you could have the following in
+`~/.figrc`:
 
     `{
         "suppress warnings": ["include statement missing version"]
