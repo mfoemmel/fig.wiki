@@ -3,7 +3,8 @@
 A package definition is the description of the contents of a package.  It can
 come from either or both of:
 
-* A published package or a [[package definition file]] (usually "package.fig")
+* A published package or a [[package definition file]] (usually "package.fig"
+  or "application.fig")
 * [[Command-line]] options `--set` / `--append` / `--archive` / `--resource` /
   `--include` / `--override`.
 

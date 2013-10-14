@@ -1,8 +1,9 @@
 # Package definition file
 
 The [[definition of a package|package definition]] for Fig can be done using a
-file (by default "package.fig") with a [[simple language|statements]].
-Comments consist of an octothorpe ("`#`") though end of line.
+file (by default "package.fig" or "application.fig") with a [[simple
+language|statements]].  Comments consist of an octothorpe ("`#`") though end of
+line.
 
 At the top level of a file, you can put a `[[grammar]]` statement,
 [[asset|asset statements]] or `[[retrieve]]` statements and `[[config]]`
@@ -56,8 +57,8 @@ grammar]] grammars, and individual statement descriptions.
 You tell Fig what to include in your package using [[asset statements]]
 (`[[resource]]` and `[[archive]]`).  The primary difference between the two is
 that the contents of the files referenced by `[[archive]]` statements are
-extracted upon installation.  Thus, given a `package.fig` file containing the
-statements
+extracted upon installation.  Thus, given a `package.fig` or `application.fig`
+file containing the statements
 
     archive  path/somefile.tar.gz
     resource foo/*.jar

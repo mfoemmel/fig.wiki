@@ -3,8 +3,9 @@
 Fig lets you configure environments three different ways:
 
 * From the command line
-* From a [[package definition file]] either named "package.fig" in the current
-  directory or specified via the `--file` option
+* From a [[package definition file]] either named "package.fig" or
+  "application.fig" in the current directory or specified via the `--file`
+  option
 * From packages included indirectly via one of the previous two methods
 
 # Command Line
@@ -42,8 +43,8 @@ Fig packages included in the "config" section\--and their transitive dependencie
 # Fig Files
 
 You can also specify environment modifiers in files. Fig looks for a
-[[file|package definition file]] called "package.fig" in the current directory
-and automatically processes it.
+[[file|package definition file]] called "package.fig" or "application.fig" in
+the current directory and automatically processes it.
 
 This "package.fig" file implements the previous example:
 
@@ -131,7 +132,7 @@ first move the "package.fig" file out of the way, so that it doesn't confuse
 Fig or us.) The "hello/1.0.0" string represents the name of the package and the
 version number.
 
-    $ mv package.fig package.bak
+    $ mv -vi package.fig package.bak
     $ fig -u -i hello/1.0.0 -- hello
     ...downloading files...
     Hello, World
@@ -160,6 +161,7 @@ from the repository to the current directory.
 For example, let's create a package that contains a library for the "foo"
 programming language. Define a "package.fig" file:
 
+    resource lib/hello.foo
     config default
         append FOOPATH=@/lib/hello.foo
     end
@@ -170,7 +172,7 @@ Then:
     $ echo "print 'hello'" > lib/hello.foo
     $ fig --publish hello-lib/3.2.1
 
-Create a new "package.fig" file (first moving to a different directory or
+Create a new "application.fig" file (first moving to a different directory or
 deleting the "package.fig" we just used for publishing):
 
     retrieve FOOPATH->lib/[package]

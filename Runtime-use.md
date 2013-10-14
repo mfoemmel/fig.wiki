@@ -56,7 +56,7 @@ running
 
 will run the `make` command.
 
-On the other hand, given a `[[package.fig|package definition file]]` in the
+On the other hand, given a `[[application.fig|package definition file]]` in the
 current directory containing
 
     grammar v0

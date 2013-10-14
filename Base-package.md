@@ -17,8 +17,8 @@ thus the package is "named".  E.g. if you run
     fig foo/v1.2.3 -- echo foo
 
 then the "foo" package from the repository is used as the base package,
-**regardless of whether there is a `package.fig` file in the current directory
-or not**.
+**regardless of whether there is a `package.fig` or `application.fig` file in
+the current directory or not**.
 
 If publishing (`--publish` or `--publish-local` is specified on the
 [[command-line]]), then the [[package descriptor]] is the name to publish to;
@@ -31,10 +31,10 @@ For a command like
 
     fig -- echo foo
 
-the base package is the contents of the `package.fig` file in the current
-directory, if it exists.  If there is no file by that name, than an empty base
-package is created in memory.  (This allows options like `--set` and
-`--include` to work.)
+the base package is the contents of the `package.fig` or `application.fig` file
+in the current directory, if it exists.  If there is no file by that name, than
+an empty base package is created in memory.  (This allows options like `--set`
+and `--include` to work.)
 
 Similarly,
 
@@ -42,7 +42,7 @@ Similarly,
 
 creates an empty, in-memory base package.
 
-As an alternative to `package.fig`, you can specify the [[file|package
+As an alternative to `package.fig`/`application.fig`, you can specify the [[file|package
 definition file]] the base package comes from:
 
     fig --file different.fig -- echo foo

@@ -104,7 +104,7 @@ command-line are interpreted close to the way that the [[v1 grammar]] does.
 
     -c, --config CONFIG              apply configuration CONFIG, default is "default"
         --file FILE                  read package definition FILE. Use '-' for stdin. See also --no-file
-        --no-file                    ignore package.fig file in current directory
+        --no-file                    ignore package.fig/application.fig file in current directory
         --suppress-all-includes      don't process include statements
         --suppress-cross-package-includes
                                      don't process includes of configs from other packages

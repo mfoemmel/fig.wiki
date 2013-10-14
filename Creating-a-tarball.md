@@ -157,7 +157,7 @@ with the issue that Fig only works based upon the current directory.
     # ... whatever you need to do to put your stuff in the directory ...
 
     # Use parentheses to create a subshell with its own current directory:
-    (cd my-system-v1.2.3 && fig --update --file path/to/package.fig)
+    (cd my-system-v1.2.3 && fig --update --file path/to/application.fig)
     tar zcf my-system-v1.2.3.tar.gz my-system-v1.2.3
 
 # Requirements for your run time

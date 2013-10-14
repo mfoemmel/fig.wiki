@@ -81,9 +81,9 @@ specify `--list-tree`, you'll get a nested dependency tree:
         C/3.4.5
             D/4.5.6
 
-If you don't specify a package descriptor, but you've got a `package.fig` file
-in the current directory with the same dependencies as package A above, you'll
-get
+If you don't specify a package descriptor, but you've got a `package.fig` or
+`application.fig` file in the current directory with the same dependencies as
+package A above, you'll get
 
     fig --list-dependencies --list-tree
 
@@ -131,7 +131,7 @@ and you run `fig --list-variables --list-tree A/1.2.3`, you'll get
 
 You can tell the difference between a `set` statement and a
 `add`/`append`/`path` statement by the output indicating the behavior of the
-latter kind of statement.  E.g. for a `package.fig` containing
+latter kind of statement.  E.g. for a `application.fig` containing
 
     config default
         set    FOO=bing
