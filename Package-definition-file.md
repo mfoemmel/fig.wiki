@@ -2,7 +2,7 @@
 
 The [[definition of a package|package definition]] for Fig can be done using a
 file (by default "package.fig" or "application.fig") with a [[simple
-language|statements]].  Comments consist of an octothorpe ("`#`") though end of
+language|statements]].  Comments consist of an octothorpe ("`#`") through end of
 line.
 
 At the top level of a file, you can put a `[[grammar]]` statement,
