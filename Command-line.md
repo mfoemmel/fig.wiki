@@ -123,7 +123,7 @@ definition]].
         --resource PATH              include PATH resource in package (when using --publish)
 
 Note that the order of these options statements is significant in the same way
-that they would be in if their statement equivalents were to go into a
+that they would be if their statement equivalents were to go into a
 `[[config]]` block in a [[package definition file]].  Thus, running
 
     fig --set FOO=BAR --include package/version:config ...
