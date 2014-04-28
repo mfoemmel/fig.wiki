@@ -27,7 +27,7 @@ produces an in-memory package equivalent to the file
 
     resource include/bacon.h
     config default
-        set FOO=bar
+        set TOAST=french
         include eggs/fried
     end
 
