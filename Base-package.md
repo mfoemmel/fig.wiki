@@ -42,8 +42,8 @@ Similarly,
 
 creates an empty, in-memory base package.
 
-As an alternative to `package.fig`/`application.fig`, you can specify the [[file|package
-definition file]] the base package comes from:
+As an alternative to `package.fig`/`application.fig`, you can specify the [file](package
+definition file) the base package comes from:
 
     fig --file different.fig -- echo foo
 
