@@ -22,13 +22,13 @@ allowed.
 In a [package definition file](package definition file):
 
 <code>
-config name
-&nbsp;&nbsp;&nbsp;&nbsp;[override](override) ...
-&nbsp;&nbsp;&nbsp;&nbsp;[set](set) ...
-&nbsp;&nbsp;&nbsp;&nbsp;[add](add) ...
-&nbsp;&nbsp;&nbsp;&nbsp;[include](include) ...
-&nbsp;&nbsp;&nbsp;&nbsp;[include-file](include-file) ...    # With the [v2 grammar](v2 grammar).
-&nbsp;&nbsp;&nbsp;&nbsp;[command](command) ...
+config name<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[override](override) ...<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[set](set) ...<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[add](add) ...<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[include](include) ...<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[include-file](include-file) ...    # With the [v2 grammar](v2 grammar).<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[command](command) ...<br />
 end
 </code>
 
