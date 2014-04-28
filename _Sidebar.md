@@ -18,19 +18,19 @@
     * [[Querying|querying]]
     * [[Creating a tarball]]
 * [[Statements/Grammar|Statements]]
-    * `[add](add)`
-    * `[append](append)`
-    * `[archive](archive)`
-    * `[command](command)`
-    * `[config](config)`
-    * `[grammar](grammar)`
-    * `[include](include)`
-    * `[[include-file]]`
-    * `[override](override)`
-    * `[path](path)`
-    * `[resource](resource)`
-    * `[retrieve](retrieve)`
-    * `[set](set)`
+    * <code>[[add]]</code>
+    * <code>[[append]]</code>
+    * <code>[[archive]]</code>
+    * <code>[[command]]</code>
+    * <code>[[config]]</code>
+    * <code>[[grammar]]</code>
+    * <code>[[include]]</code>
+    * <code>[[include-file]]</code>
+    * <code>[[override]]</code>
+    * <code>[[path]]</code>
+    * <code>[[resource]]</code>
+    * <code>[[retrieve]]</code>
+    * <code>[[set]]</code>
 * [[Expansions]]
 * [[Examples]]
 * [[Conventions]]
