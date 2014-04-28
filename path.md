@@ -1,3 +1,3 @@
 # `path`
 
-A [[path statement|path statements]].
+A [path statement](path statements).

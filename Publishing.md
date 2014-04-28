@@ -18,9 +18,9 @@ Publishing is accomplished using the `--publish` and `--publish-local` options.
 If you're experimenting with the creation of your package, you should use
 `--publish-local`, which unsurprisingly doesn't make the result public, but
 only accessible to yourself.  (Note, if you use this option, you will need to
-use `[[--update-if-missing/-m|installing and updating]]` and not
-`[[--update/-u|installing and updating]]` to access packages from another local
-working directory.)
+use <code>[--update-if-missing/-m](installing and updating)</code> and not
+<code>[--update/-u](installing and updating)</code> to access packages from
+another local working directory.)
 
 The `--publish` option checks whether a package with the same name and version
 already exists and won't overwrite it unless the `--force` option is specified.
@@ -29,17 +29,18 @@ Otherwise the two options behave identically.
 
 ## Specifying the contents
 
-You can create the [[package definition]] entirely from the [[command-line]] or
-from a [[file|package definition file]].  You should read the description of
-[[package definition files|package definition file]], even if you're only going
-to use the command-line.
+You can create the [package definition](package definition) entirely from the
+[command-line](command-line) or from a [file](package definition file).  You
+should read the description of [package definition files](package definition
+file), even if you're only going to use the command-line.
 
 If all you need is a default configuration with a few files and environment
 variables, you can do it entirely from the command-line:
 
     fig --publish some-package/some-version --append 'CLASSPATH=@/stuff.jar' --resource stuff.jar --include junit/4.1 --include jetlang/0.2.7
 
-This is equivalent to a [[package definition file]] containing
+This is equivalent to a [package definition file](package definition file)
+containing
 
     resource stuff.jar
     config default
@@ -50,10 +51,10 @@ This is equivalent to a [[package definition file]] containing
 
 The following options are equivalent to the statements by the same name:
 `--append`, `--set`, `--include`, `--override`, `--archive`, and `--resource`.
-Just as with the statements in a [[package definition file]], the order of
-`--archive`, `--resource`, and `--override` options is not significant, but the
-order of `--append`, `--set`, and `--include` options is.  So the result of
-running
+Just as with the statements in a [package definition file](package definition
+file), the order of `--archive`, `--resource`, and `--override` options is not
+significant, but the order of `--append`, `--set`, and `--include` options is.
+So the result of running
 
     fig --publish package/version --set FOO=BAR --include thingy/v2.3
 
@@ -62,11 +63,12 @@ may or may not be materially different from running
     fig --publish package/version --include thingy/v2.3 --set FOO=BAR
 
 
-If you need multiple or non-"default" [[config blocks|config]] or you need a
-`[[retrieve]]` or `[[command]]`, you will need to use a [[package definition
-file]].  You can use the `--file` option to specify the package contents (e.g.
-if you're publishing multiple packages from a single source directory) or just
-allow the default "package.fig" file to be used.
+If you need multiple or non-"default" [config blocks](config) or you need a
+<code>[retrieve](retrieve)</code> or <code>[command](command)</code>, you will
+need to use a [package definition file](package definition file).  You can use
+the `--file` option to specify the package contents (e.g.  if you're publishing
+multiple packages from a single source directory) or just allow the default
+"package.fig" file to be used.
 
     fig --publish service/3.23 --file service.fig
     fig --publish service-client/3.23 --file service-client.fig
@@ -128,5 +130,5 @@ particular set of command-line options.
 
 ## Supporting users that need to get everything outside of Fig
 
-See [[creating a tarball]], a complicated example from the user perspective;
-you have to provide the hooks that the users will need.
+See [creating a tarball](creating a tarball), a complicated example from the
+user perspective; you have to provide the hooks that the users will need.

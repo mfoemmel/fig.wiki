@@ -17,8 +17,8 @@ can suppress use of `~/.figrc` via the `--no-figrc` command-line option.
 
 ## "default FIG_REMOTE_URL"
 
-A URL for a remote repository to use when the `FIG_REMOTE_URL` [[environment
-variable|environment variables]] is not set.  Unsurprisingly, specifying a
+A URL for a remote repository to use when the `FIG_REMOTE_URL` [environment
+variable](environment variables) is not set.  Unsurprisingly, specifying a
 value for this in `$FIG_REMOTE_URL/_meta/figrc` is pointless, but it can be
 useful in `~/.figrc`.
 
@@ -37,8 +37,8 @@ XML).  Overridable via the `--log-config` command-line option.
 An array of named warnings to turn off.  Values currently looked for are
 "include statement missing version" and "unused retrieve".  Thus, to avoid
 specifying the `--suppress-warning-include-statement-missing-version`
-[[command-line]] option all the time, you could have the following in
-`~/.figrc`:
+[command-line](command-line) option all the time, you could have the following
+in `~/.figrc`:
 
     `{
         "suppress warnings": ["include statement missing version"]
@@ -46,7 +46,8 @@ specifying the `--suppress-warning-include-statement-missing-version`
 
 ## "url whitelist"
 
-A string or array of strings of base URLs to allow in [[asset statements]].
+A string or array of strings of base URLs to allow in [asset statements](asset
+statements).
 
     `{
         "url whitelist": ["http://host1/whatever", "ftp://yadda/"]

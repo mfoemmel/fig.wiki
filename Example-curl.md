@@ -3,8 +3,9 @@
 One way of creating a Fig package for [curl](http://curl.haxx.se/) as an
 example of publishing a C program.
 
-Needs further discussion of what's going on with the `[[resource]]` statement
-vs the values of the `[[append]]` statements.
+Needs further discussion of what's going on with the
+<code>[resource](resource)</code> statement vs the values of the
+<code>[append](append)</code> statements.
 
 # Download the package contents
 

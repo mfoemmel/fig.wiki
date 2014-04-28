@@ -3,9 +3,9 @@
 Fig lets you configure environments three different ways:
 
 * From the command line
-* From a [[package definition file]] either named "package.fig" or
-  "application.fig" in the current directory or specified via the `--file`
-  option
+* From a [package definition file](package definition file) either named
+  "package.fig" or "application.fig" in the current directory or specified via
+  the `--file` option
 * From packages included indirectly via one of the previous two methods
 
 # Command Line
@@ -34,16 +34,24 @@ PATH:
     $ fig -s GREETING=Hello -p PATH=bin -- hello
     Hello, World
 
-How could you use Fig in the real world?  Let's suppose a package.fig exists in the current directory and a "build" config section references one or more Java packages that populate CLASSPATH, and/or whose dependencies also contribute to CLASSPATH via "append" statements.  Then a typical invocation of fig to run a Java compile might look something like this:
+How could you use Fig in the real world?  Let's suppose a package.fig exists in
+the current directory and a "build" config section references one or more Java
+packages that populate CLASSPATH, and/or whose dependencies also contribute to
+CLASSPATH via "append" statements.  Then a typical invocation of fig to run a
+Java compile might look something like this:
 
     $ fig --update-if-missing --config=build  -- 'javac -cp $CLASSPATH:/more/paths -d classes src/main/java/com/my.org/Main.java more/files.java'
 
-Fig packages included in the "config" section\--and their transitive dependencies\--are retrieved from the Fig repo if not already existing locally in $FIG_HOME.  Fig aggregates into the CLASSPATH environment variable a delimiter-separated list of paths to each of those packages in the dependency tree, and then calls *javac* in the context of that CLASSPATH.
+Fig packages included in the "config" section\--and their transitive
+dependencies\--are retrieved from the Fig repo if not already existing locally
+in $FIG_HOME.  Fig aggregates into the CLASSPATH environment variable a
+delimiter-separated list of paths to each of those packages in the dependency
+tree, and then calls *javac* in the context of that CLASSPATH.
 
 # Fig Files
 
 You can also specify environment modifiers in files. Fig looks for a
-[[file|package definition file]] called "package.fig" or "application.fig" in
+[file](package definition file) called "package.fig" or "application.fig" in
 the current directory and automatically processes it.
 
 This "package.fig" file implements the previous example:
@@ -107,15 +115,15 @@ following is _invalid_:
 # Packages
 
 Let's share our little script with the rest of the team by bundling it into a
-package and publishing it. First, point the `FIG_REMOTE_URL` [[environment
-variable|environment variables]] to the remote repository. If you just want to
+package and publishing it. First, point the `FIG_REMOTE_URL` [environment
+variable](environment variables) to the remote repository. If you just want to
 play around with Fig, you can have it point to a local directory:
 
     $ export FIG_REMOTE_URL=file://$(pwd)/remote
 
 Before we publish our package, we'll need to tell Fig which files we want to
-include. We do this by using the `[[resource]]` statement in our "package.fig"
-file:
+include. We do this by using the <code>[resource](resource)</code> statement in
+our "package.fig" file:
 
     resource bin/hello
 
@@ -192,5 +200,5 @@ the version).
 
 # Examples of packaging open source projects
 
-* A C program/library, [[curl|Example-curl]].
-* A Java library, [[Clojure|Example-Clojure]].
+* A C program/library, [curl](Example-curl).
+* A Java library, [Clojure](Example-Clojure).

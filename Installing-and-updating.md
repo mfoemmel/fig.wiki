@@ -1,11 +1,12 @@
 # Installing/Updating
 
 Initial installation and updates of packages happen by specifying
-`--update`/`-u` or `--update-if-missing`/`-m` on the [[command line]].
+`--update`/`-u` or `--update-if-missing`/`-m` on the [command line](command
+line).
 
 In order to use a package, it has to exist in the local repository
-(`[[$FIG_HOME|Environment-variables]]`).  If you start with a fresh environment
-and simply run
+(<code>[$FIG_HOME](Environment-variables)</code>).  If you start with a fresh
+environment and simply run
 
     fig package/version:config -- echo foo
 
@@ -16,7 +17,7 @@ you're going to get a failure.  You need to tell Fig that it can do downloads
 Once you've got the packages in your local repository, you don't have to use
 one of the update options.
 
-On the other hand, [[retrieves|retrieve]] won't happen without doing updates,
+On the other hand, [retrieves](retrieve) won't happen without doing updates,
 even if the package exists in the local repository.
 
 In terms of observed environment, there is *no* difference between `--update`

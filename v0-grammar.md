@@ -1,18 +1,20 @@
 # The v0 grammar
 
 This matches the original grammar for Fig.  It has a number of limitations
-addressed in the [[v1 grammar]].  In particular, no values for anything can
-contain an octothorpe ("#") and, except for `[[command]]` statements, values
-cannot contain whitespace.
+addressed in the [v1 grammar](v1 grammar).  In particular, no values for
+anything can contain an octothorpe ("#") and, except for
+<code>[command](command)</code> statements, values cannot contain whitespace.
 
 # Triggering
 
-To explicitly declare that a particular [[package definition file]] should be
-parsed in this format, use a `[[grammar]]` statement:
+To explicitly declare that a particular [package definition file](package
+definition file) should be parsed in this format, use a
+<code>[grammar](grammar)</code> statement:
 
     grammar v0
 
-Note that, if there is no `[[grammar]]` statement, then this syntax is assumed.
+Note that, if there is no <code>[grammar](grammar)</code> statement, then this
+syntax is assumed.
 
 # Simplified representation
 
@@ -31,25 +33,26 @@ syntax):
     # cannot appear anywhere other than as the first statement.
 
     # If the grammar statement is not present, then the v0 grammar is assumed.
-    [[grammar]] v0
+    [grammar](grammar) v0
 
-    [[resource]] [path | URL]
-    [[archive]]  [path | URL]
+    [resource](resource) [path | URL]
+    [archive](archive)  [path | URL]
 
-    [[retrieve]] VARIABLE->relative/path/to/directory
+    [retrieve](retrieve) VARIABLE->relative/path/to/directory
 
-    [[config]] name
+    [config](config) name
         # Order of statements within a config IS significant (except for
         # overrides and the command statement).
-        [[set]] VARIABLE=value
-        [[add]] VARIABLE=value
-        [[override]] package/version
-        [[include]] package/version:config
-        [[command]] "echo some command to run"
+        [set](set) VARIABLE=value
+        [add](add) VARIABLE=value
+        [override](override) package/version
+        [include](include) package/version:config
+        [command](command) "echo some command to run"
     end
 
-The `package/version:config` in the `[[include]]` and `package/version` in the
-`[[override]]` above are [[package descriptors|package descriptor]].
+The `package/version:config` in the <code>[include](include)</code> and
+`package/version` in the <code>[override](override)</code> above are [package
+descriptors](package descriptor).
 
 # Comments
 

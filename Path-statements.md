@@ -1,40 +1,41 @@
 # Path statement
 
-An [[environment variable statement|environment variable statements]] that
+An [environment variable statement](environment variable statements) that
 specifies a value to be **prepended** to a `PATH`-like variable, e.g.
 `CLASSPATH` for Java.  Does not include the delimiter within the variable, just
 the component value.  There are three synonymous names for this statement:
-`[[add]]`, `[[append]]`, and `[[path]]`.  Can also be specified by the
-`--append` option on the command-line.
+<code>[add](add)</code>, <code>[append](append)</code>, and
+<code>[path](path)</code>.  Can also be specified by the `--append` option on
+the command-line.
 
 Again, despite the various names for this operation, all of them result in
 prepending the value to the variable.
 
-Component values are subject to [[expansion|variable expansion]].  If expansion
-occurs, `[[retrieve]]` statements may be activated.
+Component values are subject to [expansion](variable expansion).  If expansion
+occurs, <code>[retrieve](retrieve)</code> statements may be activated.
 
-Contrast with the `[[set]]` statement.
+Contrast with the <code>[set](set)</code> statement.
 
 At the present time, there is no way to append a value to a path variable.
 
 # Syntax
 
-In a [[package definition file]]:
+In a [package definition file](package definition file):
 
     config something
         add VARIABLE=value
     end
 
-On the [[command-line]]:
+On the [command-line](command-line):
 
     fig --append VARIABLE=value ...
 
 The value cannot be empty.
 
-Full syntax details in [[environment variable statements]], but there are
-additional value restrictions in the [[v0 grammar]]: no whitespace, semicolons,
-colons, quotes (single or double), less-than signs, greater-than signs, or pipe
-symbols are allowed in the value.
+Full syntax details in [environment variable statements](environment variable
+statements), but there are additional value restrictions in the [v0 grammar](v0
+grammar): no whitespace, semicolons, colons, quotes (single or double),
+less-than signs, greater-than signs, or pipe symbols are allowed in the value.
 
 # Use
 

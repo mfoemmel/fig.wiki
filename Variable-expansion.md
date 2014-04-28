@@ -1,8 +1,8 @@
 # Expansions in environment variables
 
-The values of `[[set]]` statements and the components of [[path statements]]
-are subject to expansion of at signs (`@`) and based upon `[[retrieve]]`
-statements.
+The values of <code>[set](set)</code> statements and the components of [path
+statements](path statements) are subject to expansion of at signs (`@`) and
+based upon <code>[retrieve](retrieve)</code> statements.
 
 Fig works under the assumption that any variable could represent a filesystem
 path, so these expansions are applied to any variable manipulated within Fig.
@@ -10,24 +10,25 @@ Environment variables inherited by Fig are not subject to this.
 
 # When expansion will occur
 
-Variable expansion only happens in [[named packages|named vs unnamed
-packages]].  Furthermore, since `[[retrieve]]` statements are only effective if
-`--update` or `--update-if-missing` are specified on the [[command-line]], you
-can get different values for variables based upon whether you're updating or
-not.  (Theoretically, this should not affect the behavior of programs that
-correctly use the effects of [[environment variables|environment variable
-statements]].)
+Variable expansion only happens in [named packages](named vs unnamed packages).
+Furthermore, since <code>[retrieve](retrieve)</code> statements are only
+effective if `--update` or `--update-if-missing` are specified on the
+[command-line](command-line), you can get different values for variables based
+upon whether you're updating or not.  (Theoretically, this should not affect
+the behavior of programs that correctly use the effects of [environment
+variables](environment variable statements).)
 
 # Preventing expansion
 
 As the author of a package, you can prevent at sign expansion by escaping the
-at sign (see below).  There is no way to prevent the `[[retrieve]]` statements
-in a package using your package from taking effect.
+at sign (see below).  There is no way to prevent the
+<code>[retrieve](retrieve)</code> statements in a package using your package
+from taking effect.
 
 # At signs
 
 First, all at signs (`@`) are replaced with the base directory of the package,
-unless escaped.  E.g., for a [[named package|named vs unnamed packages]]
+unless escaped.  E.g., for a [named package](named vs unnamed packages)
 containing
 
     config default
@@ -35,10 +36,10 @@ containing
     end
 
 the value of `VARIABLE` will have `@` replaced with a subdirectory of
-`[[$FIG_HOME|Environment-variables]]`.  You can prevent the expansion from
-happening (if, say, you need an at sign as part of the value) by escaping with
-a backslash or using [[v1 grammar quoting]].  For example, the value of
-`VARIABLE` given
+<code>[$FIG_HOME](Environment-variables)</code>.  You can prevent the expansion
+from happening (if, say, you need an at sign as part of the value) by escaping
+with a backslash or using [v1 grammar quoting](v1 grammar quoting).  For
+example, the value of `VARIABLE` given
 
     config default
         set VARIABLE=FOO\@BAR
@@ -55,7 +56,7 @@ will be "FOO@BAR".
 
 # Retrieves
 
-After at sign substitution, [[retrieves|retrieve]] are taken account.  Since a
+After at sign substitution, [retrieves](retrieve) are taken account.  Since a
 `retrieve` will change the path for a given file or directory, the variable
 needs to have the new location substituted.
 
@@ -78,8 +79,9 @@ that you need preserved.  If these statements are in effect:
 Then, `somefile` will be copied into `somedirectory/baz` and `SOMEPATH` will be
 set to "somedirectory/baz/somefile".
 
-Note also that the right hand side of the `[[retrieve]]` statement is subject
-to [[retrieve expansion]].  If we've got a [[base package]] like
+Note also that the right hand side of the <code>[retrieve](retrieve)</code>
+statement is subject to [retrieve expansion](retrieve expansion).  If we've got
+a [base package](base package) like
 
     retrieve SOMEPATH->somedirectory/[package]
     config default

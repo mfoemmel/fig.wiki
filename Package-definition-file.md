@@ -1,27 +1,31 @@
 # Package definition file
 
-The [[definition of a package|package definition]] for Fig can be done using a
-file (by default "package.fig" or "application.fig") with a [[simple
-language|statements]].  Comments consist of an octothorpe ("`#`") through end of
-line.
+The [definition of a package](package definition) for Fig can be done using a
+file (by default "package.fig" or "application.fig") with a [simple
+language](statements).  Comments consist of an octothorpe ("`#`") through end
+of line.
 
-At the top level of a file, you can put a `[[grammar]]` statement,
-[[asset|asset statements]] or `[[retrieve]]` statements and `[[config]]`
-blocks.  At this level, order of statements is not significant, with the
-exception of the `[[grammar]]` statement which, if present, must be the first
+At the top level of a file, you can put a <code>[grammar](grammar)</code>
+statement, [asset](asset statements) or <code>[retrieve](retrieve)</code>
+statements and <code>[config](config)</code> blocks.  At this level, order of
+statements is not significant, with the exception of the
+<code>[grammar](grammar)</code> statement which, if present, must be the first
 one.
 
-You need to have at least one `[[config]]` block for the package to be useable.
-The simplest file that could be referenced by anything else would look like
+You need to have at least one <code>[config](config)</code> block for the
+package to be useable.  The simplest file that could be referenced by anything
+else would look like
 
     config default
     end
 
-A `[[config]]` block can contain [[environment variable|environment variable
-statements]], `[[include]]`, `[[override]]`, and `[[command]]` statements.
-Order of statements within `[[config]]` blocks is significant, with the
-exception of `[[override]]` and `[[command]]` statements, which can appear
-anywhere in a block, in any order.
+A <code>[config](config)</code> block can contain [environment
+variable](environment variable statements), <code>[include](include)</code>,
+<code>[override](override)</code>, and <code>[command](command)</code>
+statements.  Order of statements within <code>[config](config)</code> blocks is
+significant, with the exception of <code>[override](override)</code> and
+<code>[command](command)</code> statements, which can appear anywhere in a
+block, in any order.
 
 A simple (nonsensical) example definition file that contains one of each kind
 of statement:
@@ -49,16 +53,17 @@ Note that Fig doesn't care about newlines (other than for comments), just
 whitespace.  You could take the above file and replace the newlines with space
 characters and Fig would treat it just the same.
 
-For more details see the [[v0|v0 grammar]], [[v1|v1 grammar]], and [[v2|v2
-grammar]] grammars, and individual statement descriptions.
+For more details see the [v0](v0 grammar), [v1](v1 grammar), and [v2](v2
+grammar) grammars, and individual statement descriptions.
 
 # Package contents
 
-You tell Fig what to include in your package using [[asset statements]]
-(`[[resource]]` and `[[archive]]`).  The primary difference between the two is
-that the contents of the files referenced by `[[archive]]` statements are
-extracted upon installation.  Thus, given a `package.fig` or `application.fig`
-file containing the statements
+You tell Fig what to include in your package using [asset statements](asset
+statements) (<code>[resource](resource)</code> and
+<code>[archive](archive)</code>).  The primary difference between the two is
+that the contents of the files referenced by <code>[archive](archive)</code>
+statements are extracted upon installation.  Thus, given a `package.fig` or
+`application.fig` file containing the statements
 
     archive  path/somefile.tar.gz
     resource foo/*.jar
@@ -76,8 +81,9 @@ last one written.
 
 In the current repository format, archives in a package are stored in a single
 flat directory.  This means that if the last component of the path for an
-`[[archive]]` statement or a URL for a `[[resource]]` statement are not unique,
-you will run into problems.  In a definition file containing:
+<code>[archive](archive)</code> statement or a URL for a
+<code>[resource](resource)</code> statement are not unique, you will run into
+problems.  In a definition file containing:
 
     archive  a-path/somefile.tar.gz
     archive  another-path/somefile.tar.gz
@@ -94,20 +100,22 @@ paths are fine:
 
 # Declaring dependencies
 
-You declare dependencies using `[[include]]` and `[[include-file]]` statements.
-You use `[[override]]` statements to affect your dependencies' dependencies.
+You declare dependencies using <code>[include](include)</code> and
+<code>[include-file](include-file)</code> statements.  You use
+<code>[override](override)</code> statements to affect your dependencies'
+dependencies.
 
 # Specifying runtime environment
 
-You declare the environment via [[environment variable|environment variable
-statements]] and `[[retrieve]]` statements.
+You declare the environment via [environment variable](environment variable
+statements) and <code>[retrieve](retrieve)</code> statements.
 
 # Default commands
 
-If a command to run is not given on the `fig` [[command-line]], the command in
-a `[[command]]` statement is executed.
+If a command to run is not given on the `fig` [command-line](command-line), the
+command in a <code>[command](command)</code> statement is executed.
 
 # Where to put the contents of a depended upon package
 
 If you need to get the contents of a package to a location outside of the
-repository, you use a `[[retrieve]]` statement.
+repository, you use a <code>[retrieve](retrieve)</code> statement.

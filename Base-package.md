@@ -6,13 +6,13 @@ are things like `--list-local` and `--list-remote`.)
 
 # Source
 
-The base package comes from a local [[file|package definition file]], the
-[[command-line]] or from a repository; this determines whether the package is
-[[named or not|named vs unnamed packages]].
+The base package comes from a local [file](package definition file), the
+[command-line](command-line) or from a repository; this determines whether the
+package is [named or not](named vs unnamed packages).
 
-With the exception of publishing commands, if a [[package descriptor]] is
-specified on the command-line, the base package comes from the repository and
-thus the package is "named".  E.g. if you run
+With the exception of publishing commands, if a [package descriptor](package
+descriptor) is specified on the command-line, the base package comes from the
+repository and thus the package is "named".  E.g. if you run
 
     fig foo/v1.2.3 -- echo foo
 
@@ -21,9 +21,10 @@ then the "foo" package from the repository is used as the base package,
 the current directory or not**.
 
 If publishing (`--publish` or `--publish-local` is specified on the
-[[command-line]]), then the [[package descriptor]] is the name to publish to;
-the base package comes from the filesystem or other command-line options and is
-[[unnamed|named vs unnamed packages]].
+[command-line](command-line)), then the [package descriptor](package
+descriptor) is the name to publish to; the base package comes from the
+filesystem or other command-line options and is [unnamed](named vs unnamed
+packages).
 
 # From a file
 
@@ -42,12 +43,12 @@ Similarly,
 
 creates an empty, in-memory base package.
 
-As an alternative to `package.fig`/`application.fig`, you can specify the [file](package
-definition file) the base package comes from:
+As an alternative to `package.fig`/`application.fig`, you can specify the
+[file](package definition file) the base package comes from:
 
     fig --file different.fig -- echo foo
 
-For any of these, the base package is [[unnamed|named vs unnamed packages]].
+For any of these, the base package is [unnamed](named vs unnamed packages).
 
 # From the command-line
 
@@ -61,19 +62,20 @@ will be applied after the base package is loaded.
 
 # From a descriptor
 
-You can specify a package from the repository using a [[package descriptor]]
-(as long as you aren't using `--publish` or `--publish-local`):
+You can specify a package from the repository using a [package
+descriptor](package descriptor) (as long as you aren't using `--publish` or
+`--publish-local`):
 
     fig some-package/a-version -- echo foo
 
-In this case, the base package has a [[name|named vs unnamed packages]].
+In this case, the base package has a [name](named vs unnamed packages).
 
 # Specifying the config
 
-In all the examples above, the "default" `[[config]]` will be applied.  If you
-wish to use a different `config` (or are forced to because there is no
-"default" `config` in the base package), you can specify that via `--config`
-for base packages from files:
+In all the examples above, the "default" <code>[config](config)</code> will be
+applied.  If you wish to use a different `config` (or are forced to because
+there is no "default" `config` in the base package), you can specify that via
+`--config` for base packages from files:
 
     fig --file different.fig --config non-default -- echo foo
 

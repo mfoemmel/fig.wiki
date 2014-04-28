@@ -9,9 +9,9 @@ Emits the net value of a single variable, e.g.
 
     fig --get LD_LIBRARY_PATH
 
-Since [[path variables|path statements]] are aggregate values, it can be hard
-to get at single components of them.  One trick is to suppress includes and
-select the config that manipulates the variable.  Given a package containing
+Since [path variables](path statements) are aggregate values, it can be hard to
+get at single components of them.  One trick is to suppress includes and select
+the config that manipulates the variable.  Given a package containing
 
     config something
         ...
@@ -26,7 +26,8 @@ one could get at that single value via
 # `--list-variables`
 
 This gives you the environment variables and their values that Fig
-adds/overrides from the environment variables inherited by the invoking program (e.g. shell, `cron`, etc.).
+adds/overrides from the environment variables inherited by the invoking program
+(e.g. shell, `cron`, etc.).
 
 Say you've got package A that looks like
 
@@ -61,5 +62,6 @@ including variables inherited by Fig itself, do something like this:
 # Tracing where values come from
 
 If you want to figure out where values are coming from or all possible values,
-you can add `[[--list-tree/--list-all-configs/--graphviz|Querying-Deeper]]` to
+you can add
+<code>[--list-tree/--list-all-configs/--graphviz](Querying-Deeper)</code> to
 `--list-variables`.

@@ -1,8 +1,9 @@
 # Quoting and escaping in a v1 package definition file
 
-Most values in a [[v1|v1 grammar]] or later [[package definition file]] can
-appear as unquoted, double quoted, and single quoted in ways similar to most
-Unix shells.  For example, a simple resource can appear as any one of
+Most values in a [v1](v1 grammar) or later [package definition file](package
+definition file) can appear as unquoted, double quoted, and single quoted in
+ways similar to most Unix shells.  For example, a simple resource can appear as
+any one of
 
     resource a-file.txt
     resource "a-file.txt"
@@ -21,9 +22,9 @@ side-effects.
 
 Escaping of metacharacters is done via backslashes ("\").  Escaping of a
 character that is not a metacharacter is a syntax error.  Due to the variety of
-[[expansions]], what the set of metacharacters is varies depends upon context;
-in general, at least backslash and one or both of single quote and double quote
-are considered metacharacters.
+[expansions](expansions), what the set of metacharacters is varies depends upon
+context; in general, at least backslash and one or both of single quote and
+double quote are considered metacharacters.
 
 For unquoted values, both single and double quote are considered
 metacharacters.  Context-specific metacharacters are in effect.
@@ -57,21 +58,22 @@ has a syntax error due to an incomplete escape because this is parsed as
 
 # Metacharacters by type of statement that supports a quoted value
 
-* [[Asset statements]]: There are no special metacharacters.
+* [Asset statements](Asset statements): There are no special metacharacters.
     * Unquoted, metacharacters are backslash, and single and double quotes.
     * Double quoted, metacharacters are backslash and double quotes.
     * Single quoted, metacharacters are backslash and single quotes.  This
       turns off globbing.
 
-* [[Environment variable statements]]: At sign ("@"), due to package path
-  expansion.
+* [Environment variable statements](Environment variable statements): At sign
+  ("@"), due to package path expansion.
     * Unquoted, metacharacters are backslash, at sign, and single and double
       quotes.
     * Double quoted, metacharacters are backslash, at sign, and double quotes.
     * Single quoted, metacharacters are backslash and single quotes.  No
       package expansion happens.
 
-* `[[retrieve]]`: Open square bracket "[", due to "[package]" name expansion.
+* <code>[retrieve](retrieve)</code>: Open square bracket "[", due to
+  "[package]" name expansion.
     * Unquoted, metacharacters are backslash, open square bracket, and single
       and double quotes.
     * Double quoted, metacharacters are backslash, open square bracket, and
@@ -79,7 +81,8 @@ has a syntax error due to an incomplete escape because this is parsed as
     * Single quoted, metacharacters are backslash and single quotes.  No
       "`[package]`" name happens.
 
-* `[[command]]`: At sign ("@"), due to package path expansion.
+* <code>[command](command)</code>: At sign ("@"), due to package path
+  expansion.
     * Unquoted, metacharacters are backslash, at sign, and single and double
       quotes.
     * Double quoted, metacharacters are backslash, at sign, and double quotes.
@@ -89,7 +92,9 @@ has a syntax error due to an incomplete escape because this is parsed as
 
 # Examples
 
-In the following, the interest is in syntax.  Many examples are not practical; you hopefully don't have to deal with file names consisting of a single quote character.
+In the following, the interest is in syntax.  Many examples are not practical;
+you hopefully don't have to deal with file names consisting of a single quote
+character.
 
 ## Unquoted values
 

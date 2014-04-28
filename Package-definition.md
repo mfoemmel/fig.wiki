@@ -3,21 +3,23 @@
 A package definition is the description of the contents of a package.  It can
 come from either or both of:
 
-* A published package or a [[package definition file]] (usually "package.fig"
-  or "application.fig")
-* [[Command-line]] options `--set` / `--append` / `--archive` / `--resource` /
-  `--include` / `--override`.
+* A published package or a [package definition file](package definition file)
+  (usually "package.fig" or "application.fig")
+* [Command-line](Command-line) options `--set` / `--append` / `--archive` /
+  `--resource` / `--include` / `--override`.
 
-When [[publishing]], the definition of a package can be done from either
-command-line options or a [[package definition file]], but not both.
+When [publishing](publishing), the definition of a package can be done from
+either command-line options or a [package definition file](package definition
+file), but not both.
 
 # From the command-line
 
 ## Options by themselves
 
-The command-line options create an in-memory package equivalent to a [[package
-definition file]] containing a "default" `[[config]]` with the equivalent
-statements.  For example, the command line
+The command-line options create an in-memory package equivalent to a [package
+definition file](package definition file) containing a "default"
+<code>[config](config)</code> with the equivalent statements.  For example, the
+command line
 
     fig --set TOAST=french --resource include/bacon.h --include eggs/fried ...
 
@@ -29,8 +31,8 @@ produces an in-memory package equivalent to the file
         include eggs/fried
     end
 
-As in a [[package definition file]], the order of options that go into a
-`[[config]]` block is significant, i.e.
+As in a [package definition file](package definition file), the order of
+options that go into a <code>[config](config)</code> block is significant, i.e.
 
     fig --set ROAST=french --include coffee/Ethiopian ...
 
@@ -43,11 +45,12 @@ You can see the constructed package via the
 
 ## Options combined with another package definition
 
-When not [[publishing]], you can use both command-line options and a published
-package or a [[package definition file]].  The result is a virtual package
-created from the command-line options that has an `[[include]]` of the other
-package as the first statement in the `[[config]]` block.  Assuming that
-there's a "package.fig" file in the current directory, running
+When not [publishing](publishing), you can use both command-line options and a
+published package or a [package definition file](package definition file).  The
+result is a virtual package created from the command-line options that has an
+<code>[include](include)</code> of the other package as the first statement in
+the <code>[config](config)</code> block.  Assuming that there's a "package.fig"
+file in the current directory, running
 
     fig --set PASTA=rigatoni ...
 

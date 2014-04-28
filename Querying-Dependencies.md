@@ -30,5 +30,6 @@ However, if stdout is not connected to a terminal:
 # Tracing where dependencies come from
 
 If you want to figure out where dependencies are coming from or all possible
-dependencies, you can add `[[--list-tree/--list-all-configs/--graphviz|Querying-Deeper]]`
-to `--list-dependencies`.
+dependencies, you can add
+<code>[--list-tree/--list-all-configs/--graphviz](Querying-Deeper)</code> to
+`--list-dependencies`.

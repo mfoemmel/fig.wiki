@@ -59,14 +59,16 @@ Standard options (represented as "`[...]`" above):
         [--suppress-warning-include-statement-missing-version]
         [--suppress-warning-unused-retrieve]
 
-A `DESCRIPTOR` is a [[package descriptor]].
+A `DESCRIPTOR` is a [package descriptor](package descriptor).
 
-Almost all operations involve a [[base package]].  Where the [[base package]]
-comes from is determined by whether a [[descriptor|package descriptor]] is
-specified and whether a [[publish action|publishing]] is invoked.
+Almost all operations involve a [base package](base package).  Where the [base
+package](base package) comes from is determined by whether a
+[descriptor](package descriptor) is specified and whether a [publish
+action](publishing) is invoked.
 
-Pay attention to [[quoting and escaping|command-line quoting]]; values on the
-command-line are interpreted close to the way that the [[v1 grammar]] does.
+Pay attention to [quoting and escaping](command-line quoting); values on the
+command-line are interpreted close to the way that the [v1 grammar](v1 grammar)
+does.
 
 # Options by type
 
@@ -78,17 +80,17 @@ command-line are interpreted close to the way that the [[v1 grammar]] does.
     -v, --version                    print Fig version
         --version-plain              print Fig version without embellishment (no newline)
 
-## [[Repository information|querying]]
+## [Repository information](querying)
 
         --list-local, --list         list packages in $FIG_HOME
         --list-remote                list packages in remote repo
 
-## [[Package information|querying]]
+## [Package information](querying)
 
     -g, --get VARIABLE               print value of environment variable VARIABLE
         --list-configs               list configurations
-        --[[list-dependencies|Querying Dependencies]]          list package dependencies, recursively
-        --[[list-variables|Querying Variables]]             list all variables defined/used by package and its dependencies
+        --[list-dependencies](Querying Dependencies)          list package dependencies, recursively
+        --[list-variables](Querying Variables)             list all variables defined/used by package and its dependencies
         --list-tree                  for listings, output a tree instead of a list
         --graphviz                   for listings, output DOT (http://graphviz.org/content/dot-language)
         --list-all-configs           for listings, follow all configurations of the base package
@@ -100,7 +102,7 @@ command-line are interpreted close to the way that the [[v1 grammar]] does.
         --dump-package-definition-for-command-line
                                      emit the synthetic package for the other options (--set/--archive/etc.)
 
-## [[Package/configuration specification|package definition]]
+## [Package/configuration specification](package definition)
 
     -c, --config CONFIG              apply configuration CONFIG, default is "default"
         --file FILE                  read package definition FILE. Use '-' for stdin. See also --no-file
@@ -109,10 +111,12 @@ command-line are interpreted close to the way that the [[v1 grammar]] does.
         --suppress-cross-package-includes
                                      don't process includes of configs from other packages
 
-The following are equivalent to the statements by the same name in a [[package
-definition file]]: `[[append]]`, `[[set]]`, `[[include]]`, `[[include-file]]`,
-`[[override]]`, `[[archive]]`, and `[[resource]]`.  See also [[package
-definition]].
+The following are equivalent to the statements by the same name in a [package
+definition file](package definition file): <code>[append](append)</code>,
+<code>[set](set)</code>, <code>[include](include)</code>,
+<code>[include-file](include-file)</code>, <code>[override](override)</code>,
+<code>[archive](archive)</code>, and <code>[resource](resource)</code>.  See
+also [package definition](package definition).
 
     -p, --append VARIABLE=VALUE      append (actually, prepend) VALUE to PATH-like environment variable VARIABLE
     -s, --set VARIABLE=VALUE         set environment variable VARIABLE to VALUE
@@ -124,7 +128,8 @@ definition]].
 
 Note that the order of these options statements is significant in the same way
 that they would be if their statement equivalents were to go into a
-`[[config]]` block in a [[package definition file]].  Thus, running
+<code>[config](config)</code> block in a [package definition file](package
+definition file).  Thus, running
 
     fig --set FOO=BAR --include package/version:config ...
 
@@ -132,9 +137,9 @@ is significantly different than running
 
     fig --include package/version:config --set FOO=BAR ...
 
-Also, pay attention to [[quoting and escaping rules|command-line quoting]].
+Also, pay attention to [quoting and escaping rules](command-line quoting).
 
-## [[Publishing|publishing]]
+## [Publishing](publishing)
 
         --publish                    install package in $FIG_HOME and in remote repo
         --publish-local              install package only in $FIG_HOME
@@ -142,7 +147,7 @@ Also, pay attention to [[quoting and escaping rules|command-line quoting]].
         --suppress-vcs-comments-in-published-packages
                                      don't attempt to identify version control information when publishing
 
-## [[Running commands|runtime use]]
+## [Running commands](runtime use)
 
         --run-command-statement      run the command in even in package definition file (i.e. no descriptor)
         --                           end of Fig options; anything after this is used as a command to run
@@ -150,13 +155,14 @@ Also, pay attention to [[quoting and escaping rules|command-line quoting]].
                                      "command" statement in a "config" block.
 
 Note that the values after `--` and `--command-extra-args` are subject to
-[[quoting and escaping|command-line quoting]].
+[quoting and escaping](command-line quoting).
 
-*Warning*: if the [[package definition]] uses the [[v1 grammar]] or later, then
-the use of `--command-extra-args` will force the `[[command]]` statement to not
-use the shell, even if the `[[command]]` statement has only one component.
+*Warning*: if the [package definition](package definition) uses the [v1
+grammar](v1 grammar) or later, then the use of `--command-extra-args` will
+force the <code>[command](command)</code> statement to not use the shell, even
+if the <code>[command](command)</code> statement has only one component.
 
-## [[Repository maintenance|installing and updating]]
+## [Repository maintenance](installing and updating)
 
     -u, --update                     check remote repo for updates, download to $FIG_HOME and process retrieves
     -m, --update-if-missing          check remote repo for updates only if package missing from $FIG_HOME
@@ -178,12 +184,12 @@ use the shell, even if the `[[command]]` statement has only one component.
         --suppress-warning-unused-retrieve
                                      don't complain about a retrieve statement that isn't used
 
-## [[Fig Configuration|Configuration]]
+## [Fig Configuration](Configuration)
 
         --figrc PATH                 add PATH to configuration used for Fig
         --no-figrc                   ignore ~/.figrc
 
-# Options affected by [[environment variables]]
+# Options affected by [environment variables](environment variables)
 
 ## `--list-remote`
 
@@ -195,4 +201,4 @@ variable.
 ## `--login`
 
 By default, FTP URLs are accessed anonymously.  If you need to
-[[authenticate|remote authentication]], use this option.
+[authenticate](remote authentication), use this option.

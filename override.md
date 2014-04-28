@@ -1,22 +1,23 @@
 # `override`
 
-Resolves package version conflicts in [[included|include]] packages.
+Resolves package version conflicts in [included](include) packages.
 
-Say you've got a "base-dependency" package.  Then, in the [[package definition
-file]] for "middle-dependency-a" you have
+Say you've got a "base-dependency" package.  Then, in the [package definition
+file](package definition file) for "middle-dependency-a" you have
 
     config default
         include base-dependency/1.2.3
     end
 
-And in the [[package definition file]] for "middle-dependency-b" you have
+And in the [package definition file](package definition file) for
+"middle-dependency-b" you have
 
     config default
         include base-dependency/3.2.1
     end
 
-Finally, in the [[package definition file]] for the package you're working on
-you've got
+Finally, in the [package definition file](package definition file) for the
+package you're working on you've got
 
     config default
         include middle-dependency-a
@@ -39,9 +40,11 @@ config
         override package/version
     end
 
-The `package/version` is specified as a [[package descriptor]] where config
-portion is not allowed.  No quoting or escaping of the descriptor is allowed.
+The `package/version` is specified as a [package descriptor](package
+descriptor) where config portion is not allowed.  No quoting or escaping of the
+descriptor is allowed.
 
-Can also be specified on the [[command-line]] via the `--override` option.
+Can also be specified on the [command-line](command-line) via the `--override`
+option.
 
-There is no difference in syntax between [[grammar versions|statements]].
+There is no difference in syntax between [grammar versions](statements).

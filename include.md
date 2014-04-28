@@ -9,12 +9,13 @@ dependencies.
         include package-descriptor
     end
 
-Where `package-descriptor` is a [[package descriptor]].  No quoting or escaping
-of the descriptor is allowed.
+Where `package-descriptor` is a [package descriptor](package descriptor).  No
+quoting or escaping of the descriptor is allowed.
 
-Can also be specified on the [[command-line]] via the `--include` option.
+Can also be specified on the [command-line](command-line) via the `--include`
+option.
 
-There is no difference in syntax between [[grammar versions|statements]].
+There is no difference in syntax between [grammar versions](statements).
 
 # Pull one configuration into another
 
@@ -43,7 +44,8 @@ specify a configuration in the other package.
 
 Note that the configuration from the other package will be incorporated into
 the including configuration as above; if no configuration is specified in the
-[[package descriptor]], a configuration named "default" will be looked for.
+[package descriptor](package descriptor), a configuration named "default" will
+be looked for.
 
 Version conflicts of included packages by included packages can be resolved by
-`[[override]]` statements.
+<code>[override](override)</code> statements.

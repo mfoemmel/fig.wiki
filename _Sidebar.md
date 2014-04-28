@@ -1,23 +1,23 @@
-# [[Fig|Home]]
+# [Fig](Home)
 
-* [[Command line]]
+* [Command line](Command line)
 * Terminology
-    * [[Base Package|base package]]
-    * [[Named vs Unnamed Packages]]
-    * [[Package Descriptor]]
-    * [[Package Definition]]
+    * [Base Package](base package)
+    * [Named vs Unnamed Packages](Named vs Unnamed Packages)
+    * [Package Descriptor](Package Descriptor)
+    * [Package Definition](Package Definition)
 * Setup
-    * [[Environment variables]]
-    * [[Configuration]]
-    * [[Remote authentication]]
-* [[Usage]]
-    * [[Package definition files|Package definition file]]
-    * [[Publishing]]
-    * [[Installing/Updating|installing and updating]]
-    * [[Runtime use|runtime use]]
-    * [[Querying|querying]]
-    * [[Creating a tarball]]
-* [[Statements/Grammar|Statements]]
+    * [Environment variables](Environment variables)
+    * [Configuration](Configuration)
+    * [Remote authentication](Remote authentication)
+* [Usage](Usage)
+    * [Package definition files](Package definition file)
+    * [Publishing](Publishing)
+    * [Installing/Updating](installing and updating)
+    * [Runtime use](runtime use)
+    * [Querying](querying)
+    * [Creating a tarball](Creating a tarball)
+* [Statements/Grammar](Statements)
     * <code>[add](add)</code>
     * <code>[append](append)</code>
     * <code>[archive](archive)</code>
@@ -31,9 +31,9 @@
     * <code>[resource](resource)</code>
     * <code>[retrieve](retrieve)</code>
     * <code>[set](set)</code>
-* [[Expansions]]
-* [[Examples]]
-* [[Conventions]]
-* [[Fig versus Maven]]
-* [[Installation and Development]]
-* [[Community]]
+* [Expansions](Expansions)
+* [Examples](Examples)
+* [Conventions](Conventions)
+* [Fig versus Maven](Fig versus Maven)
+* [Installation and Development](Installation and Development)
+* [Community](Community)

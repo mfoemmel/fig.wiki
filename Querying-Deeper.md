@@ -2,18 +2,18 @@
 
 If you've got a long chain of dependencies of packages, it can be challenging
 to figure out where a particular setting came from.  You can get more detail
-from both `[[--list-dependencies|Querying-Dependencies]]` and
-`[[--list-variables|Querying-Variables]]` by adding these options.
+from both <code>[--list-dependencies](Querying-Dependencies)</code> and
+<code>[--list-variables](Querying-Variables)</code> by adding these options.
 
 # `--list-all-configs`, a.k.a. "What's everything I can possibly get?"
 
 Unlike the default behavior which will only look at a single base
 configuration, this option will cause Fig to follow all of the dependencies
-using all the configurations in the [[base package]].  This will not follow all
-configurations in all depended upon packages, only the ones reachable by one of
-the configurations in the [[base package]].
+using all the configurations in the [base package](base package).  This will
+not follow all configurations in all depended upon packages, only the ones
+reachable by one of the configurations in the [base package](base package).
 
-For a simple [[base package]] like
+For a simple [base package](base package) like
 
     config default
         set FOO=bing
@@ -52,8 +52,8 @@ i.e. all of the variables that can be set via any dependency path starting with
 a configuration in the base package.  You only get variable names and not
 values because walking a single path through all dependencies cannot be done.
 
-Similarly, using `fig --list-dependencies --list-all-configs` with a [[base
-package]] containing
+Similarly, using `fig --list-dependencies --list-all-configs` with a [base
+package](base package) containing
 
     config default
         include foo/1.2.3

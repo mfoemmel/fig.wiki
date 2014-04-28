@@ -30,16 +30,16 @@ handle on the things that you want, e.g.
 This has to be the case all the way up the dependency chain; your dependencies'
 dependencies' dependencies need to give you these hooks.
 
-You can use `[[--list-dependencies|Querying-Dependencies]]` to find everything
-you depend upon.
+You can use <code>[--list-dependencies](Querying-Dependencies)</code> to find
+everything you depend upon.
 
 # Requirements for your base package
 
-In your [[base package]], you need to one, declare your dependencies, and two,
-tell Fig where to put files.
+In your [base package](base package), you need to one, declare your
+dependencies, and two, tell Fig where to put files.
 
-There's nothing unusual about the former; you just use `[[include]]`
-statements.
+There's nothing unusual about the former; you just use
+<code>[include](include)</code> statements.
 
     config default
         include dependency-one/whatever-version
@@ -48,19 +48,20 @@ statements.
     end
 
 Specifying where to put files requires a bit of planning.  You also need to
-understand how [[retrieve|retrieve expansion]] and [[variable|variable
-expansion]] expansions work.
+understand how [retrieve](retrieve expansion) and [variable](variable
+expansion) expansions work.
 
 Since you're going to be doing everything else outside of Fig, you don't need
-to use any features other than `[[include]]` and `[[retrieve]]` statements.
-(Well, you'll need a "default" `[[config]]` block to put the includes in.)
+to use any features other than <code>[include](include)</code> and
+<code>[retrieve](retrieve)</code> statements.  (Well, you'll need a "default"
+<code>[config](config)</code> block to put the includes in.)
 
 ## When life is peaches and cream
 
 In a simple world where you know there are no conflicting file names, you can
-just give a flat layout in your `[[retrieve]]` statements.  One common case is
-for systems that consist of scripts for Java programs that should be in the
-`PATH` with jar files that should be in `CLASSPATH`.
+just give a flat layout in your <code>[retrieve](retrieve)</code> statements.
+One common case is for systems that consist of scripts for Java programs that
+should be in the `PATH` with jar files that should be in `CLASSPATH`.
 
     retrieve PATH->bin
     retrieve CLASSPATH->lib/jars
@@ -86,8 +87,8 @@ variables:
 
 When you've got dependencies that can have files containing the same names, you
 need to figure out how you're going to break out your directory structure.
-(You need to understand [[retrieve expansion]] in order to understand the
-"`[package]`" usage in the examples below.)
+(You need to understand [retrieve expansion](retrieve expansion) in order to
+understand the "`[package]`" usage in the examples below.)
 
 ### Isolated packages
 
@@ -109,7 +110,8 @@ to the correct file within a package.
             lib/
         ...
 
-To get this to happen, define your [[base package]] something like this:
+To get this to happen, define your [base package](base package) something like
+this:
 
     retrieve PATH->packages/[package]/bin
     retrieve CLASSPATH->packages/[package]/jars
@@ -135,7 +137,8 @@ out under those.  Say you want a file layout like
         dependency-b/
         ...
 
-You can get this sort of thing with a [[base package]] that looks like:
+You can get this sort of thing with a [base package](base package) that looks
+like:
 
     retrieve PATH->bin
     retrieve CLASSPATH->jars/[package]
@@ -164,10 +167,10 @@ with the issue that Fig only works based upon the current directory.
 
 Since you're stepping outside the bounds of Fig's runtime, you need to take
 care of the environment yourself.  You had to specify variables for your
-`[[retrieve]]` statements, so you've got a good start on identifying what you
-need to set up.  One thing to watch out for is variables using [[sub-path
-preservation|variable expansion]], i.e. they've put "`//`" into their values.
-For example, if one of your dependencies does something like
+<code>[retrieve](retrieve)</code> statements, so you've got a good start on
+identifying what you need to set up.  One thing to watch out for is variables
+using [sub-path preservation](variable expansion), i.e. they've put "`//`" into
+their values.  For example, if one of your dependencies does something like
 
     # This will do a recursive search for jar files.
     resource jars/**/*.jar
@@ -184,11 +187,11 @@ For example, if one of your dependencies does something like
 then you're not going to have a single directory containing all the jar files
 from that package.
 
-Unfortunately, your `[[retrieve]]` statements may not cover all the variables
-you need; a package may define any number of environment variables not related
-to files.  You need to ensure that those are set up at run time.  To make sure
-that you've covered everything, you probably want to use
-`[[--list-variables|Querying-Variables]]` (potentially with the
-`[[--list-tree|Querying-Deeper]]` option as well).
+Unfortunately, your <code>[retrieve](retrieve)</code> statements may not cover
+all the variables you need; a package may define any number of environment
+variables not related to files.  You need to ensure that those are set up at
+run time.  To make sure that you've covered everything, you probably want to
+use <code>[--list-variables](Querying-Variables)</code> (potentially with the
+<code>[--list-tree](Querying-Deeper)</code> option as well).
 
     fig --list-variables --list-tree
