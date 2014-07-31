@@ -33,21 +33,21 @@ syntax):
     # cannot appear anywhere other than as the first statement.
 
     # If the grammar statement is not present, then the v0 grammar is assumed.
-    [grammar](grammar) v0
+    grammar v0
 
-    [resource](resource) [path | URL]
-    [archive](archive)  [path | URL]
+    resource [path | URL]
+    archive  [path | URL]
 
-    [retrieve](retrieve) VARIABLE->relative/path/to/directory
+    retrieve VARIABLE->relative/path/to/directory
 
-    [config](config) name
+    config name
         # Order of statements within a config IS significant (except for
         # overrides and the command statement).
-        [set](set) VARIABLE=value
-        [add](add) VARIABLE=value
-        [override](override) package/version
-        [include](include) package/version:config
-        [command](command) "echo some command to run"
+        set VARIABLE=value
+        add VARIABLE=value
+        override package/version
+        include package/version:config
+        command "echo some command to run"
     end
 
 The `package/version:config` in the <code>[include](include)</code> and
@@ -57,7 +57,7 @@ descriptors](package descriptor).
 # Comments
 
 In v0, comments are *anything* between an octothorpe ("#") and newline.  There
-is no way to include an octothorpe in any value, include via escaping.  Thus,
+is no way to include an octothorpe in any value, including via escaping.  Thus,
 the following is syntactically invalid:
 
     grammar v0
