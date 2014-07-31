@@ -21,16 +21,14 @@ allowed.
 
 In a [package definition file](package definition file):
 
-<code>
-config name <br>
-&nbsp;&nbsp;&nbsp;&nbsp;[override](override) … <br>
-&nbsp;&nbsp;&nbsp;&nbsp;[set](set) … <br>
-&nbsp;&nbsp;&nbsp;&nbsp;[add](add) … <br>
-&nbsp;&nbsp;&nbsp;&nbsp;[include](include) … <br>
-&nbsp;&nbsp;&nbsp;&nbsp;[include-file](include-file) ...    # With the [v2 grammar](v2 grammar). <br>
-&nbsp;&nbsp;&nbsp;&nbsp;[command](command) … <br>
-end
-</code>
+<code>config name</code><br>
+<code>&nbsp;&nbsp;&nbsp;&nbsp;[override](override) …</code><br>
+<code>&nbsp;&nbsp;&nbsp;&nbsp;[set](set) …</code><br>
+<code>&nbsp;&nbsp;&nbsp;&nbsp;[add](add) …</code><br>
+<code>&nbsp;&nbsp;&nbsp;&nbsp;[include](include) …</code><br>
+<code>&nbsp;&nbsp;&nbsp;&nbsp;[include-file](include-file) …    # With the [v2 grammar](v2 grammar).</code><br>
+<code>&nbsp;&nbsp;&nbsp;&nbsp;[command](command) …</code><br>
+<code>end</code><br>
 
 The name of a `config` block may only consist of alphanumerics, underscore,
 hyphen, and period, as described in [package descriptor](package descriptor),
