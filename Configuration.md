@@ -11,7 +11,8 @@ override any value in a lower-priority file.
 At present, there are three files that Fig looks at.  They are, in order from
 highest to lowest priority, the value of the `--figrc` option, `~/.figrc`, and
 in `_meta/figrc` in the repository, i.e. `$FIG_REMOTE_URL/_meta/figrc`.  You
-can suppress use of `~/.figrc` via the `--no-figrc` command-line option.
+can suppress use of `~/.figrc` via the `--no-figrc` command-line option and the
+use of `$FIG_REMOTE_URL/_meta/figrc` via the `--no-remote-figrc` option.
 
 # Configuration values
 

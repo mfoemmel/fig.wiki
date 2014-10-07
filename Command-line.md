@@ -53,7 +53,7 @@ Standard options (represented as "`[...]`" above):
         [-l | --login]
 
         [--log-level LEVEL] [--log-config PATH]
-        [--figrc PATH]      [--no-figrc]
+        [--figrc PATH]      [--no-figrc] [--no-remote-figrc]
 
         [--suppress-vcs-comments-in-published-packages]
         [--suppress-warning-include-statement-missing-version]
@@ -188,6 +188,7 @@ if the <code>[command](command)</code> statement has only one component.
 
         --figrc PATH                 add PATH to configuration used for Fig
         --no-figrc                   ignore ~/.figrc
+        --no-remote-figrc            ignore $FIG_REMOTE_URL/_meta/figrc
 
 # Options affected by [environment variables](environment variables)
 
