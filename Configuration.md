@@ -40,15 +40,19 @@ specifying the `--suppress-warning-include-statement-missing-version`
 [command-line](command-line) option all the time, you could have the following
 in `~/.figrc`:
 
-    `{
+    ```JSON
+    {
         "suppress warnings": ["include statement missing version"]
-    }`
+    }
+    ```
 
 ## "url whitelist"
 
 A string or array of strings of base URLs to allow in [asset statements](asset
 statements).
 
-    `{
+    ```JSON
+    {
         "url whitelist": ["http://host1/whatever", "ftp://yadda/"]
-    }`
+    }
+    ```
