@@ -37,7 +37,7 @@ file), even if you're only going to use the command-line.
 If all you need is a default configuration with a few files and environment
 variables, you can do it entirely from the command-line:
 
-    fig --publish some-package/some-version --append 'CLASSPATH=@/stuff.jar' --resource stuff.jar --include junit/4.1 --include jetlang/0.2.7
+    fig --publish some-package/some-version --add 'CLASSPATH=@/stuff.jar' --resource stuff.jar --include junit/4.1 --include jetlang/0.2.7
 
 This is equivalent to a [package definition file](package definition file)
 containing
@@ -50,11 +50,11 @@ containing
     end
 
 The following options are equivalent to the statements by the same name:
-`--append`, `--set`, `--include`, `--override`, `--archive`, and `--resource`.
-Just as with the statements in a [package definition file](package definition
-file), the order of `--archive`, `--resource`, and `--override` options is not
-significant, but the order of `--append`, `--set`, and `--include` options is.
-So the result of running
+`--add`, `--append`, `--set`, `--include`, `--override`, `--archive`, and
+`--resource`.  Just as with the statements in a [package definition
+file](package definition file), the order of `--archive`, `--resource`, and
+`--override` options is not significant, but the order of `--add`, `--append`,
+`--set`, and `--include` options is.  So the result of running
 
     fig --publish package/version --set FOO=BAR --include thingy/v2.3
 
@@ -106,11 +106,11 @@ A bundling of [log4cplus](http://log4cplus.sourceforge.net/).
     resource log4cplus-1.0.4.1-rc2/package/**/*
 
     config default
-        append INCLUDEPATH=@/log4cplus-1.0.4.1-rc2/package/include//log4cplus/
-        append LIBPATH=@/log4cplus-1.0.4.1-rc2/package/lib/liblog4cplus-1.0.so.4.0.0
-        append LIBPATH=@/log4cplus-1.0.4.1-rc2/package/lib/liblog4cplus-1.0.so.4
-        append LIBPATH=@/log4cplus-1.0.4.1-rc2/package/lib/liblog4cplus.so
-        append LIBPATH=@/log4cplus-1.0.4.1-rc2/package/lib/liblog4cplus.a
+        add INCLUDEPATH=@/log4cplus-1.0.4.1-rc2/package/include//log4cplus/
+        add LIBPATH=@/log4cplus-1.0.4.1-rc2/package/lib/liblog4cplus-1.0.so.4.0.0
+        add LIBPATH=@/log4cplus-1.0.4.1-rc2/package/lib/liblog4cplus-1.0.so.4
+        add LIBPATH=@/log4cplus-1.0.4.1-rc2/package/lib/liblog4cplus.so
+        add LIBPATH=@/log4cplus-1.0.4.1-rc2/package/lib/liblog4cplus.a
     end
 
 ## Bundled application

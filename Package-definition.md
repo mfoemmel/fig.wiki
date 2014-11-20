@@ -5,7 +5,7 @@ come from either or both of:
 
 * A published package or a [package definition file](package definition file)
   (usually "package.fig" or "application.fig")
-* [Command-line](Command-line) options `--set` / `--append` / `--archive` /
+* [Command-line](Command-line) options `--set` / `--add` / `--archive` /
   `--resource` / `--include` / `--override`.
 
 When [publishing](publishing), the definition of a package can be done from

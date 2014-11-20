@@ -52,7 +52,7 @@ e.g.
 
 
 
-# `--set`/`--append`
+# `--set`/`--add`/`--append`
 
 The values are parsed identically to the syntax of their [equivalent
 statements](environment variable statements) with the exception that an

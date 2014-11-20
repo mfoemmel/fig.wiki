@@ -43,5 +43,5 @@ grammar) grammars.  The [v2 grammar](v2 grammar) allows
 
 There is no representation of this statement type on the
 [command-line](command-line), but all values specified by
-`--set`/`--append`/`--include`/`--include-file`/`--override` options are put
-into an in-memory default configuration.
+`--set`/`--add`/`--include`/`--include-file`/`--override` options are put into
+an in-memory default configuration.

@@ -5,7 +5,7 @@ specifies a value to be **prepended** to a `PATH`-like variable, e.g.
 `CLASSPATH` for Java.  Does not include the delimiter within the variable, just
 the component value.  There are three synonymous names for this statement:
 <code>[add](add)</code>, <code>[append](append)</code>, and
-<code>[path](path)</code>.  Can also be specified by the `--append` option on
+<code>[path](path)</code>.  Can also be specified by the `--add` option on
 the command-line.
 
 Again, despite the various names for this operation, all of them result in
@@ -28,7 +28,7 @@ In a [package definition file](package definition file):
 
 On the [command-line](command-line):
 
-    fig --append VARIABLE=value ...
+    fig --add VARIABLE=value ...
 
 The value cannot be empty.
 

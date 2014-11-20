@@ -53,11 +53,11 @@ For any of these, the base package is [unnamed](named vs unnamed packages).
 # From the command-line
 
 If you are publishing (`--publish` or `--publish-local`), you can use `--set`,
-`--append`, `--override`, `--include`, `--archive`, and `--resource` to define
-the base package.
+`--add`, `--override`, `--include`, `--archive`, and `--resource` to define the
+base package.
 
 If you are not publishing, the base package will come from a file or a
-descriptor, but the `--set`, `--append`, `--include`, and `--override` options
+descriptor, but the `--set`, `--add`, `--include`, and `--override` options
 will be applied after the base package is loaded.
 
 # From a descriptor
