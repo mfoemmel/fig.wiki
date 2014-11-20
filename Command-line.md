@@ -2,29 +2,29 @@
 
 Running under Fig:
 
-  fig [...] [DESCRIPTOR] [-- COMMAND]
-  fig [...] [DESCRIPTOR] --command-extra-args VALUES
-  fig [...] [DESCRIPTOR] --run-command-statement
+    fig [...] [DESCRIPTOR] [-- COMMAND]
+    fig [...] [DESCRIPTOR] --command-extra-args VALUES
+    fig [...] [DESCRIPTOR] --run-command-statement
 
 Publishing packages:
 
-  fig {--publish | --publish-local} [--force] DESCRIPTOR [...]
+    fig {--publish | --publish-local} [--force] DESCRIPTOR [...]
 
 Local repository maintenance:
 
-  fig --clean DESCRIPTOR [...]
+    fig --clean DESCRIPTOR [...]
 
 Querying:
 
-  fig {--list-local | --list-remote}                                      [...]
-  fig {-g | --get} VARIABLE                                  [DESCRIPTOR] [...]
-  fig --list-dependencies [...list options...]               [DESCRIPTOR] [...]
-  fig --list-variables    [...list options...]               [DESCRIPTOR] [...]
-  fig --list-configs                                         [DESCRIPTOR] [...]
-  fig --source-package FILE                                  [DESCRIPTOR] [...]
-  fig {-T | --dump-package-definition-text}                  [DESCRIPTOR] [...]
-  fig --dump-package-definition-parsed                       [DESCRIPTOR] [...]
-  fig --dump-package-definition-for-command-line             [DESCRIPTOR] [...]
+    fig {--list-local | --list-remote}                                      [...]
+    fig {-g | --get} VARIABLE                                  [DESCRIPTOR] [...]
+    fig --list-dependencies [...list options...]               [DESCRIPTOR] [...]
+    fig --list-variables    [...list options...]               [DESCRIPTOR] [...]
+    fig --list-configs                                         [DESCRIPTOR] [...]
+    fig --source-package FILE                                  [DESCRIPTOR] [...]
+    fig {-T | --dump-package-definition-text}                  [DESCRIPTOR] [...]
+    fig --dump-package-definition-parsed                       [DESCRIPTOR] [...]
+    fig --dump-package-definition-for-command-line             [DESCRIPTOR] [...]
 
 List options (represented as "[...list options...]" above):
 
@@ -62,10 +62,10 @@ Standard options (represented as "`[...]`" above):
 
 Information:
 
-  fig --help
-  fig --help-long
-  fig --options
-  fig {-v | --version | --version-plain}
+    fig --help
+    fig --help-long
+    fig --options
+    fig {-v | --version | --version-plain}
 
 A `DESCRIPTOR` is a [package descriptor](package descriptor).
 
