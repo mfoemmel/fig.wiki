@@ -1,63 +1,71 @@
 # Command-line Usage
 
-    fig [...] [DESCRIPTOR] [-- COMMAND]
-    fig [...] [DESCRIPTOR] --command-extra-args VALUES
-    fig [...] [DESCRIPTOR] --run-command-statement
+Running under Fig:
 
-    fig {--publish | --publish-local} DESCRIPTOR
-        [--resource       PATH]
-        [--archive        PATH]
-        [--force]
-        [...]
+  fig [...] [DESCRIPTOR] [-- COMMAND]
+  fig [...] [DESCRIPTOR] --command-extra-args VALUES
+  fig [...] [DESCRIPTOR] --run-command-statement
 
-    fig {--list-local | --list-remote}                                      [...]
-    fig {-g | --get} VARIABLE                                  [DESCRIPTOR] [...]
-    fig --list-dependencies [...list options...]               [DESCRIPTOR] [...]
-    fig --list-variables    [...list options...]               [DESCRIPTOR] [...]
-    fig --list-configs                                         [DESCRIPTOR] [...]
-    fig --source-package FILE                                  [DESCRIPTOR] [...]
-    fig {-T | --dump-package-definition-text}                  [DESCRIPTOR] [...]
-    fig --dump-package-definition-parsed                       [DESCRIPTOR] [...]
-    fig --dump-package-definition-for-command-line             [DESCRIPTOR] [...]
+Publishing packages:
 
-    fig --clean DESCRIPTOR [...]
+  fig {--publish | --publish-local} [--force] DESCRIPTOR [...]
 
-    fig --help
-    fig --help-long
-    fig --options
-    fig {-v | --version | --version-plain}
+Local repository maintenance:
+
+  fig --clean DESCRIPTOR [...]
+
+Querying:
+
+  fig {--list-local | --list-remote}                                      [...]
+  fig {-g | --get} VARIABLE                                  [DESCRIPTOR] [...]
+  fig --list-dependencies [...list options...]               [DESCRIPTOR] [...]
+  fig --list-variables    [...list options...]               [DESCRIPTOR] [...]
+  fig --list-configs                                         [DESCRIPTOR] [...]
+  fig --source-package FILE                                  [DESCRIPTOR] [...]
+  fig {-T | --dump-package-definition-text}                  [DESCRIPTOR] [...]
+  fig --dump-package-definition-parsed                       [DESCRIPTOR] [...]
+  fig --dump-package-definition-for-command-line             [DESCRIPTOR] [...]
 
 List options (represented as "[...list options...]" above):
 
-        [--list-tree | --graphviz]
-        [--list-all-configs]
+      [--list-tree | --graphviz]
+      [--list-all-configs]
 
 Standard options (represented as "`[...]`" above):
 
-        [-u | --update | -m | --update-if-missing]
-        --update-lock-response {wait | fail | ignore}
+      [-u | --update | -m | --update-if-missing]
+      --update-lock-response {wait | fail | ignore}
 
-        [{-s | --set}    VARIABLE=VALUE]
-        [{-p | --append} VARIABLE=VALUE]
+      [{-s | --set}            VARIABLE=VALUE]
+      [{-p | --add | --append} VARIABLE=VALUE]
 
-        [{-i | --include} DESCRIPTOR]
-        [--include-file   PATH:CONFIG]
-        [--override       DESCRIPTOR]
+      [--resource       PATH]
+      [--archive        PATH]
+      [{-i | --include} DESCRIPTOR]
+      [--include-file   PATH:CONFIG]
+      [--override       DESCRIPTOR]
 
-        [-R | --suppress-retrieves] [--suppress-cleanup-of-retrieves]
-        [--suppress-all-includes] [--suppress-cross-package-includes]
+      [-R | --suppress-retrieves] [--suppress-cleanup-of-retrieves]
+      [--suppress-all-includes] [--suppress-cross-package-includes]
 
-        [--file PATH] [--no-file]
-        [{-c | --config} CONFIG]
+      [--file PATH] [--no-file]
+      [{-c | --config} CONFIG]
 
-        [-l | --login]
+      [-l | --login]
 
-        [--log-level LEVEL] [--log-config PATH]
-        [--figrc PATH]      [--no-figrc] [--no-remote-figrc]
+      [--log-level LEVEL] [--log-config PATH | --log-to-stdout]
+      [--figrc PATH]      [--no-figrc] [--no-remote-figrc]
 
-        [--suppress-vcs-comments-in-published-packages]
-        [--suppress-warning-include-statement-missing-version]
-        [--suppress-warning-unused-retrieve]
+      [--suppress-vcs-comments-in-published-packages]
+      [--suppress-warning-include-statement-missing-version]
+      [--suppress-warning-unused-retrieve]
+
+Information:
+
+  fig --help
+  fig --help-long
+  fig --options
+  fig {-v | --version | --version-plain}
 
 A `DESCRIPTOR` is a [package descriptor](package descriptor).
 
@@ -83,14 +91,14 @@ does.
 ## [Repository information](querying)
 
         --list-local, --list         list packages in $FIG_HOME
-        --list-remote                list packages in remote repo
+        --list-remote                list packages in remote repository
 
 ## [Package information](querying)
 
     -g, --get VARIABLE               print value of environment variable VARIABLE
         --list-configs               list configurations
-        --[list-dependencies](Querying Dependencies)          list package dependencies, recursively
-        --[list-variables](Querying Variables)             list all variables defined/used by package and its dependencies
+        --list-dependencies          list package dependencies, recursively
+        --list-variables             list all variables defined/used by package and its dependencies
         --list-tree                  for listings, output a tree instead of a list
         --graphviz                   for listings, output DOT (http://graphviz.org/content/dot-language)
         --list-all-configs           for listings, follow all configurations of the base package
@@ -112,13 +120,15 @@ does.
                                      don't process includes of configs from other packages
 
 The following are equivalent to the statements by the same name in a [package
-definition file](package definition file): <code>[append](append)</code>,
-<code>[set](set)</code>, <code>[include](include)</code>,
-<code>[include-file](include-file)</code>, <code>[override](override)</code>,
-<code>[archive](archive)</code>, and <code>[resource](resource)</code>.  See
-also [package definition](package definition).
+definition file](package definition file): <code>[add](add)</code>,
+<code>[append](append)</code>, <code>[set](set)</code>,
+<code>[include](include)</code>, <code>[include-file](include-file)</code>,
+<code>[override](override)</code>, <code>[archive](archive)</code>, and
+<code>[resource](resource)</code>.  See also [package definition](package
+definition).
 
     -p, --append VARIABLE=VALUE      append (actually, prepend) VALUE to PATH-like environment variable VARIABLE
+        --add VARIABLE=VALUE         prepend VALUE to PATH-like environment variable VARIABLE (synonym for --append)
     -s, --set VARIABLE=VALUE         set environment variable VARIABLE to VALUE
     -i, --include DESCRIPTOR         include package/version:config specified in DESCRIPTOR in environment
         --include-file PATH:CONFIG   include package-definition-in-file:config in environment (incompatible with --publish)
@@ -149,7 +159,7 @@ Also, pay attention to [quoting and escaping rules](command-line quoting).
 
 ## [Running commands](runtime use)
 
-        --run-command-statement      run the command in even in package definition file (i.e. no descriptor)
+        --run-command-statement      run the command in package definition file (i.e. with no package descriptor specified)
         --                           end of Fig options; anything after this is used as a command to run
         --command-extra-args         end of Fig options; anything after this is appended to the end of a
                                      "command" statement in a "config" block.
@@ -177,6 +187,7 @@ if the <code>[command](command)</code> statement has only one component.
 ## Output
 
         --log-config PATH            use PATH file as configuration for Log4r
+        --log-to-stdout              write log output to stdout instead of stderr
         --log-level LEVEL            set logging level to LEVEL
                                        (off, fatal, error, warn, info, debug, all)
         --suppress-warning-include-statement-missing-version
