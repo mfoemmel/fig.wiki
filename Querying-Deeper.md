@@ -165,98 +165,98 @@ using `--json` and `--yaml`.
 Using the A/B/C example packages from above, if you run `fig --list-variables
 --json A/1.2.3`, you'll get
 
-    ```json
+```json
+{
+    "name": "A",
+    "version": "1.2.3",
+    "config": "default",
+    "variables": [
     {
-      "name": "A",
-      "version": "1.2.3",
-      "config": "default",
-      "variables": [
-        {
-          "type": "set",
-          "name": "A1",
-          "value": "blah"
-        },
-        {
-          "type": "set",
-          "name": "A2",
-          "value": "blah"
-        }
-      ],
-      "dependencies": [
-        {
-          "name": "C",
-          "version": "1.2.3",
-          "config": "default",
-          "variables": [
-            {
-              "type": "set",
-              "name": "C1",
-              "value": "blah"
-            },
-            {
-              "type": "set",
-              "name": "C2",
-              "value": "blah"
-            }
-          ]
-        },
-        {
-          "name": "B",
-          "version": "1.2.3",
-          "config": "default",
-          "variables": [
-            {
-              "type": "set",
-              "name": "B1",
-              "value": "blah"
-            },
-            {
-              "type": "set",
-              "name": "B2",
-              "value": "blah"
-            }
-          ]
-        }
-      ]
+        "type": "set",
+        "name": "A1",
+        "value": "blah"
+    },
+    {
+        "type": "set",
+        "name": "A2",
+        "value": "blah"
     }
-    ```
+    ],
+    "dependencies": [
+    {
+        "name": "C",
+        "version": "1.2.3",
+        "config": "default",
+        "variables": [
+        {
+            "type": "set",
+            "name": "C1",
+            "value": "blah"
+        },
+        {
+            "type": "set",
+            "name": "C2",
+            "value": "blah"
+        }
+        ]
+    },
+    {
+        "name": "B",
+        "version": "1.2.3",
+        "config": "default",
+        "variables": [
+        {
+            "type": "set",
+            "name": "B1",
+            "value": "blah"
+        },
+        {
+            "type": "set",
+            "name": "B2",
+            "value": "blah"
+        }
+        ]
+    }
+    ]
+}
+```
 
 Similarly, `fig --list-variables --yaml A/1.2.3` results in
 
-    ```yaml
-    ---
-    name: A
+```yaml
+---
+name: A
+version: 1.2.3
+config: default
+variables:
+- type: set
+    name: A1
+    value: blah
+- type: set
+    name: A2
+    value: blah
+dependencies:
+- name: C
     version: 1.2.3
     config: default
     variables:
     - type: set
-      name: A1
-      value: blah
+    name: C1
+    value: blah
     - type: set
-      name: A2
-      value: blah
-    dependencies:
-    - name: C
-      version: 1.2.3
-      config: default
-      variables:
-      - type: set
-        name: C1
-        value: blah
-      - type: set
-        name: C2
-        value: blah
-    - name: B
-      version: 1.2.3
-      config: default
-      variables:
-      - type: set
-        name: B1
-        value: blah
-      - type: set
-        name: B2
-        value: blah
-    ```
+    name: C2
+    value: blah
+- name: B
+    version: 1.2.3
+    config: default
+    variables:
+    - type: set
+    name: B1
+    value: blah
+    - type: set
+    name: B2
+    value: blah
+```
 
 Note that [JSON](http://json.org) is not very good for dealing with
 [DAGs](https://en.wikipedia.org/wiki/Directed_acyclic_graph).  If you've got an
@@ -292,62 +292,62 @@ Z:
 
 Contrast the result of `fig --list-dependencies --json W/1.2.3`:
 
-    ```json
+```json
+{
+    "name": "W",
+    "version": "1.2.3",
+    "config": "default",
+    "dependencies": [
     {
-      "name": "W",
-      "version": "1.2.3",
-      "config": "default",
-      "dependencies": [
+        "name": "X",
+        "version": "1.2.3",
+        "config": "default",
+        "dependencies": [
         {
-          "name": "X",
-          "version": "1.2.3",
-          "config": "default",
-          "dependencies": [
-            {
-              "name": "Z",
-              "version": "1.2.3",
-              "config": "default"
-            }
-          ]
-        },
-        {
-          "name": "Y",
-          "version": "1.2.3",
-          "config": "default",
-          "dependencies": [
-            {
-              "name": "Z",
-              "version": "1.2.3",
-              "config": "default"
-            }
-          ]
+            "name": "Z",
+            "version": "1.2.3",
+            "config": "default"
         }
-      ]
+        ]
+    },
+    {
+        "name": "Y",
+        "version": "1.2.3",
+        "config": "default",
+        "dependencies": [
+        {
+            "name": "Z",
+            "version": "1.2.3",
+            "config": "default"
+        }
+        ]
     }
-    ```
+    ]
+}
+```
 
 with the result of `fig --list-dependencies --yaml W/1.2.3`:
 
-    ```yaml
-    ---
-    name: W
+```yaml
+---
+name: W
+version: 1.2.3
+config: default
+dependencies:
+- name: X
     version: 1.2.3
     config: default
     dependencies:
-    - name: X
-      version: 1.2.3
-      config: default
-      dependencies:
-      - &1
-        name: Z
-        version: 1.2.3
-        config: default
-    - name: Y
-      version: 1.2.3
-      config: default
-      dependencies:
-      - *1
-    ```
+    - &1
+    name: Z
+    version: 1.2.3
+    config: default
+- name: Y
+    version: 1.2.3
+    config: default
+    dependencies:
+    - *1
+```
 
 and notice that there's only one copy of the Z package in the YAML version.
 
