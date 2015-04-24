@@ -167,57 +167,57 @@ Using the A/B/C example packages from above, if you run `fig --list-variables
 
 ```json
 {
-    "name": "A",
-    "version": "1.2.3",
-    "config": "default",
-    "variables": [
+  "name": "A",
+  "version": "1.2.3",
+  "config": "default",
+  "variables": [
     {
-        "type": "set",
-        "name": "A1",
-        "value": "blah"
+      "type": "set",
+      "name": "A1",
+      "value": "blah"
     },
     {
-        "type": "set",
-        "name": "A2",
-        "value": "blah"
+      "type": "set",
+      "name": "A2",
+      "value": "blah"
     }
-    ],
-    "dependencies": [
+  ],
+  "dependencies": [
     {
-        "name": "C",
-        "version": "1.2.3",
-        "config": "default",
-        "variables": [
+      "name": "C",
+      "version": "1.2.3",
+      "config": "default",
+      "variables": [
         {
-            "type": "set",
-            "name": "C1",
-            "value": "blah"
+          "type": "set",
+          "name": "C1",
+          "value": "blah"
         },
         {
-            "type": "set",
-            "name": "C2",
-            "value": "blah"
+          "type": "set",
+          "name": "C2",
+          "value": "blah"
         }
-        ]
+      ]
     },
     {
-        "name": "B",
-        "version": "1.2.3",
-        "config": "default",
-        "variables": [
+      "name": "B",
+      "version": "1.2.3",
+      "config": "default",
+      "variables": [
         {
-            "type": "set",
-            "name": "B1",
-            "value": "blah"
+          "type": "set",
+          "name": "B1",
+          "value": "blah"
         },
         {
-            "type": "set",
-            "name": "B2",
-            "value": "blah"
+          "type": "set",
+          "name": "B2",
+          "value": "blah"
         }
-        ]
+      ]
     }
-    ]
+  ]
 }
 ```
 
@@ -230,30 +230,30 @@ version: 1.2.3
 config: default
 variables:
 - type: set
-    name: A1
-    value: blah
+  name: A1
+  value: blah
 - type: set
-    name: A2
-    value: blah
+  name: A2
+  value: blah
 dependencies:
 - name: C
-    version: 1.2.3
-    config: default
-    variables:
-    - type: set
+  version: 1.2.3
+  config: default
+  variables:
+  - type: set
     name: C1
     value: blah
-    - type: set
+  - type: set
     name: C2
     value: blah
 - name: B
-    version: 1.2.3
-    config: default
-    variables:
-    - type: set
+  version: 1.2.3
+  config: default
+  variables:
+  - type: set
     name: B1
     value: blah
-    - type: set
+  - type: set
     name: B2
     value: blah
 ```
@@ -294,35 +294,35 @@ Contrast the result of `fig --list-dependencies --json W/1.2.3`:
 
 ```json
 {
-    "name": "W",
-    "version": "1.2.3",
-    "config": "default",
-    "dependencies": [
+  "name": "W",
+  "version": "1.2.3",
+  "config": "default",
+  "dependencies": [
     {
-        "name": "X",
-        "version": "1.2.3",
-        "config": "default",
-        "dependencies": [
+      "name": "X",
+      "version": "1.2.3",
+      "config": "default",
+      "dependencies": [
         {
-            "name": "Z",
-            "version": "1.2.3",
-            "config": "default"
+          "name": "Z",
+          "version": "1.2.3",
+          "config": "default"
         }
-        ]
+      ]
     },
     {
-        "name": "Y",
-        "version": "1.2.3",
-        "config": "default",
-        "dependencies": [
+      "name": "Y",
+      "version": "1.2.3",
+      "config": "default",
+      "dependencies": [
         {
-            "name": "Z",
-            "version": "1.2.3",
-            "config": "default"
+          "name": "Z",
+          "version": "1.2.3",
+          "config": "default"
         }
-        ]
+      ]
     }
-    ]
+  ]
 }
 ```
 
@@ -335,18 +335,18 @@ version: 1.2.3
 config: default
 dependencies:
 - name: X
-    version: 1.2.3
-    config: default
-    dependencies:
-    - &1
+  version: 1.2.3
+  config: default
+  dependencies:
+  - &1
     name: Z
     version: 1.2.3
     config: default
 - name: Y
-    version: 1.2.3
-    config: default
-    dependencies:
-    - *1
+  version: 1.2.3
+  config: default
+  dependencies:
+  - *1
 ```
 
 and notice that there's only one copy of the Z package in the YAML version.
