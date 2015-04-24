@@ -17,8 +17,8 @@ change.
 The path is required.  The config is optional; as per
 <code>[include](include)</code>, it defaults to "default".
 
-If the path is relative, it is relative to the location of including [package
-definition](package definition).  If [quoting](v1 grammar quoting) is
+If the path is relative, it is relative to the location of the including
+[package definition](package definition).  If [quoting](v1 grammar quoting) is
 necessary, the quotes go around the path only and not the config name.  For
 absolute paths on Windows, quoting is required:
 
