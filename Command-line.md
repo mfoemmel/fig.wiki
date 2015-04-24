@@ -28,7 +28,7 @@ Querying:
 
 List options (represented as "[...list options...]" above):
 
-      [--list-tree | --graphviz]
+      [--list-tree | --list-json | --list-yaml | --graphviz]
       [--list-all-configs]
 
 Standard options (represented as "`[...]`" above):
@@ -100,6 +100,8 @@ does.
         --list-dependencies          list package dependencies, recursively
         --list-variables             list all variables defined/used by package and its dependencies
         --list-tree                  for listings, output a tree instead of a list
+        --list-json                  for listings, output JSON (http://json.org)
+        --list-yaml                  for listings, output YAML (http://yaml.org)
         --graphviz                   for listings, output DOT (http://graphviz.org/content/dot-language)
         --list-all-configs           for listings, follow all configurations of the base package
         --source-package FILE        print package FILE was retrieved from
