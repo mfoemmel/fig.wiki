@@ -31,5 +31,5 @@ However, if stdout is not connected to a terminal:
 
 If you want to figure out where dependencies are coming from or all possible
 dependencies, you can add
-<code>[--list-tree/--list-all-configs/--list-yaml/--list-json/--graphviz](Querying-Deeper)</code>
+<code>[--list-tree/--list-all-configs/--yaml/--json/--graphviz](Querying-Deeper)</code>
 to `--list-dependencies`.

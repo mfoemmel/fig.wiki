@@ -63,5 +63,5 @@ including variables inherited by Fig itself, do something like this:
 
 If you want to figure out where values are coming from or all possible values,
 you can add
-<code>[--list-tree/--list-all-configs/--list-yaml/--list-json/--graphviz](Querying-Deeper)</code>
+<code>[--list-tree/--list-all-configs/--yaml/--json/--graphviz](Querying-Deeper)</code>
 to `--list-variables`.

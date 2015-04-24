@@ -157,13 +157,13 @@ likely the most useful to you.
 
     fig ... --graphviz | dot -Tx11
 
-# `--list-json` and `--list-yaml`, a.k.a. "I don't care how it looks; I need to actually process this stuff."
+# `--json` and `--yaml`, a.k.a. "I don't care how it looks; I need to actually process this stuff."
 
 You can get dependencies or variables out in programmatically usable forms
-using `--list-json` and `--list-yaml`.
+using `--json` and `--yaml`.
 
 Using the A/B/C example packages from above, if you run `fig --list-variables
---list-json A/1.2.3`, you'll get
+--json A/1.2.3`, you'll get
 
     ```json
     {
@@ -221,7 +221,7 @@ Using the A/B/C example packages from above, if you run `fig --list-variables
     }
     ```
 
-Similarly, `fig --list-variables --list-yaml A/1.2.3` results in
+Similarly, `fig --list-variables --yaml A/1.2.3` results in
 
     ```yaml
     ---
@@ -260,8 +260,9 @@ Similarly, `fig --list-variables --list-yaml A/1.2.3` results in
 
 Note that [JSON](http://json.org) is not very good for dealing with
 [DAGs](https://en.wikipedia.org/wiki/Directed_acyclic_graph).  If you've got an
-even mildly complicated set of dependencies, the results of `--list-json` can
-have significant amounts of duplicate data.  If you can handle [YAML](http://yaml.org), prefer that to JSON.
+even mildly complicated set of dependencies, the results of `--json` can have
+significant amounts of duplicate data.  If you can handle
+[YAML](http://yaml.org), prefer that to JSON.
 
 Consider the following packages:
 
@@ -289,7 +290,7 @@ Z:
     config default
     end
 
-Contrast the result of `fig --list-dependencies --list-json W/1.2.3`:
+Contrast the result of `fig --list-dependencies --json W/1.2.3`:
 
     ```json
     {
@@ -325,7 +326,7 @@ Contrast the result of `fig --list-dependencies --list-json W/1.2.3`:
     }
     ```
 
-with the result of `fig --list-dependencies --list-yaml W/1.2.3`:
+with the result of `fig --list-dependencies --yaml W/1.2.3`:
 
     ```yaml
     ---
@@ -350,6 +351,6 @@ with the result of `fig --list-dependencies --list-yaml W/1.2.3`:
 
 and notice that there's only one copy of the Z package in the YAML version.
 
-If you use the `--list-all-configs` option with `--list-yaml` or `--list-json`
+If you use the `--list-all-configs` option with `--yaml` or `--json`
 and there are multiple configs in your [[base package]], the root of the output
 will be an array instead of a dictionary/object.
