@@ -171,7 +171,7 @@ programming language. Define a "package.fig" file:
 
     resource lib/hello.foo
     config default
-        append FOOPATH=@/lib/hello.foo
+        append CLASSPATH=@/lib/hello.foo
     end
 
 Then:
@@ -183,12 +183,12 @@ Then:
 Create a new "application.fig" file (first moving to a different directory or
 deleting the "package.fig" we just used for publishing):
 
-    retrieve FOOPATH->lib/[package]
+    retrieve CLASSPATH->lib/[package]
     config default
         include hello-lib/3.2.1
     end
 
-Upon a `fig --update`, each resource in FOOPATH will be copied into
+Upon a `fig --update`, each resource in CLASSPATH will be copied into
 lib/[package], where [package] resolves to the resource's package name (minus
 the version).
 
