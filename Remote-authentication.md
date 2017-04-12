@@ -7,9 +7,9 @@ with an error.  If authentication information cannot be acquired for a given
 FTP URL, anonymous FTP will be attempted.
 
 Where authentication information is looked for is based upon whether the file
-is part of the remote repository (e.g. a [package definition](package
-definition) or [the version of figrc in the repository](configuration)) or is
-an [asset](asset statements).
+is part of the remote repository (e.g. a [package
+definition](Package-definition) or [the version of figrc in the
+repository](configuration)) or is an [asset](Asset-statements).
 
 For assets, Fig will look in [`~/.netrc`](http://man.he.net/man5/netrc).
 

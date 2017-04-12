@@ -1,9 +1,9 @@
 # Quoting and escaping in a v1 package definition file
 
-Most values in a [v1](v1 grammar) or later [package definition file](package
-definition file) can appear as unquoted, double quoted, and single quoted in
-ways similar to most Unix shells.  For example, a simple resource can appear as
-any one of
+Most values in a [v1](v1-grammar) or later [package definition
+file](Package-definition-file) can appear as unquoted, double quoted, and
+single quoted in ways similar to most Unix shells.  For example, a simple
+resource can appear as any one of
 
     resource a-file.txt
     resource "a-file.txt"
@@ -58,13 +58,13 @@ has a syntax error due to an incomplete escape because this is parsed as
 
 # Metacharacters by type of statement that supports a quoted value
 
-* [Asset statements](Asset statements): There are no special metacharacters.
+* [Asset statements](Asset-statements): There are no special metacharacters.
     * Unquoted, metacharacters are backslash, and single and double quotes.
     * Double quoted, metacharacters are backslash and double quotes.
     * Single quoted, metacharacters are backslash and single quotes.  This
       turns off globbing.
 
-* [Environment variable statements](Environment variable statements): At sign
+* [Environment variable statements](Environment-variable-statements): At sign
   ("@"), due to package path expansion.
     * Unquoted, metacharacters are backslash, at sign, and single and double
       quotes.

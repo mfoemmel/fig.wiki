@@ -1,7 +1,7 @@
 # Package Descriptor
 
-Both in a [package definition file](package definition file) and on the
-[command-line](command-line), there is a need to refer to packages and their
+Both in a [package definition file](Package-definition-file) and on the
+[command-line](Command-line), there is a need to refer to packages and their
 configurations.  This is done via package descriptors.
 
 A descriptor is of the form "package/version:config".  Which components are

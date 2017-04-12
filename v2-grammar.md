@@ -1,18 +1,18 @@
 # The v2 grammar
 
-This is identical to the [v1 grammar](v1 grammar) with the addition of the
+This is identical to the [v1 grammar](v1-grammar) with the addition of the
 <code>[include-file](include-file)</code> statement.
 
 # Triggering
 
-To declare that a particular [package definition file](package definition file)
+To declare that a particular [package definition file](Package-definition-file)
 should be parsed in this format, use a <code>[grammar](grammar)</code>
 statement:
 
     grammar v2
 
 Note that, if there is no <code>[grammar](grammar)</code> statement in a file,
-then the [v0 grammar](v0 grammar) will be used.
+then the [v0 grammar](v0-grammar) will be used.
 
 # Simplified representation
 
@@ -54,12 +54,12 @@ syntax):
 
 The `package/version:config` in the <code>[include](include)</code> and
 `package/version` in the <code>[override](override)</code> above are [package
-descriptors](package descriptor).
+descriptors](Package-Descriptor).
 
 # Comments
 
 Comments start with an octothorpe ("#") and end at the next newline.
-Octothorpes can be included in a value by [quoting](v1 grammar quoting) them.
+Octothorpes can be included in a value by [quoting](v1-grammar-quoting) them.
 
     grammar v2
     resource "foo#bar"

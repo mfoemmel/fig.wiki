@@ -1,7 +1,7 @@
 # Environment Variables that affect Fig
 
 These are the environment variables that affect Fig.  See [environment variable
-statements](environment variable statements) for environment variables that
+statements](Environment-variable-statements) for environment variables that
 affect your stuff.
 
 You must either set `FIG_REMOTE_URL` or have a value for "default
@@ -24,8 +24,8 @@ Path of local repository cache. Defaults to `$HOME/.fighome`.
 
 ## `FIG_USERNAME` and `FIG_PASSWORD`
 
-Can be used for [authentication with FTP with `--login` or with SFTP](remote
-authentication).
+Can be used for [authentication with FTP with `--login` or with
+SFTP](Remote-authentication).
 
 ## `FIG_FTP_THREADS`
 
@@ -36,7 +36,7 @@ Optional - Size of FTP session pool. Defaults to 16.
 
 ## `SHELL` and `ComSpec`
 
-When [running an external program](runtime use), Fig uses the value of
+When [running an external program](Runtime-use), Fig uses the value of
 `ComSpec` on Windows and `SHELL` elsewhere.
 
 ## `FIG_SVN_EXECUTABLE` and `FIG_GIT_EXECUTABLE`

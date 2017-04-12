@@ -1,7 +1,7 @@
 # `retrieve`
 
 Specifies a subdirectory, relative to the current directory, to copy files to
-from packages when an [environment variable](environment variable statements)
+from packages when an [environment variable](Environment-variable-statements)
 is expanded.  The path referred to by the variable will be copied to the
 indicated directory.
 
@@ -16,19 +16,19 @@ shouldn't care where anything is located.
     retrieve VARIABLE->some/directory/path
     retrieve ANOTHER_VARIABLE->some/[package]/path
 
-Syntactically, this is similar to [path statements](path statements), with the
+Syntactically, this is similar to [path statements](Path-statements), with the
 use of equals sign replaced with the arrow ("`->`").
 
 There is no whitespace allowed around the arrow.  The allowed characters in the
 variable name are the alphanumerics plus underscore, similar to most Unix
 shells.  No quoting or escaping of the variable name or arrow is allowed.
 
-In the [v0 grammar](v0 grammar) the value of the retrieve (the right-hand side
+In the [v0 grammar](v0-grammar) the value of the retrieve (the right-hand side
 of "`->`") is restricted to alphanumerics, slash, underscore, period, hyphen,
 and square brackets.
 
-In the [v1 grammar](v1 grammar) and later, the value has no character
-restrictions.  In terms of standard [quoting and escaping](v1 grammar quoting),
+In the [v1 grammar](v1-grammar) and later, the value has no character
+restrictions.  In terms of standard [quoting and escaping](v1-grammar-quoting),
 left square bracket is considered a metacharacter.
 
 Regardless of grammar, the value:
@@ -37,7 +37,7 @@ Regardless of grammar, the value:
    you want it to be or not).  The path is relative to the current directory
    even if it appears to be absolute under normal operating system rules.
 
-1. Is subject to [substitution of the package name](retrieve expansion).
+1. Is subject to [substitution of the package name](Retrieve-expansion).
 
 # Reason for existence
 
@@ -55,15 +55,15 @@ within your project directory and you will want to periodically do:
 # Conditions in which statement will be triggered
 
 For a retrieve to do anything, Fig must be doing an update, i.e. `--update` or
-`--update-if-missing` was specified on the [command-line](command-line), and
+`--update-if-missing` was specified on the [command-line](Command-line), and
 the `--suppress-retrieves` option must not have been specified.
 
-Furthermore, the [environment variable](environment variable statements) that
+Furthermore, the [environment variable](Environment-variable-statements) that
 it refers to must be manipulated in a way that requires [variable
-expansion](variable expansion).
+expansion](Variable-expansion).
 
 If nothing uses the environment variable indicated by the statement, the
-statement will have no effect.  So, given a [base package](base package) like
+statement will have no effect.  So, given a [base package](Base-package) like
 
     # No retrieving done.
     retrieve CLASSPATH->some/directory/to/copy/jar/files/to
@@ -77,24 +77,25 @@ variable is done.
 
 Even if the variable is referenced, the statement will have no effect if the
 variable doesn't require any expansion, which is always the case within an
-[unnamed package](named vs unnamed packages), e.g. a
-<code>[package.fig](package definition file)</code> file containing:
+[unnamed package](Named-vs-unnamed-packages), e.g. a
+<code>[package.fig](Package-definition-file)</code> file containing:
 
     retrieve CLASSPATH->some/directory/to/copy/jar/files/to
     config default
         add CLASSPATH=whatever
     end
 
-If, however, the [base package](base package) has a [name](named vs unnamed
-packages) (which means that it will have been published), then retrieval will
-happen.  So, one could have the above `package.fig` and do
+If, however, the [base package](Base-package) has a
+[name](named-vs-unnamed-packages) (which means that it will have been
+published), then retrieval will happen.  So, one could have the above
+`package.fig` and do
 
     fig --publish foo/alpha
     fig --update-if-missing foo/alpha
 
 and the files will be retrieved.
 
-Only retrieve statements in the [base package](base package) will have any
+Only retrieve statements in the [base package](Base-package) will have any
 effect.  So, if you have a package "prerequisite" with the following
 
     retrieve CLASSPATH->from-prerequisite
@@ -102,7 +103,7 @@ effect.  So, if you have a package "prerequisite" with the following
         add CLASSPATH=@/whatever
     end
 
-and a [base package](base package) like
+and a [base package](Base-package) like
 
     config default
         include prerequisite/1
@@ -124,11 +125,11 @@ running
 
     fig package/version -- whatever
 
-will result in three copy operations.  (See [retrieve expansion](retrieve
-expansion) for what happens with the string "[package]" in the right-hand side
-of the `retrieve` above.)
+will result in three copy operations.  (See [retrieve
+expansion](Retrieve-expansion) for what happens with the string "[package]" in
+the right-hand side of the `retrieve` above.)
 
 # Effects
 
-Look at [variable expansion](variable expansion) to learn what exactly happens
+Look at [variable expansion](Variable-expansion) to learn what exactly happens
 when these statements are processed.

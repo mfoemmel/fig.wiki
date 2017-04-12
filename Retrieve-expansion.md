@@ -12,7 +12,7 @@ For example, given packages A and B that are both defined as:
         add CLASSPATH=classes.jar
     end
 
-a straight-forward [base package](base package) defined as
+a straight-forward [base package](Base-package) defined as
 
     retrieve CLASSPATH->jars
     config default
@@ -23,7 +23,7 @@ a straight-forward [base package](base package) defined as
 would have the `classes.jar` from one package overwrite the one from the other.
 This is solved by package name substitution in the retrieve destination.  (The
 conflict in the value of `CLASSPATH` can be taken care of by [variable
-expansion](variable expansion).)  If our [base package](base package) is
+expansion](Variable-expansion).)  If our [base package](Base-package) is
 defined as
 
     retrieve CLASSPATH->jars/[package]
@@ -37,10 +37,10 @@ then the directory structure will look like this after copying:
     jars/A/classes.jar
     jars/B/classes.jar
 
-Expansion can be prevented in the [v1 grammar](v1 grammar) or later by escaping
+Expansion can be prevented in the [v1 grammar](v1-grammar) or later by escaping
 the left square bracket or by single quoting the value:
 
     retrieve VARIABLE->blah\[package]blah
     retrieve VARIABLE->'blah[package]blah'
 
-See [variable expansion](variable expansion) for more.
+See [variable expansion](Variable-expansion) for more.

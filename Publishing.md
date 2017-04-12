@@ -18,8 +18,8 @@ Publishing is accomplished using the `--publish` and `--publish-local` options.
 If you're experimenting with the creation of your package, you should use
 `--publish-local`, which unsurprisingly doesn't make the result public, but
 only accessible to yourself.  (Note, if you use this option, you will need to
-use <code>[--update-if-missing/-m](installing and updating)</code> and not
-<code>[--update/-u](installing and updating)</code> to access packages from
+use <code>[--update-if-missing/-m](Installing-and-updating)</code> and not
+<code>[--update/-u](Installing-and-updating)</code> to access packages from
 another local working directory.)
 
 The `--publish` option checks whether a package with the same name and version
@@ -29,17 +29,18 @@ Otherwise the two options behave identically.
 
 ## Specifying the contents
 
-You can create the [package definition](package definition) entirely from the
-[command-line](command-line) or from a [file](package definition file).  You
-should read the description of [package definition files](package definition
-file), even if you're only going to use the command-line.
+You can create the [package definition](Package-definition) entirely from the
+[command-line](Command-line) or from a [file](Package-definition-file).  You
+should read the description of [package definition
+files](package-definition-file), even if you're only going to use the
+command-line.
 
 If all you need is a default configuration with a few files and environment
 variables, you can do it entirely from the command-line:
 
     fig --publish some-package/some-version --add 'CLASSPATH=@/stuff.jar' --resource stuff.jar --include junit/4.1 --include jetlang/0.2.7
 
-This is equivalent to a [package definition file](package definition file)
+This is equivalent to a [package definition file](Package-definition-file)
 containing
 
     resource stuff.jar
@@ -52,7 +53,7 @@ containing
 The following options are equivalent to the statements by the same name:
 `--add`, `--append`, `--set`, `--include`, `--override`, `--archive`, and
 `--resource`.  Just as with the statements in a [package definition
-file](package definition file), the order of `--archive`, `--resource`, and
+file](Package-definition-file), the order of `--archive`, `--resource`, and
 `--override` options is not significant, but the order of `--add`, `--append`,
 `--set`, and `--include` options is.  So the result of running
 
@@ -65,7 +66,7 @@ may or may not be materially different from running
 
 If you need multiple or non-"default" [config blocks](config) or you need a
 <code>[retrieve](retrieve)</code> or <code>[command](command)</code>, you will
-need to use a [package definition file](package definition file).  You can use
+need to use a [package definition file](Package-definition-file).  You can use
 the `--file` option to specify the package contents (e.g.  if you're publishing
 multiple packages from a single source directory) or just allow the default
 "package.fig" file to be used.
@@ -130,5 +131,5 @@ particular set of command-line options.
 
 ## Supporting users that need to get everything outside of Fig
 
-See [creating a tarball](creating a tarball), a complicated example from the
+See [creating a tarball](Creating-a-tarball), a complicated example from the
 user perspective; you have to provide the hooks that the users will need.

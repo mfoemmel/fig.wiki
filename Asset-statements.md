@@ -16,14 +16,14 @@ will be treated as `$PWD/usr/share/dict/words.gz`.
 
 # Syntax
 
-The syntax in a [package definition file](package definition file) is
+The syntax in a [package definition file](Package-definition-file) is
 
     archive  URL
     archive  local/path
     resource URL
     resource local/path
 
-On the [command-line](command-line), the syntax is
+On the [command-line](Command-line), the syntax is
 
     fig --archive  URL ...
     fig --archive  local/path ...
@@ -32,9 +32,9 @@ On the [command-line](command-line), the syntax is
 
 The location cannot be empty.
 
-For the command-line, note [command-line quoting](command-line quoting).
+For the command-line, note [command-line quoting](Command-line-quoting).
 
-For package definition files, in the [v0 grammar](v0 grammar), no whitespace,
+For package definition files, in the [v0 grammar](v0-grammar), no whitespace,
 at signs, semicolons, colons, quotes (single or double), less-than signs,
 greater-than signs, or pipe symbols are allowed in the value (In terms of a
 regular expression, the allowed values are `[^@'"<>|\s]+`).  If the value
@@ -43,10 +43,10 @@ double quotes.  If the value does not contain glob characters, it may be
 surrounded by double quotes (but still cannot contain whitespace).  There is no
 way to prevent globbing.
 
-In the [v1 grammar](v1 grammar) and later, there are no special value
-restrictions.  The value follows standard [quoting and escaping](v1 grammar
-quoting) rules; for escaping, there are no special metacharacters.  To prevent
-globbing, put the value in single quotes.
+In the [v1 grammar](v1-grammar) and later, there are no special value
+restrictions.  The value follows standard [quoting and
+escaping](v1-grammar-quoting) rules; for escaping, there are no special
+metacharacters.  To prevent globbing, put the value in single quotes.
 
 # What happens with the value of the statement.
 
@@ -65,7 +65,7 @@ globbing, put the value in single quotes.
    a directory, e.g. "`resource jars/**/*.jar`".
    * If this is an <code>[archive](archive)</code> statement, then the file
      will be copied at [publish](publishing) time and, at time of
-     [update](installing and updating), it will be extracted.
+     [update](Installing-and-updating), it will be extracted.
    * If this is a <code>[resource](resource)</code> statement, then the file
      will be copied at [publish](publishing) time.  The relative path will be
      preserved.

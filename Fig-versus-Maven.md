@@ -13,7 +13,7 @@ preference and values, but here's one take.
   slowing it down.
 
 * Fig plus a good build tool is predictable.  Don't make network connections
-  unless the user [asks you to](installing and updating).  A developer should
+  unless the user [asks you to](Installing-and-updating).  A developer should
   not have to download dependencies just to clean their build directory.
 
 * Fig is not just for Java.  For example, it is being used for native libraries

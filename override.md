@@ -3,20 +3,20 @@
 Resolves package version conflicts in [included](include) packages.
 
 Say you've got a "base-dependency" package.  Then, in the [package definition
-file](package definition file) for "middle-dependency-a" you have
+file](Package-definition-file) for "middle-dependency-a" you have
 
     config default
         include base-dependency/1.2.3
     end
 
-And in the [package definition file](package definition file) for
+And in the [package definition file](Package-definition-file) for
 "middle-dependency-b" you have
 
     config default
         include base-dependency/3.2.1
     end
 
-Finally, in the [package definition file](package definition file) for the
+Finally, in the [package definition file](Package-definition-file) for the
 package you're working on you've got
 
     config default
@@ -40,11 +40,11 @@ config
         override package/version
     end
 
-The `package/version` is specified as a [package descriptor](package
-descriptor) where config portion is not allowed.  No quoting or escaping of the
-descriptor is allowed.
+The `package/version` is specified as a [package
+descriptor](Package-descriptor) where the config portion is not allowed.  No
+quoting or escaping of the descriptor is allowed.
 
-Can also be specified on the [command-line](command-line) via the `--override`
+Can also be specified on the [command-line](Command-line) via the `--override`
 option.
 
 There is no difference in syntax between [grammar versions](statements).

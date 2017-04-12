@@ -1,12 +1,12 @@
 # Package definition file
 
-The [definition of a package](package definition) for Fig can be done using a
+The [definition of a package](Package-definition) for Fig can be done using a
 file (by default "package.fig" or "application.fig") with a [simple
 language](statements).  Comments consist of an octothorpe ("`#`") through end
 of line.
 
 At the top level of a file, you can put a <code>[grammar](grammar)</code>
-statement, [asset](asset statements) or <code>[retrieve](retrieve)</code>
+statement, [asset](Asset-statements) or <code>[retrieve](retrieve)</code>
 statements and <code>[config](config)</code> blocks.  At this level, order of
 statements is not significant, with the exception of the
 <code>[grammar](grammar)</code> statement which, if present, must be the first
@@ -20,7 +20,7 @@ else would look like
     end
 
 A <code>[config](config)</code> block can contain [environment
-variable](environment variable statements), <code>[include](include)</code>,
+variable](Environment-variable-statements), <code>[include](include)</code>,
 <code>[override](override)</code>, and <code>[command](command)</code>
 statements.  Order of statements within <code>[config](config)</code> blocks is
 significant, with the exception of <code>[override](override)</code> and
@@ -53,13 +53,13 @@ Note that Fig doesn't care about newlines (other than for comments), just
 whitespace.  You could take the above file and replace the newlines with space
 characters and Fig would treat it just the same.
 
-For more details see the [v0](v0 grammar), [v1](v1 grammar), and [v2](v2
-grammar) grammars, and individual statement descriptions.
+For more details see the [v0](v0-grammar), [v1](v1-grammar), and
+[v2](v2-grammar) grammars, and individual statement descriptions.
 
 # Package contents
 
-You tell Fig what to include in your package using [asset statements](asset
-statements) (<code>[resource](resource)</code> and
+You tell Fig what to include in your package using [asset
+statements](Asset-statements) (<code>[resource](resource)</code> and
 <code>[archive](archive)</code>).  The primary difference between the two is
 that the contents of the files referenced by <code>[archive](archive)</code>
 statements are extracted upon installation.  Thus, given a `package.fig` or
@@ -107,12 +107,13 @@ dependencies.
 
 # Specifying runtime environment
 
-You declare the environment via [environment variable](environment variable
-statements) and <code>[retrieve](retrieve)</code> statements.
+You declare the environment via [environment
+variable](environment-variable-statements) and
+<code>[retrieve](retrieve)</code> statements.
 
 # Default commands
 
-If a command to run is not given on the `fig` [command-line](command-line), the
+If a command to run is not given on the `fig` [command-line](Command-line), the
 command in a <code>[command](command)</code> statement is executed.
 
 # Where to put the contents of a depended upon package

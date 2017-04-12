@@ -1,14 +1,14 @@
 # The v0 grammar
 
 This matches the original grammar for Fig.  It has a number of limitations
-addressed in the [v1 grammar](v1 grammar).  In particular, no values for
+addressed in the [v1 grammar](v1-grammar).  In particular, no values for
 anything can contain an octothorpe ("#") and, except for
 <code>[command](command)</code> statements, values cannot contain whitespace.
 
 # Triggering
 
-To explicitly declare that a particular [package definition file](package
-definition file) should be parsed in this format, use a
+To explicitly declare that a particular [package definition
+file](Package-definition-file) should be parsed in this format, use a
 <code>[grammar](grammar)</code> statement:
 
     grammar v0
@@ -52,7 +52,7 @@ syntax):
 
 The `package/version:config` in the <code>[include](include)</code> and
 `package/version` in the <code>[override](override)</code> above are [package
-descriptors](package descriptor).
+descriptors](Package-Descriptor).
 
 # Comments
 

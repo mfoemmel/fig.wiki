@@ -17,7 +17,7 @@ are in the remote repository
 
 List all of the [configs](config) in a package with `--list-configs`.
 
-The configs specified in <code>[package.fig](package definition file)</code> in
+The configs specified in <code>[package.fig](Package-definition-file)</code> in
 the current directory:
 
     fig --list-configs
@@ -39,12 +39,12 @@ Use <code>[--list-variables](Querying-Variables)</code>.
 If you've had retrieves pull files into your current directory, you can ask
 which package they came from with the `--source-package` option.
 
-# Looking at [package definitions](package definition)
+# Looking at [package definitions](Package-definition)
 
 You can look at the raw text for a package using
 `--dump-package-definition-text`.
 
-If the [package definition](package definition) comes from a `package.fig`,
+If the [package definition](Package-definition) comes from a `package.fig`,
 `application.fig`, or other file specified by the `--file` option, then this
 will be identical to that.  In a directory with a `application.fig` file,
 
@@ -53,7 +53,7 @@ will be identical to that.  In a directory with a `application.fig` file,
 is almost equivalent to `cat application.fig`.  (If there's whitespace at the
 front or end of the file, that won't be emitted.)
 
-If the package comes from a [descriptor](package descriptor), then the output
+If the package comes from a [descriptor](Package-Descriptor), then the output
 will be the version of the text as it exists in the repository; note that Fig
 does significant manipulation of the input to `--publish`, so it will not be
 identical to that.

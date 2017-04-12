@@ -35,7 +35,7 @@ everything you depend upon.
 
 # Requirements for your base package
 
-In your [base package](base package), you need to one, declare your
+In your [base package](Base-package), you need to one, declare your
 dependencies, and two, tell Fig where to put files.
 
 There's nothing unusual about the former; you just use
@@ -48,8 +48,8 @@ There's nothing unusual about the former; you just use
     end
 
 Specifying where to put files requires a bit of planning.  You also need to
-understand how [retrieve](retrieve expansion) and [variable](variable
-expansion) expansions work.
+understand how [retrieve](Retrieve-expansion) and
+[variable](Variable-expansion) expansions work.
 
 Since you're going to be doing everything else outside of Fig, you don't need
 to use any features other than <code>[include](include)</code> and
@@ -87,7 +87,7 @@ variables:
 
 When you've got dependencies that can have files containing the same names, you
 need to figure out how you're going to break out your directory structure.
-(You need to understand [retrieve expansion](retrieve expansion) in order to
+(You need to understand [retrieve expansion](Retrieve-expansion) in order to
 understand the "`[package]`" usage in the examples below.)
 
 ### Isolated packages
@@ -110,7 +110,7 @@ to the correct file within a package.
             lib/
         ...
 
-To get this to happen, define your [base package](base package) something like
+To get this to happen, define your [base package](Base-package) something like
 this:
 
     retrieve PATH->packages/[package]/bin
@@ -137,7 +137,7 @@ out under those.  Say you want a file layout like
         dependency-b/
         ...
 
-You can get this sort of thing with a [base package](base package) that looks
+You can get this sort of thing with a [base package](Base-package) that looks
 like:
 
     retrieve PATH->bin
@@ -169,7 +169,7 @@ Since you're stepping outside the bounds of Fig's runtime, you need to take
 care of the environment yourself.  You had to specify variables for your
 <code>[retrieve](retrieve)</code> statements, so you've got a good start on
 identifying what you need to set up.  One thing to watch out for is variables
-using [sub-path preservation](variable expansion), i.e. they've put "`//`" into
+using [sub-path preservation](Variable-expansion), i.e. they've put "`//`" into
 their values.  For example, if one of your dependencies does something like
 
     # This will do a recursive search for jar files.

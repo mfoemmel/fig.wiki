@@ -9,11 +9,11 @@ from both <code>[--list-dependencies](Querying-Dependencies)</code> and
 
 Unlike the default behavior which will only look at a single base
 configuration, this option will cause Fig to follow all of the dependencies
-using all the configurations in the [base package](base package).  This will
+using all the configurations in the [base package](Base-package).  This will
 not follow all configurations in all depended upon packages, only the ones
-reachable by one of the configurations in the [base package](base package).
+reachable by one of the configurations in the [base package](Base-package).
 
-For a simple [base package](base package) like
+For a simple [base package](Base-package) like
 
     config default
         set FOO=bing
@@ -53,7 +53,7 @@ a configuration in the base package.  You only get variable names and not
 values because walking a single path through all dependencies cannot be done.
 
 Similarly, using `fig --list-dependencies --list-all-configs` with a [base
-package](base package) containing
+package](Base-package) containing
 
     config default
         include foo/1.2.3

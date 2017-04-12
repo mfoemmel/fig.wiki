@@ -67,15 +67,15 @@ Information:
     fig --options
     fig {-v | --version | --version-plain}
 
-A `DESCRIPTOR` is a [package descriptor](package descriptor).
+A `DESCRIPTOR` is a [package descriptor](Package-Descriptor).
 
-Almost all operations involve a [base package](base package).  Where the [base
-package](base package) comes from is determined by whether a
-[descriptor](package descriptor) is specified and whether a [publish
+Almost all operations involve a [base package](Base-package).  Where the [base
+package](Base-package) comes from is determined by whether a
+[descriptor](Package-Descriptor) is specified and whether a [publish
 action](publishing) is invoked.
 
-Pay attention to [quoting and escaping](command-line quoting); values on the
-command-line are interpreted close to the way that the [v1 grammar](v1 grammar)
+Pay attention to [quoting and escaping](Command-line-quoting); values on the
+command-line are interpreted close to the way that the [v1 grammar](v1-grammar)
 does.
 
 # Options by type
@@ -112,7 +112,7 @@ does.
         --dump-package-definition-for-command-line
                                      emit the synthetic package for the other options (--set/--archive/etc.)
 
-## [Package/configuration specification](package definition)
+## [Package/configuration specification](Package-definition)
 
     -c, --config CONFIG              apply configuration CONFIG, default is "default"
         --file FILE                  read package definition FILE. Use '-' for stdin. See also --no-file
@@ -122,12 +122,12 @@ does.
                                      don't process includes of configs from other packages
 
 The following are equivalent to the statements by the same name in a [package
-definition file](package definition file): <code>[add](add)</code>,
+definition file](Package-definition-file): <code>[add](add)</code>,
 <code>[append](append)</code>, <code>[set](set)</code>,
 <code>[include](include)</code>, <code>[include-file](include-file)</code>,
 <code>[override](override)</code>, <code>[archive](archive)</code>, and
-<code>[resource](resource)</code>.  See also [package definition](package
-definition).
+<code>[resource](resource)</code>.  See also [package
+definition](Package-definition).
 
     -p, --append VARIABLE=VALUE      append (actually, prepend) VALUE to PATH-like environment variable VARIABLE
         --add VARIABLE=VALUE         prepend VALUE to PATH-like environment variable VARIABLE (synonym for --append)
@@ -140,8 +140,8 @@ definition).
 
 Note that the order of these options statements is significant in the same way
 that they would be if their statement equivalents were to go into a
-<code>[config](config)</code> block in a [package definition file](package
-definition file).  Thus, running
+<code>[config](config)</code> block in a [package definition
+file](Package-definition-file).  Thus, running
 
     fig --set FOO=BAR --include package/version:config ...
 
@@ -149,7 +149,7 @@ is significantly different than running
 
     fig --include package/version:config --set FOO=BAR ...
 
-Also, pay attention to [quoting and escaping rules](command-line quoting).
+Also, pay attention to [quoting and escaping rules](Command-line-quoting).
 
 ## [Publishing](publishing)
 
@@ -159,7 +159,7 @@ Also, pay attention to [quoting and escaping rules](command-line quoting).
         --suppress-vcs-comments-in-published-packages
                                      don't attempt to identify version control information when publishing
 
-## [Running commands](runtime use)
+## [Running commands](Runtime-use)
 
         --run-command-statement      run the command in package definition file (i.e. with no package descriptor specified)
         --                           end of Fig options; anything after this is used as a command to run
@@ -167,14 +167,14 @@ Also, pay attention to [quoting and escaping rules](command-line quoting).
                                      "command" statement in a "config" block.
 
 Note that the values after `--` and `--command-extra-args` are subject to
-[quoting and escaping](command-line quoting).
+[quoting and escaping](Command-line-quoting).
 
-*Warning*: if the [package definition](package definition) uses the [v1
-grammar](v1 grammar) or later, then the use of `--command-extra-args` will
+*Warning*: if the [package definition](Package-definition) uses the [v1
+grammar](v1-grammar) or later, then the use of `--command-extra-args` will
 force the <code>[command](command)</code> statement to not use the shell, even
 if the <code>[command](command)</code> statement has only one component.
 
-## [Repository maintenance](installing and updating)
+## [Repository maintenance](Installing-and-updating)
 
     -u, --update                     check remote repo for updates, download to $FIG_HOME and process retrieves
     -m, --update-if-missing          check remote repo for updates only if package missing from $FIG_HOME
@@ -203,7 +203,7 @@ if the <code>[command](command)</code> statement has only one component.
         --no-figrc                   ignore ~/.figrc
         --no-remote-figrc            ignore $FIG_REMOTE_URL/_meta/figrc
 
-# Options affected by [environment variables](environment variables)
+# Options affected by [environment variables](Environment-variables)
 
 ## `--list-remote`
 
@@ -215,4 +215,4 @@ variable.
 ## `--login`
 
 By default, FTP URLs are accessed anonymously.  If you need to
-[authenticate](remote authentication), use this option.
+[authenticate](Remote-authentication), use this option.

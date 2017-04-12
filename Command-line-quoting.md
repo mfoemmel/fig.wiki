@@ -6,14 +6,14 @@ Surprise](https://en.wikipedia.org/wiki/Principle_of_least_astonishment).
 Unfortunately, on the command-line, being consistent and following the
 Principle of Least Surprise results in conflicts.
 
-Command-line quoting and escaping is defined in terms of the [v1 grammar](v1
-grammar), with parsing described in ways that it differs from that.
+Command-line quoting and escaping is defined in terms of the [v1
+grammar](v1-grammar), with parsing described in ways that it differs from that.
 
 
 # Commands
 
-For [runtime use](runtime use), the only metacharacters are backslash and the
-"@" sign (due to [command-line expansion](command-line expansion)); everything
+For [runtime use](Runtime-use), the only metacharacters are backslash and the
+"@" sign (due to [command-line expansion](Command-line-expansion)); everything
 else is passed through to the shell or program.  For example
 
     fig -- echo '"foo"'
@@ -36,9 +36,9 @@ context.
 
 # `--archive`/`--resource`
 
-Asset option values are treated like their [equivalent statements](asset
-statements), but as if whitespace was allowed in the middle of a bare value.
-Thus,
+Asset option values are treated like their [equivalent
+statements](asset-statements), but as if whitespace was allowed in the middle
+of a bare value. Thus,
 
     fig --set variable=value --resource '"somepath/*"'
 
@@ -55,7 +55,7 @@ e.g.
 # `--set`/`--add`/`--append`
 
 The values are parsed identically to the syntax of their [equivalent
-statements](environment variable statements) with the exception that an
+statements](Environment-variable-statements) with the exception that an
 unquoted right-hand side of the equals sign is treated as if whitespace was
 allowed in the middle of a bare value.
 

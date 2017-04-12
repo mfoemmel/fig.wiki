@@ -1,3 +1,3 @@
 # `add`
 
-A [path statement](path statements).
+A [path statement](Path-statements).

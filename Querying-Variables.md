@@ -9,7 +9,7 @@ Emits the net value of a single variable, e.g.
 
     fig --get LD_LIBRARY_PATH
 
-Since [path variables](path statements) are aggregate values, it can be hard to
+Since [path variables](Path-statements) are aggregate values, it can be hard to
 get at single components of them.  One trick is to suppress includes and select
 the config that manipulates the variable.  Given a package containing
 

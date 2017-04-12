@@ -3,7 +3,7 @@
 Fig lets you configure environments three different ways:
 
 * From the command line
-* From a [package definition file](package definition file) either named
+* From a [package definition file](Package-definition-file) either named
   "package.fig" or "application.fig" in the current directory or specified via
   the `--file` option
 * From packages included indirectly via one of the previous two methods
@@ -51,7 +51,7 @@ tree, and then calls *javac* in the context of that CLASSPATH.
 # Fig Files
 
 You can also specify environment modifiers in files. Fig looks for a
-[file](package definition file) called "package.fig" or "application.fig" in
+[file](Package-definition-file) called "package.fig" or "application.fig" in
 the current directory and automatically processes it.
 
 This "package.fig" file implements the previous example:
@@ -116,7 +116,7 @@ following is _invalid_:
 
 Let's share our little script with the rest of the team by bundling it into a
 package and publishing it. First, point the `FIG_REMOTE_URL` [environment
-variable](environment variables) to the remote repository. If you just want to
+variable](Environment-variables) to the remote repository. If you just want to
 play around with Fig, you can have it point to a local directory:
 
     $ export FIG_REMOTE_URL=file://$(pwd)/remote

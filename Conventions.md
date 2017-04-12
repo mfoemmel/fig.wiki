@@ -2,7 +2,7 @@
 
 # Variable Names
 
-Environment variables in common use for [path statements](path statements) and
+Environment variables in common use for [path statements](Path-statements) and
 corresponding <code>[retrieve](retrieve)</code> statements.
 
 <table>

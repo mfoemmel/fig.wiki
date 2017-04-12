@@ -1,7 +1,7 @@
 # Expansions in environment variables
 
 The values of <code>[set](set)</code> statements and the components of [path
-statements](path statements) are subject to expansion of at signs (`@`) and
+statements](Path-statements) are subject to expansion of at signs (`@`) and
 based upon <code>[retrieve](retrieve)</code> statements.
 
 Fig works under the assumption that any variable could represent a filesystem
@@ -10,13 +10,13 @@ Environment variables inherited by Fig are not subject to this.
 
 # When expansion will occur
 
-Variable expansion only happens in [named packages](named vs unnamed packages).
+Variable expansion only happens in [named packages](Named-vs-unnamed-packages).
 Furthermore, since <code>[retrieve](retrieve)</code> statements are only
 effective if `--update` or `--update-if-missing` are specified on the
-[command-line](command-line), you can get different values for variables based
+[command-line](Command-line), you can get different values for variables based
 upon whether you're updating or not.  (Theoretically, this should not affect
 the behavior of programs that correctly use the effects of [environment
-variables](environment variable statements).)
+variables](Environment-variable-statements).)
 
 # Preventing expansion
 
@@ -28,7 +28,7 @@ from taking effect.
 # At signs
 
 First, all at signs (`@`) are replaced with the base directory of the package,
-unless escaped.  E.g., for a [named package](named vs unnamed packages)
+unless escaped.  E.g., for a [named package](Named-vs-unnamed-packages)
 containing
 
     config default
@@ -38,7 +38,7 @@ containing
 the value of `VARIABLE` will have `@` replaced with a subdirectory of
 <code>[$FIG_HOME](Environment-variables)</code>.  You can prevent the expansion
 from happening (if, say, you need an at sign as part of the value) by escaping
-with a backslash or using [v1 grammar quoting](v1 grammar quoting).  For
+with a backslash or using [v1 grammar quoting](v1-grammar-quoting).  For
 example, the value of `VARIABLE` given
 
     config default
@@ -80,8 +80,8 @@ Then, `somefile` will be copied into `somedirectory/baz` and `SOMEPATH` will be
 set to "somedirectory/baz/somefile".
 
 Note also that the right hand side of the <code>[retrieve](retrieve)</code>
-statement is subject to [retrieve expansion](retrieve expansion).  If we've got
-a [base package](base package) like
+statement is subject to [retrieve expansion](Retrieve-expansion).  If we've got
+a [base package](Base-package) like
 
     retrieve SOMEPATH->somedirectory/[package]
     config default

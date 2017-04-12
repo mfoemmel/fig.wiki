@@ -3,9 +3,9 @@
 * [Command line](Command-line)
 * Terminology
     * [Base Package](base-package)
-    * [Named vs Unnamed Packages](Named-vs-Unnamed-Packages)
+    * [Named vs Unnamed Packages](Named-vs-unnamed-packages)
     * [Package Descriptor](Package-Descriptor)
-    * [Package Definition](Package-Definition)
+    * [Package Definition](Package-definition)
 * Setup
     * [Environment variables](Environment-variables)
     * [Configuration](Configuration)
@@ -13,8 +13,8 @@
 * [Usage](Usage)
     * [Package definition files](Package-definition-file)
     * [Publishing](Publishing)
-    * [Installing/Updating](installing-and-updating)
-    * [Runtime use](runtime-use)
+    * [Installing/Updating](Installing-and-updating)
+    * [Runtime use](Runtime-use)
     * [Querying](querying)
     * [Creating a tarball](Creating-a-tarball)
 * [Statements/Grammar](Statements)

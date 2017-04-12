@@ -9,10 +9,10 @@ dependencies.
         include package-descriptor
     end
 
-Where `package-descriptor` is a [package descriptor](package descriptor).  No
+Where `package-descriptor` is a [package descriptor](Package-Descriptor).  No
 quoting or escaping of the descriptor is allowed.
 
-Can also be specified on the [command-line](command-line) via the `--include`
+Can also be specified on the [command-line](Command-line) via the `--include`
 option.
 
 There is no difference in syntax between [grammar versions](statements).
@@ -44,7 +44,7 @@ specify a configuration in the other package.
 
 Note that the configuration from the other package will be incorporated into
 the including configuration as above; if no configuration is specified in the
-[package descriptor](package descriptor), a configuration named "default" will
+[package descriptor](Package-Descriptor), a configuration named "default" will
 be looked for.
 
 Version conflicts of included packages by included packages can be resolved by
